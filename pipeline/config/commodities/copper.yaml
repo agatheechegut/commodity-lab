@@ -7,18 +7,17 @@ data:
   production_csv: data/sources/usgs_mcs2026_copper.csv
   sites_csv: data/sites/copper_sites.csv
   unit: kt (milliers de tonnes, contenu cuivre)
-# Flux RSS publics. Chaque domaine compte comme une source indépendante distincte.
+# Flux RSS publics, vérifiés le 6 déc. 2026. Ne pas ajouter de flux interdit aux robots
+# (Google News l'est). Chaque domaine compte comme une source, sauf groupe de syndication.
 feeds:
-  - name: MINING.COM - Copper
-    url: https://www.mining.com/commodity/copper/feed/
-  - name: Google News - copper mine
-    url: https://news.google.com/rss/search?q=copper+mine&hl=en-US&gl=US&ceid=US:en
-  - name: Google News - copper smelter
-    url: https://news.google.com/rss/search?q=copper+smelter&hl=en-US&gl=US&ceid=US:en
-  - name: Google News - cuivre mine
-    url: https://news.google.com/rss/search?q=cuivre+mine&hl=fr&gl=FR&ceid=FR:fr
-  - name: SMM - copper
-    url: https://news.metal.com/rss/copper
+  - name: The Northern Miner
+    url: https://www.northernminer.com/feed/
+  - name: Canadian Mining Journal
+    url: https://www.canadianminingjournal.com/feed/
+  - name: Mining Technology
+    url: https://www.mining-technology.com/feed/
 # Domaines considérés comme une même source (reprises d'agence)
 syndication_groups:
-  reuters: [reuters.com, ctvnews.ca, devdiscourse.com, engineeringnews.co.za, mining.com/web, brecorder.com]
+  reuters: [reuters.com, ctvnews.ca, devdiscourse.com, engineeringnews.co.za, mining.com/web, brecorder.com, kitco.com]
+  # même groupe de presse : ne compte que pour une origine
+  northern-miner-group: [northernminer.com, canadianminingjournal.com, mining.com]

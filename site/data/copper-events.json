@@ -1,4 +1,321 @@
 {
- "updated": "2026-12-06T20:56:50+00:00",
- "events": []
+ "updated": "2026-12-06T17:00:00+00:00",
+ "seed": true,
+ "events": [
+  {
+   "event": {
+    "id": "E-reko-diq",
+    "commodity": "copper",
+    "title": "Attaque et prise d'otages sur le camp de Reko Diq (Pakistan)",
+    "date": "2026-12-04",
+    "site_id": "reko-diq",
+    "country_iso": "586",
+    "lat": 29.08,
+    "lon": 62.05,
+    "status": "confirme"
+   },
+   "summary": {
+    "event_id": "E-reko-diq",
+    "title": "Attaque et prise d'otages sur le camp de Reko Diq (Pakistan)",
+    "bullets": [
+     "Des militants ont attaqué un camp du projet cuivre-or Reko Diq de Barrick au Balouchistan et pris plusieurs personnes en otage, dont des ressortissants étrangers. [F1]",
+     "Reko Diq n'est pas une mine en activité : le premier cuivre était prévu pour 2028. [F2]",
+     "Barrick avait déjà ralenti le chantier et repoussé les travaux clés vers mi-2027 pour raisons de sécurité, selon MINING.COM. [F3]"
+    ]
+   },
+   "analysis": {
+    "event_id": "E-reko-diq",
+    "impact_direction": "haussier",
+    "horizon": "long terme",
+    "confidence": 0.6,
+    "sections": [
+     {
+      "key": "quoi",
+      "title": "Que s'est-il passé ?",
+      "text": "Un incident de sécurité sur un projet en développement, pas sur une mine en production [F1] [F2]. Le maillon touché est le pipeline de nouvelle offre, pas l'offre actuelle. Plusieurs sites ont présenté l'événement comme un arrêt de mine : c'est inexact."
+     },
+     {
+      "key": "ampleur",
+      "title": "Quelle ampleur ?",
+      "text": "Offre retirée à court terme : nulle [F2]. À plein régime, le projet représenterait en moyenne 354,05 kt par an [C1] [F4], soit environ 1,54 % de la production minière mondiale 2025e [C2] [D1]."
+     },
+     {
+      "key": "duree",
+      "title": "Combien de temps ?",
+      "text": "Le calendrier était déjà glissant [F3]. Hypothèse : l'attaque rend plus probable un report du premier cuivre au-delà de 2028, ce qui décale cette offre à la fin de la décennie."
+     },
+     {
+      "key": "substitution",
+      "title": "Substitution ?",
+      "text": "Aucun besoin de substitution immédiat. Le vrai sujet est le stock de projets : chaque projet retardé réduit la marge de sécurité de l'offre future. Hypothèse : d'autres projets en zone à risque subiront une hausse de leur coût de capital."
+     },
+     {
+      "key": "prix_risque",
+      "title": "Prix et risque",
+      "text": "Effet sur le prix spot probablement négligeable, faute d'offre retirée [F2]. L'effet joue sur la partie longue de la courbe : un pipeline plus incertain soutient les contrats lointains. À surveiller : les annonces de Barrick sur la revue de sécurité [F3] et la prime de risque pays sur le financement du projet."
+     }
+    ]
+   },
+   "computed": [
+    {
+     "id": "C1",
+     "label": "Production moyenne annuelle de Reko Diq sur la durée de vie",
+     "formula": "13.1 * 1000 / 37",
+     "unit": "kt/an",
+     "value": 354.05,
+     "source_label": "Calcul (code)",
+     "source_url": ""
+    },
+    {
+     "id": "C2",
+     "label": "Part dans la production minière mondiale 2025e",
+     "formula": "C1 / 23000 * 100",
+     "unit": "%",
+     "value": 1.54,
+     "source_label": "Calcul (code)",
+     "source_url": ""
+    }
+   ],
+   "facts": [
+    {
+     "id": "F1",
+     "status": "confirme",
+     "claim": "Des militants ont attaqué un camp du projet Reko Diq de Barrick et pris plusieurs personnes en otage, dont des étrangers.",
+     "evidence": [
+      {
+       "url": "https://www.ctvnews.ca/business/article/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/",
+       "domain": "ctvnews.ca",
+       "origin": "reuters",
+       "quote": "took several people hostage, including foreign nationals",
+       "match_score": 100.0
+      },
+      {
+       "url": "https://www.devdiscourse.com/article/international/4016881-militants-take-hostages-at-barrick-mining-project-in-pakistan",
+       "domain": "devdiscourse.com",
+       "origin": "reuters",
+       "quote": "Barrick Mining confirmed an attack at its Reko Diq project in Pakistan",
+       "match_score": 100.0
+      },
+      {
+       "url": "https://www.trtworld.com/article/24d30bab2c94",
+       "domain": "trtworld.com",
+       "origin": "trtworld.com",
+       "quote": "attacked a camp at Barrick Mining's Reko Diq copper-gold project",
+       "match_score": 100.0
+      }
+     ]
+    },
+    {
+     "id": "F2",
+     "status": "confirme",
+     "claim": "Le projet n'est pas encore en production : le premier cuivre était attendu en 2028.",
+     "evidence": [
+      {
+       "url": "https://www.arabnews.pk/node/2638618",
+       "domain": "arabnews.pk",
+       "origin": "arabnews.pk",
+       "quote": "expected to begin production in 2028",
+       "match_score": 100.0
+      },
+      {
+       "url": "https://profit.pakistantoday.com.pk/2026/02/18/pakistan-reassures-barrick-gold-on-reko-diq-project-security-amid-recent-attacks-in-balochistan",
+       "domain": "profit.pakistantoday.com.pk",
+       "origin": "profit.pakistantoday.com.pk",
+       "quote": "is expected to begin production in 2028",
+       "match_score": 100.0
+      }
+     ]
+    },
+    {
+     "id": "F3",
+     "status": "source_unique",
+     "claim": "Barrick avait déjà ralenti le développement et repoussé les travaux clés vers mi-2027 en raison de la sécurité.",
+     "evidence": [
+      {
+       "url": "https://www.mining.com/pakistan-separatists-unravel-barricks-reko-diq-plans/",
+       "domain": "mining.com",
+       "origin": "mining.com",
+       "quote": "pushing key work towards mid-2027 as security conditions deteriorate",
+       "match_score": 100.0
+      }
+     ]
+    },
+    {
+     "id": "F4",
+     "status": "source_unique",
+     "claim": "Le plan minier prévoit environ 37 ans de production et environ 13,1 Mt de cuivre sur la durée de vie.",
+     "evidence": [
+      {
+       "url": "https://en.dailypakistan.com.pk/?p=343209",
+       "domain": "dailypakistan.com.pk",
+       "origin": "dailypakistan.com.pk",
+       "quote": "around 37 years of production, with previous estimates pointing to approximately 13.1 million tonnes",
+       "match_score": 100.0
+      }
+     ]
+    }
+   ],
+   "analysis_withheld_reason": null,
+   "control": {
+    "passed": true,
+    "issues": [],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-06T17:00:00+00:00"
+   },
+   "seed": true
+  },
+  {
+   "event": {
+    "id": "E-los-chancas",
+    "commodity": "copper",
+    "title": "Los Chancas (Pérou) bloqué par des mineurs illégaux",
+    "date": "2026-12-03",
+    "site_id": "los-chancas",
+    "country_iso": "604",
+    "lat": -14.15,
+    "lon": -73.13,
+    "status": "confirme"
+   },
+   "summary": {
+    "event_id": "E-los-chancas",
+    "title": "Los Chancas (Pérou) bloqué par des mineurs illégaux",
+    "bullets": [
+     "Environ 250 mineurs illégaux occupent la concession de Los Chancas (Southern Copper, région d'Apurímac), qui ne peut pas entrer en construction. [F1]",
+     "Le projet est dimensionné pour environ 130 000 t de cuivre par an. [F2]",
+     "Selon Finimize, qui reprend Reuters, la construction pourrait glisser à fin 2028 ou 2029. [F3]"
+    ]
+   },
+   "analysis": {
+    "event_id": "E-los-chancas",
+    "impact_direction": "haussier",
+    "horizon": "long terme",
+    "confidence": 0.55,
+    "sections": [
+     {
+      "key": "quoi",
+      "title": "Que s'est-il passé ?",
+      "text": "Un conflit foncier avec l'exploitation minière artisanale bloque un projet avant construction [F1]. Maillon touché : nouvelle offre minière, pas l'offre actuelle."
+     },
+     {
+      "key": "ampleur",
+      "title": "Quelle ampleur ?",
+      "text": "La capacité prévue [F2] équivaut à 0,57 % de la production minière mondiale 2025e [C1] [D1] et à 4,81 % de celle du Pérou [C2] [D37]."
+     },
+     {
+      "key": "duree",
+      "title": "Combien de temps ?",
+      "text": "Long terme : la construction pourrait glisser à fin 2028 ou 2029 [F3], information en source unique. Hypothèse : pas de production avant la fin de la décennie."
+     },
+     {
+      "key": "substitution",
+      "title": "Substitution ?",
+      "text": "Pas d'effet sur l'offre actuelle. Le signal plus large concerne le Pérou, 11,74 % de l'offre minière mondiale [D38] : l'essor de la mine artisanale y freine les nouveaux projets."
+     },
+     {
+      "key": "prix_risque",
+      "title": "Prix et risque",
+      "text": "Pas d'effet sur le prix spot. Comme pour Reko Diq, l'effet porte sur l'offre future et la partie longue de la courbe. À surveiller : l'évacuation effective du site et la reprise des études environnementales."
+     }
+    ]
+   },
+   "computed": [
+    {
+     "id": "C1",
+     "label": "Capacité de Los Chancas / production minière mondiale 2025e",
+     "formula": "130000 / 1000 / 23000 * 100",
+     "unit": "%",
+     "value": 0.57,
+     "source_label": "Calcul (code)",
+     "source_url": ""
+    },
+    {
+     "id": "C2",
+     "label": "Capacité de Los Chancas / production minière du Pérou 2025e",
+     "formula": "130000 / 1000 / 2700 * 100",
+     "unit": "%",
+     "value": 4.81,
+     "source_label": "Calcul (code)",
+     "source_url": ""
+    }
+   ],
+   "facts": [
+    {
+     "id": "F1",
+     "status": "confirme",
+     "claim": "Environ 250 mineurs illégaux occupent la concession de Los Chancas, ce qui empêche le lancement de la construction.",
+     "evidence": [
+      {
+       "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/southern-copper-says-perus-los-chancas-start-hinges-removal-illegal",
+       "domain": "kitco.com",
+       "origin": "reuters",
+       "quote": "about 250 illegal miners are operating inside the Los Chancas concession",
+       "match_score": 100.0
+      },
+      {
+       "url": "https://news.metal.com/newscontent/77WJAN6N7IGYLK52UM22WGZNSOR4QGUGZLOKHWA-southern-copper-los-chancas-blocked-by-illegal-miners",
+       "domain": "news.metal.com",
+       "origin": "news.metal.com",
+       "quote": "approximately 250 illegal miners occupy the Los Chancas concession",
+       "match_score": 100.0
+      }
+     ]
+    },
+    {
+     "id": "F2",
+     "status": "confirme",
+     "claim": "Le projet est conçu pour produire environ 130 000 t de cuivre par an.",
+     "evidence": [
+      {
+       "url": "https://mining.com/?p=1123460",
+       "domain": "mining.com",
+       "origin": "mining.com",
+       "quote": "Los Chancas would produce some 130,000 tons of copper a year",
+       "match_score": 100.0
+      },
+      {
+       "url": "https://gestion.pe/economia/en-las-montanas-de-peru-el-auge-de-la-mineria-artesanal-frustra-plan-de-gigante-del-cobre-noticia/",
+       "domain": "gestion.pe",
+       "origin": "gestion.pe",
+       "quote": "producir en Los Chancas unas 130,000 toneladas anuales de cobre",
+       "match_score": 100.0
+      }
+     ]
+    },
+    {
+     "id": "F3",
+     "status": "source_unique",
+     "claim": "Le blocage pourrait repousser la construction à fin 2028 ou 2029.",
+     "evidence": [
+      {
+       "url": "https://finimize.com/content/illegal-miners-put-southern-coppers-peru-project-on-pause",
+       "domain": "finimize.com",
+       "origin": "reuters",
+       "quote": "could delay construction to late 2028 or 2029",
+       "match_score": 100.0
+      }
+     ]
+    }
+   ],
+   "analysis_withheld_reason": null,
+   "control": {
+    "passed": true,
+    "issues": [],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-06T17:00:00+00:00"
+   },
+   "seed": true
+  }
+ ],
+ "market": {
+  "label": "Plus haut 2026 du cuivre LME (cash)",
+  "value": 14850,
+  "unit": "$/t",
+  "date": "2026-08-17",
+  "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/102026-lme-week-copper-supply-struggles-to-keep-pace-with-electrification-demand",
+  "source": "S&P Global Energy, 20 oct. 2026"
+ }
 }

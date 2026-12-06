@@ -1,30 +1,12 @@
 {
- "updated": "2026-12-06T20:56:50+00:00",
+ "updated": "2026-12-06T17:00:00+00:00",
  "offline": false,
+ "seed": true,
  "trace": [
   {
-   "agent": "collecteur",
-   "out": 0
-  },
-  {
-   "agent": "extracteur",
-   "out": 0
-  },
-  {
-   "agent": "verificateur",
-   "confirmes": 0,
-   "source_unique": 0,
-   "rejetes": 0
-  },
-  {
-   "agent": "resumeur+analyste",
-   "evenements": 0
-  },
-  {
-   "agent": "controleur",
-   "valides": 0
+   "agent": "amorcage_manuel",
+   "note": "Événements rédigés à la main le 6 déc. 2026 et passés par les contrôles par code ; remplacés au premier run du pipeline."
   }
  ],
- "llm_calls": {},
  "rejected": []
 }

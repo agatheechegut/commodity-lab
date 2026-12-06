@@ -9,7 +9,7 @@ from pathlib import Path
 
 def test_end_to_end_offline():
     log = run("copper", offline=True, days=3)
-    ev = json.loads((OUT / "copper-events.json").read_text())["events"]
+    ev = json.loads((OUT / "copper-events.json").read_text(encoding="utf-8"))["events"]
     assert len(ev) == 1
     e = ev[0]
     # la fonderie Omega (citation inventée) est rejetée et listée
@@ -30,3 +30,14 @@ def test_controller_blocks_invented_number():
     rep = control(llm, "E", Summary(event_id="E", bullets=["a [F1]"]), ana, [f], {120000.0}, {"F1"})
     assert not rep.passed
     assert "350000" in rep.ungrounded_numbers and "F7" in rep.unknown_refs
+
+
+def test_empty_run_keeps_previous_events(monkeypatch):
+    """Un run qui ne trouve rien ne doit pas effacer les événements publiés."""
+    run("copper", offline=True, days=3)
+    before = (OUT / "copper-events.json").read_text(encoding="utf-8")
+    import pipeline.agents.collector as C
+    monkeypatch.setattr(C, "load_fixture_articles", lambda path, groups: [])
+    log = run("copper", offline=True, days=3)
+    assert (OUT / "copper-events.json").read_text(encoding="utf-8") == before
+    assert any(t.get("agent") == "publication" for t in log["trace"])

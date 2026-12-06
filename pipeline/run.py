@@ -42,7 +42,7 @@ def _cluster(facts, sites_by_id) -> list[Event]:
     return events
 
 
-def run(commodity: str, offline: bool, days: int, data_only: bool = False,
+def run(commodity: str, offline: bool, days: int = 4, data_only: bool = False,
         max_articles: int = 12, max_calls: int | None = None) -> dict:
     out = OUT if not offline else ROOT / ".cache" / "offline"
     cfg = yaml.safe_load((ROOT / f"pipeline/config/commodities/{commodity}.yaml").read_text(encoding="utf-8"))
@@ -132,8 +132,15 @@ def run(commodity: str, offline: bool, days: int, data_only: bool = False,
     trace.append({"agent": "resumeur+analyste", "evenements": len(published)})
     trace.append({"agent": "controleur", "valides": sum(1 for p in published if p["control"]["passed"])})
 
-    (out / f"{commodity}-events.json").write_text(json.dumps({"updated": now, "events": published},
-                                                            ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+    ev_path = out / f"{commodity}-events.json"
+    if published or not ev_path.exists():
+        ev_path.write_text(json.dumps({"updated": now, "events": published},
+                                      ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+    else:
+        # Garde-fou : un run sans événement (flux vides, quotas épuisés) n'efface jamais
+        # les événements déjà publiés. Seul le journal du run est mis à jour.
+        trace.append({"agent": "publication", "note": "aucun nouvel événement : événements précédents conservés"})
+        print("[run] aucun événement publié : le fichier existant est conservé")
     run_log = {"updated": now, "offline": offline, "trace": trace,
                "llm_calls": getattr(llm, "used", {}),
                "rejected": [{"id": f.id, "url": articles[f.article_id].url, "claim": f.claim, "reason": f.reject_reason}
@@ -146,7 +153,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--commodity", default="copper")
     p.add_argument("--offline", action="store_true")
-    p.add_argument("--days", type=int, default=3)
+    p.add_argument("--days", type=int, default=4)
     p.add_argument("--data-only", action="store_true", help="couche données seule, sans LLM")
     p.add_argument("--max-articles", type=int, default=12, help="plafond d'articles par run (quotas gratuits)")
     p.add_argument("--max-calls", type=int, default=None, help="plafond d'appels par fournisseur et par run")

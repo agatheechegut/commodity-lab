@@ -71,7 +71,7 @@ kbd{font:12px Inter,sans-serif;border:1px solid var(--line);border-radius:5px;pa
 .loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted)}
 
 /* panneau latéral */
-.side{background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain;position:relative}
+.side{background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;position:relative}
 @media(max-width:900px){.side{border-left:0;border-top:1px solid var(--line)}}
 .sec{padding:18px 20px;border-bottom:1px solid var(--line)}
 .eyebrow{font-size:12.5px;color:var(--muted);margin-bottom:6px}
