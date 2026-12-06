@@ -1,0 +1,20 @@
+country,iso_num,mine_2024_kt,mine_2025e_kt,refinery_2024_kt,refinery_2025e_kt,reserves_kt,source_url,source_label,retrieved
+United States,840,1050,1000,921,850,47000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Australia,036,765,730,434,460,100000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Canada,124,515,500,324,320,7000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Chile,152,5510,5300,1940,1700,180000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+China,156,1840,1800,12400,14000,41000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Congo (Kinshasa),180,2990,3200,2560,2800,80000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Germany,276,,,597,610,,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+India,356,27,23,545,620,2200,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Indonesia,360,1010,710,349,400,21000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Japan,392,,,1570,1400,,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Kazakhstan,398,724,710,498,500,20000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+"Korea, Republic of",410,,,604,610,,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Mexico,484,717,690,489,480,53000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Peru,604,2740,2700,385,340,85000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Poland,616,400,410,589,560,33000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Russia,643,1020,1300,896,950,80000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Zambia,894,823,940,189,270,21000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+Other countries,,2850,3000,2310,2100,210000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06
+World total (rounded),,23000,23000,27600,29000,980000,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf,USGS Mineral Commodity Summaries 2026 - Copper,2026-12-06

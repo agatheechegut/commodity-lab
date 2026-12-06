@@ -1,0 +1,8 @@
+[
+ {"url": "https://news-a.example/zeta-mine-strike", "title": "Strike halts Zeta copper mine (FICTIF)", "published": "2026-12-01T08:00:00Z", "feed": "fixture",
+  "text": "FICTIONAL TEST ARTICLE. Workers at the Zeta copper mine in northern Chile walked off the job on Monday after wage talks collapsed, the union said. The Zeta mine produced about 120,000 tonnes of copper last year, according to the operator. Management said concentrate shipments from the port would be delayed while the stoppage lasts. The union said the strike would continue until a new offer is tabled. Analysts noted that smelters in Asia have limited inventories of concentrate."},
+ {"url": "https://news-b.example/zeta-strike-update", "title": "Zeta mine strike enters second day (FICTIF)", "published": "2026-12-02T09:00:00Z", "feed": "fixture",
+  "text": "FICTIONAL TEST ARTICLE. The strike at the Zeta copper mine entered its second day on Tuesday, with output fully halted according to two people familiar with the matter. The mine is one of the mid-sized operations in the Antofagasta region. No new talks have been scheduled. Government officials urged both sides to return to the table quickly to avoid lasting damage to exports."},
+ {"url": "https://wire.example/omega-smelter", "title": "Omega smelter maintenance (FICTIF)", "published": "2026-12-02T10:00:00Z", "feed": "fixture",
+  "text": "FICTIONAL TEST ARTICLE. The Omega smelter began a scheduled maintenance period this week, its owner said in a statement. The company did not give a duration for the works. Local suppliers expect normal activity to resume afterwards."}
+]

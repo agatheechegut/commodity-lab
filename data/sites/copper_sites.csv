@@ -1,0 +1,11 @@
+id,name,country,iso_num,lat,lon,stage,coord_precision,note
+escondida,Escondida,Chile,152,-24.27,-69.07,production,approx,Coordonnées approximatives - à confirmer via USGS MRDS
+collahuasi,Collahuasi,Chile,152,-20.98,-68.70,production,approx,Coordonnées approximatives - à confirmer via USGS MRDS
+kamoa-kakula,Kamoa-Kakula,Congo (Kinshasa),180,-10.77,25.88,production,approx,Coordonnées approximatives - à confirmer via USGS MRDS
+grasberg,Grasberg,Indonesia,360,-4.05,137.11,production,approx,Coordonnées approximatives - à confirmer via USGS MRDS
+antamina,Antamina,Peru,604,-9.54,-77.05,production,approx,Coordonnées approximatives - à confirmer via USGS MRDS
+cerro-verde,Cerro Verde,Peru,604,-16.53,-71.60,production,approx,Coordonnées approximatives - à confirmer via USGS MRDS
+los-chancas,Los Chancas,Peru,604,-14.15,-73.13,projet,approx,Région d'Apurímac - coordonnées approximatives
+oyu-tolgoi,Oyu Tolgoi,Mongolia,496,43.00,106.85,production,approx,Coordonnées approximatives - à confirmer via USGS MRDS
+reko-diq,Reko Diq,Pakistan,586,29.08,62.05,projet,approx,District de Chagai (Balochistan) - coordonnées approximatives
+kansanshi,Kansanshi,Zambia,894,-12.10,26.43,production,approx,Coordonnées approximatives - à confirmer via USGS MRDS

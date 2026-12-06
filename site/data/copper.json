@@ -1,0 +1,782 @@
+{
+ "commodity": "copper",
+ "name_fr": "Cuivre",
+ "unit": "kt (milliers de tonnes, contenu cuivre)",
+ "updated": "2026-12-06T16:35:47+00:00",
+ "production": [
+  {
+   "country": "United States",
+   "iso_num": "840",
+   "mine_2024_kt": 1050.0,
+   "mine_2025e_kt": 1000.0,
+   "refinery_2024_kt": 921.0,
+   "refinery_2025e_kt": 850.0,
+   "reserves_kt": 47000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Australia",
+   "iso_num": "036",
+   "mine_2024_kt": 765.0,
+   "mine_2025e_kt": 730.0,
+   "refinery_2024_kt": 434.0,
+   "refinery_2025e_kt": 460.0,
+   "reserves_kt": 100000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Canada",
+   "iso_num": "124",
+   "mine_2024_kt": 515.0,
+   "mine_2025e_kt": 500.0,
+   "refinery_2024_kt": 324.0,
+   "refinery_2025e_kt": 320.0,
+   "reserves_kt": 7000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Chile",
+   "iso_num": "152",
+   "mine_2024_kt": 5510.0,
+   "mine_2025e_kt": 5300.0,
+   "refinery_2024_kt": 1940.0,
+   "refinery_2025e_kt": 1700.0,
+   "reserves_kt": 180000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "China",
+   "iso_num": "156",
+   "mine_2024_kt": 1840.0,
+   "mine_2025e_kt": 1800.0,
+   "refinery_2024_kt": 12400.0,
+   "refinery_2025e_kt": 14000.0,
+   "reserves_kt": 41000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Congo (Kinshasa)",
+   "iso_num": "180",
+   "mine_2024_kt": 2990.0,
+   "mine_2025e_kt": 3200.0,
+   "refinery_2024_kt": 2560.0,
+   "refinery_2025e_kt": 2800.0,
+   "reserves_kt": 80000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Germany",
+   "iso_num": "276",
+   "mine_2024_kt": null,
+   "mine_2025e_kt": null,
+   "refinery_2024_kt": 597.0,
+   "refinery_2025e_kt": 610.0,
+   "reserves_kt": null,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "India",
+   "iso_num": "356",
+   "mine_2024_kt": 27.0,
+   "mine_2025e_kt": 23.0,
+   "refinery_2024_kt": 545.0,
+   "refinery_2025e_kt": 620.0,
+   "reserves_kt": 2200.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Indonesia",
+   "iso_num": "360",
+   "mine_2024_kt": 1010.0,
+   "mine_2025e_kt": 710.0,
+   "refinery_2024_kt": 349.0,
+   "refinery_2025e_kt": 400.0,
+   "reserves_kt": 21000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Japan",
+   "iso_num": "392",
+   "mine_2024_kt": null,
+   "mine_2025e_kt": null,
+   "refinery_2024_kt": 1570.0,
+   "refinery_2025e_kt": 1400.0,
+   "reserves_kt": null,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Kazakhstan",
+   "iso_num": "398",
+   "mine_2024_kt": 724.0,
+   "mine_2025e_kt": 710.0,
+   "refinery_2024_kt": 498.0,
+   "refinery_2025e_kt": 500.0,
+   "reserves_kt": 20000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Korea, Republic of",
+   "iso_num": "410",
+   "mine_2024_kt": null,
+   "mine_2025e_kt": null,
+   "refinery_2024_kt": 604.0,
+   "refinery_2025e_kt": 610.0,
+   "reserves_kt": null,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Mexico",
+   "iso_num": "484",
+   "mine_2024_kt": 717.0,
+   "mine_2025e_kt": 690.0,
+   "refinery_2024_kt": 489.0,
+   "refinery_2025e_kt": 480.0,
+   "reserves_kt": 53000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Peru",
+   "iso_num": "604",
+   "mine_2024_kt": 2740.0,
+   "mine_2025e_kt": 2700.0,
+   "refinery_2024_kt": 385.0,
+   "refinery_2025e_kt": 340.0,
+   "reserves_kt": 85000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Poland",
+   "iso_num": "616",
+   "mine_2024_kt": 400.0,
+   "mine_2025e_kt": 410.0,
+   "refinery_2024_kt": 589.0,
+   "refinery_2025e_kt": 560.0,
+   "reserves_kt": 33000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Russia",
+   "iso_num": "643",
+   "mine_2024_kt": 1020.0,
+   "mine_2025e_kt": 1300.0,
+   "refinery_2024_kt": 896.0,
+   "refinery_2025e_kt": 950.0,
+   "reserves_kt": 80000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Zambia",
+   "iso_num": "894",
+   "mine_2024_kt": 823.0,
+   "mine_2025e_kt": 940.0,
+   "refinery_2024_kt": 189.0,
+   "refinery_2025e_kt": 270.0,
+   "reserves_kt": 21000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "Other countries",
+   "iso_num": "",
+   "mine_2024_kt": 2850.0,
+   "mine_2025e_kt": 3000.0,
+   "refinery_2024_kt": 2310.0,
+   "refinery_2025e_kt": 2100.0,
+   "reserves_kt": 210000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "country": "World total (rounded)",
+   "iso_num": "",
+   "mine_2024_kt": 23000.0,
+   "mine_2025e_kt": 23000.0,
+   "refinery_2024_kt": 27600.0,
+   "refinery_2025e_kt": 29000.0,
+   "reserves_kt": 980000.0,
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "retrieved": "2026-12-06"
+  }
+ ],
+ "datapoints": [
+  {
+   "id": "D1",
+   "label": "Production minière mondiale de cuivre 2025e",
+   "value": 23000.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D2",
+   "label": "Production raffinée mondiale de cuivre 2025e",
+   "value": 29000.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D3",
+   "label": "Réserves mondiales de cuivre",
+   "value": 980000.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D4",
+   "label": "Production minière États-Unis 2025e",
+   "value": 1000.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D5",
+   "label": "Part de États-Unis dans la production minière mondiale 2025e",
+   "value": 4.35,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "1000 / 23000 × 100"
+  },
+  {
+   "id": "D6",
+   "label": "Part de États-Unis dans le raffinage mondial 2025e",
+   "value": 2.93,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "850 / 29000 × 100"
+  },
+  {
+   "id": "D7",
+   "label": "Production minière Australie 2025e",
+   "value": 730.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D8",
+   "label": "Part de Australie dans la production minière mondiale 2025e",
+   "value": 3.17,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "730 / 23000 × 100"
+  },
+  {
+   "id": "D9",
+   "label": "Part de Australie dans le raffinage mondial 2025e",
+   "value": 1.59,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "460 / 29000 × 100"
+  },
+  {
+   "id": "D10",
+   "label": "Production minière Canada 2025e",
+   "value": 500.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D11",
+   "label": "Part de Canada dans la production minière mondiale 2025e",
+   "value": 2.17,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "500 / 23000 × 100"
+  },
+  {
+   "id": "D12",
+   "label": "Part de Canada dans le raffinage mondial 2025e",
+   "value": 1.1,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "320 / 29000 × 100"
+  },
+  {
+   "id": "D13",
+   "label": "Production minière Chili 2025e",
+   "value": 5300.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D14",
+   "label": "Part de Chili dans la production minière mondiale 2025e",
+   "value": 23.04,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "5300 / 23000 × 100"
+  },
+  {
+   "id": "D15",
+   "label": "Part de Chili dans le raffinage mondial 2025e",
+   "value": 5.86,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "1700 / 29000 × 100"
+  },
+  {
+   "id": "D16",
+   "label": "Production minière Chine 2025e",
+   "value": 1800.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D17",
+   "label": "Part de Chine dans la production minière mondiale 2025e",
+   "value": 7.83,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "1800 / 23000 × 100"
+  },
+  {
+   "id": "D18",
+   "label": "Part de Chine dans le raffinage mondial 2025e",
+   "value": 48.28,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "14000 / 29000 × 100"
+  },
+  {
+   "id": "D19",
+   "label": "Production minière RD Congo 2025e",
+   "value": 3200.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D20",
+   "label": "Part de RD Congo dans la production minière mondiale 2025e",
+   "value": 13.91,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "3200 / 23000 × 100"
+  },
+  {
+   "id": "D21",
+   "label": "Part de RD Congo dans le raffinage mondial 2025e",
+   "value": 9.66,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "2800 / 29000 × 100"
+  },
+  {
+   "id": "D22",
+   "label": "Part de Allemagne dans le raffinage mondial 2025e",
+   "value": 2.1,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "610 / 29000 × 100"
+  },
+  {
+   "id": "D23",
+   "label": "Production minière Inde 2025e",
+   "value": 23.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D24",
+   "label": "Part de Inde dans la production minière mondiale 2025e",
+   "value": 0.1,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "23 / 23000 × 100"
+  },
+  {
+   "id": "D25",
+   "label": "Part de Inde dans le raffinage mondial 2025e",
+   "value": 2.14,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "620 / 29000 × 100"
+  },
+  {
+   "id": "D26",
+   "label": "Production minière Indonésie 2025e",
+   "value": 710.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D27",
+   "label": "Part de Indonésie dans la production minière mondiale 2025e",
+   "value": 3.09,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "710 / 23000 × 100"
+  },
+  {
+   "id": "D28",
+   "label": "Part de Indonésie dans le raffinage mondial 2025e",
+   "value": 1.38,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "400 / 29000 × 100"
+  },
+  {
+   "id": "D29",
+   "label": "Part de Japon dans le raffinage mondial 2025e",
+   "value": 4.83,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "1400 / 29000 × 100"
+  },
+  {
+   "id": "D30",
+   "label": "Production minière Kazakhstan 2025e",
+   "value": 710.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D31",
+   "label": "Part de Kazakhstan dans la production minière mondiale 2025e",
+   "value": 3.09,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "710 / 23000 × 100"
+  },
+  {
+   "id": "D32",
+   "label": "Part de Kazakhstan dans le raffinage mondial 2025e",
+   "value": 1.72,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "500 / 29000 × 100"
+  },
+  {
+   "id": "D33",
+   "label": "Part de Corée du Sud dans le raffinage mondial 2025e",
+   "value": 2.1,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "610 / 29000 × 100"
+  },
+  {
+   "id": "D34",
+   "label": "Production minière Mexique 2025e",
+   "value": 690.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D35",
+   "label": "Part de Mexique dans la production minière mondiale 2025e",
+   "value": 3.0,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "690 / 23000 × 100"
+  },
+  {
+   "id": "D36",
+   "label": "Part de Mexique dans le raffinage mondial 2025e",
+   "value": 1.66,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "480 / 29000 × 100"
+  },
+  {
+   "id": "D37",
+   "label": "Production minière Pérou 2025e",
+   "value": 2700.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D38",
+   "label": "Part de Pérou dans la production minière mondiale 2025e",
+   "value": 11.74,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "2700 / 23000 × 100"
+  },
+  {
+   "id": "D39",
+   "label": "Part de Pérou dans le raffinage mondial 2025e",
+   "value": 1.17,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "340 / 29000 × 100"
+  },
+  {
+   "id": "D40",
+   "label": "Production minière Pologne 2025e",
+   "value": 410.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D41",
+   "label": "Part de Pologne dans la production minière mondiale 2025e",
+   "value": 1.78,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "410 / 23000 × 100"
+  },
+  {
+   "id": "D42",
+   "label": "Part de Pologne dans le raffinage mondial 2025e",
+   "value": 1.93,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "560 / 29000 × 100"
+  },
+  {
+   "id": "D43",
+   "label": "Production minière Russie 2025e",
+   "value": 1300.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D44",
+   "label": "Part de Russie dans la production minière mondiale 2025e",
+   "value": 5.65,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "1300 / 23000 × 100"
+  },
+  {
+   "id": "D45",
+   "label": "Part de Russie dans le raffinage mondial 2025e",
+   "value": 3.28,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "950 / 29000 × 100"
+  },
+  {
+   "id": "D46",
+   "label": "Production minière Zambie 2025e",
+   "value": 940.0,
+   "unit": "kt",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": null
+  },
+  {
+   "id": "D47",
+   "label": "Part de Zambie dans la production minière mondiale 2025e",
+   "value": 4.09,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "940 / 23000 × 100"
+  },
+  {
+   "id": "D48",
+   "label": "Part de Zambie dans le raffinage mondial 2025e",
+   "value": 0.93,
+   "unit": "%",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+   "source_label": "USGS Mineral Commodity Summaries 2026 - Copper",
+   "formula": "270 / 29000 × 100"
+  }
+ ],
+ "sites": [
+  {
+   "id": "escondida",
+   "name": "Escondida",
+   "country": "Chile",
+   "iso_num": "152",
+   "lat": -24.27,
+   "lon": -69.07,
+   "stage": "production",
+   "coord_precision": "approx",
+   "note": "Coordonnées approximatives - à confirmer via USGS MRDS"
+  },
+  {
+   "id": "collahuasi",
+   "name": "Collahuasi",
+   "country": "Chile",
+   "iso_num": "152",
+   "lat": -20.98,
+   "lon": -68.7,
+   "stage": "production",
+   "coord_precision": "approx",
+   "note": "Coordonnées approximatives - à confirmer via USGS MRDS"
+  },
+  {
+   "id": "kamoa-kakula",
+   "name": "Kamoa-Kakula",
+   "country": "Congo (Kinshasa)",
+   "iso_num": "180",
+   "lat": -10.77,
+   "lon": 25.88,
+   "stage": "production",
+   "coord_precision": "approx",
+   "note": "Coordonnées approximatives - à confirmer via USGS MRDS"
+  },
+  {
+   "id": "grasberg",
+   "name": "Grasberg",
+   "country": "Indonesia",
+   "iso_num": "360",
+   "lat": -4.05,
+   "lon": 137.11,
+   "stage": "production",
+   "coord_precision": "approx",
+   "note": "Coordonnées approximatives - à confirmer via USGS MRDS"
+  },
+  {
+   "id": "antamina",
+   "name": "Antamina",
+   "country": "Peru",
+   "iso_num": "604",
+   "lat": -9.54,
+   "lon": -77.05,
+   "stage": "production",
+   "coord_precision": "approx",
+   "note": "Coordonnées approximatives - à confirmer via USGS MRDS"
+  },
+  {
+   "id": "cerro-verde",
+   "name": "Cerro Verde",
+   "country": "Peru",
+   "iso_num": "604",
+   "lat": -16.53,
+   "lon": -71.6,
+   "stage": "production",
+   "coord_precision": "approx",
+   "note": "Coordonnées approximatives - à confirmer via USGS MRDS"
+  },
+  {
+   "id": "los-chancas",
+   "name": "Los Chancas",
+   "country": "Peru",
+   "iso_num": "604",
+   "lat": -14.15,
+   "lon": -73.13,
+   "stage": "projet",
+   "coord_precision": "approx",
+   "note": "Région d'Apurímac - coordonnées approximatives"
+  },
+  {
+   "id": "oyu-tolgoi",
+   "name": "Oyu Tolgoi",
+   "country": "Mongolia",
+   "iso_num": "496",
+   "lat": 43.0,
+   "lon": 106.85,
+   "stage": "production",
+   "coord_precision": "approx",
+   "note": "Coordonnées approximatives - à confirmer via USGS MRDS"
+  },
+  {
+   "id": "reko-diq",
+   "name": "Reko Diq",
+   "country": "Pakistan",
+   "iso_num": "586",
+   "lat": 29.08,
+   "lon": 62.05,
+   "stage": "projet",
+   "coord_precision": "approx",
+   "note": "District de Chagai (Balochistan) - coordonnées approximatives"
+  },
+  {
+   "id": "kansanshi",
+   "name": "Kansanshi",
+   "country": "Zambia",
+   "iso_num": "894",
+   "lat": -12.1,
+   "lon": 26.43,
+   "stage": "production",
+   "coord_precision": "approx",
+   "note": "Coordonnées approximatives - à confirmer via USGS MRDS"
+  }
+ ]
+}

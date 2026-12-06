@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Commodity Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><i aria-hidden="true"></i>Commodity Lab</div>
+  <nav class="tabs" role="tablist" aria-label="Vues">
+    <button class="tab" role="tab" data-view="carte" aria-selected="true">Carte</button>
+    <button class="tab" role="tab" data-view="pipeline" aria-selected="false">Méthode et agents</button>
+  </nav>
+  <div class="tabs" aria-label="Matières premières">
+    <button class="tab" aria-selected="true" title="Matière active">Cuivre</button>
+    <button class="tab" disabled title="Prochaine étape">Pétrole</button>
+    <button class="tab" disabled title="Prochaine étape">Blé</button>
+    <button class="tab" disabled title="Prochaine étape">Gaz</button>
+  </div>
+  <div class="spacer"></div>
+  <button class="kbtn" id="openCmd" aria-label="Rechercher">Rechercher un pays, un site, un événement <kbd>Ctrl K</kbd></button>
+</header>
+
+<main id="v-carte" class="app view">
+  <section class="mapwrap" aria-label="Carte du cuivre">
+    <div class="loading" id="loading">Chargement de la carte…</div>
+    <svg id="map" role="img" aria-label="Carte du monde colorée selon la part de chaque pays"></svg>
+    <div class="ctrl">
+      <div class="seg" role="group" aria-label="Indicateur">
+        <button data-mode="mine" aria-pressed="true">Production minière</button>
+        <button data-mode="refinery" aria-pressed="false">Raffinage</button>
+        <button data-mode="reserves" aria-pressed="false">Réserves</button>
+      </div>
+    </div>
+    <div class="zoom">
+      <button id="zin" aria-label="Zoomer">+</button>
+      <button id="zout" aria-label="Dézoomer">−</button>
+      <button id="zreset" aria-label="Vue monde">⟲</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="tip" id="tip" role="status"></div>
+  </section>
+
+  <aside class="side" id="side">
+    <div id="overview"></div>
+    <div class="drawer" id="drawer" aria-live="polite"></div>
+  </aside>
+</main>
+
+<main id="v-pipeline" class="view" hidden>
+  <div class="pipe">
+    <h1>Six agents, et des contrôles qui ne font confiance à aucun d'eux</h1>
+    <p class="lede">Chaque nuit, GitHub Actions lance la chaîne ci-dessous. Les chiffres viennent de la couche données (USGS, Comtrade, EIA), jamais d'un modèle. Les modèles lisent, résument et raisonnent ; le code vérifie.</p>
+    <div class="chain" id="chain"></div>
+    <div class="rules">
+      <div class="rule"><h3>Citation vérifiée par code</h3><p>Chaque fait porte une citation exacte. Le code la recherche dans le texte de la page ; introuvable, le fait est rejeté.</p></div>
+      <div class="rule"><h3>Deux origines, pas deux URL</h3><p>Une dépêche Reuters reprise par trois sites reste une seule source. « Confirmé » exige deux origines indépendantes.</p></div>
+      <div class="rule"><h3>Aucun chiffre inventé</h3><p>Tout chiffre du résumé ou de l'analyse doit exister dans un fait vérifié ou dans les données. Les calculs sont des formules exécutées par code.</p></div>
+      <div class="rule"><h3>Résumé d'abord, analyse ensuite</h3><p>Le lecteur voit les faits avant l'interprétation. Une analyse qui échoue au contrôle est retirée ; le résumé reste.</p></div>
+    </div>
+    <div class="log" id="runlog"></div>
+  </div>
+</main>
+
+<div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Recherche">
+  <div class="cmdbox">
+    <input id="cmdq" placeholder="Pays, site ou événement…" autocomplete="off">
+    <div class="cmdres" id="cmdres" role="listbox"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

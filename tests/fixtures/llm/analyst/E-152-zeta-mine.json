@@ -1,0 +1,8 @@
+{"event_id":"E-152-zeta-mine","calculations":[{"id":"C1","label":"Part de Zeta dans la production minière mondiale","formula":"120000 / 1000 / 23000 * 100","unit":"%"}],
+ "sections":[
+  {"key":"quoi","title":"Que s'est-il passé ?","text":"Arrêt complet d'une mine (maillon extraction) pour cause de grève [F1] [F3]."},
+  {"key":"ampleur","title":"Quelle ampleur ?","text":"Environ {C1} % de la production minière mondiale de 2025 [C1] [D1], chiffre de production en source unique [F2]."},
+  {"key":"duree","title":"Combien de temps ?","text":"Aucune nouvelle négociation n'est prévue [F3] ; hypothèse : arrêt de quelques semaines."},
+  {"key":"substitution","title":"Substitution ?","text":"Hypothèse : les fonderies puisent dans leurs stocks de concentré à court terme."},
+  {"key":"prix_risque","title":"Prix et risque","text":"Effet prix probablement faible vu la taille [C1] ; à surveiller : frais de traitement (TC/RC) du concentré."}],
+ "impact_direction":"haussier","horizon":"court terme","confidence":0.55}

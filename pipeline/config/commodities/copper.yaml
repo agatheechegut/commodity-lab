@@ -1,0 +1,24 @@
+id: copper
+name_fr: Cuivre
+group: metals
+keywords: [copper, cuivre, cobre, "Cu ", smelter, concentrate, cathode, "treatment charge", "TC/RC"]
+exclude_keywords: [copperhead]
+data:
+  production_csv: data/sources/usgs_mcs2026_copper.csv
+  sites_csv: data/sites/copper_sites.csv
+  unit: kt (milliers de tonnes, contenu cuivre)
+# Flux RSS publics. Chaque domaine compte comme une source indépendante distincte.
+feeds:
+  - name: MINING.COM - Copper
+    url: https://www.mining.com/commodity/copper/feed/
+  - name: Google News - copper mine
+    url: https://news.google.com/rss/search?q=copper+mine&hl=en-US&gl=US&ceid=US:en
+  - name: Google News - copper smelter
+    url: https://news.google.com/rss/search?q=copper+smelter&hl=en-US&gl=US&ceid=US:en
+  - name: Google News - cuivre mine
+    url: https://news.google.com/rss/search?q=cuivre+mine&hl=fr&gl=FR&ceid=FR:fr
+  - name: SMM - copper
+    url: https://news.metal.com/rss/copper
+# Domaines considérés comme une même source (reprises d'agence)
+syndication_groups:
+  reuters: [reuters.com, ctvnews.ca, devdiscourse.com, engineeringnews.co.za, mining.com/web, brecorder.com]
