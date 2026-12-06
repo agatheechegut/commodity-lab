@@ -42,7 +42,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}          # optionnel, gratuit : secours si quota atteint
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # optionnel, payant
           LLM_PROVIDERS: github,groq                        # ajouter ",anthropic" pour utiliser Claude
-        run: python -m pipeline.run --commodity copper --days 2 --max-articles 12
+        run: python -m pipeline.run --commodity copper --days 4 --max-articles 12
 
       - name: Commit des données
         if: github.event_name != 'push'
@@ -51,6 +51,7 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add site/data
           git diff --cached --quiet || git commit -m "data: run du $(date -u +%F)"
+          git pull --rebase origin main
           git push
 
       - uses: actions/configure-pages@v5
