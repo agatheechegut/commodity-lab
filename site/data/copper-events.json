@@ -1,321 +1,1770 @@
 {
- "updated": "2026-12-06T17:00:00+00:00",
- "seed": true,
+ "updated": "2026-12-08T21:41:00+00:00",
  "events": [
   {
    "event": {
-    "id": "E-reko-diq",
+    "id": "E-124-horne-smelter",
     "commodity": "copper",
-    "title": "Attaque et prise d'otages sur le camp de Reko Diq (Pakistan)",
-    "date": "2026-12-04",
-    "site_id": "reko-diq",
-    "country_iso": "586",
-    "lat": 29.08,
-    "lon": 62.05,
-    "status": "confirme"
+    "title": "Le fondeur Horne, unique au Canada",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F2"
+    ],
+    "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-reko-diq",
-    "title": "Attaque et prise d'otages sur le camp de Reko Diq (Pakistan)",
+    "event_id": "E-124-horne-smelter",
+    "title": "Le fondeur Horne, unique au Canada",
     "bullets": [
-     "Des militants ont attaqué un camp du projet cuivre-or Reko Diq de Barrick au Balouchistan et pris plusieurs personnes en otage, dont des ressortissants étrangers. [F1]",
-     "Reko Diq n'est pas une mine en activité : le premier cuivre était prévu pour 2028. [F2]",
-     "Barrick avait déjà ralenti le chantier et repoussé les travaux clés vers mi-2027 pour raisons de sécurité, selon MINING.COM. [F3]"
+     "Selon northernminer.com, le fondeur Horne serait le seul fondeur de cuivre du Canada [F2]",
+     "Cette situation ferait de Horne le fondeur de cuivre unique au sein du pays [F2]",
+     "L'information provient d'une source unique, northernminer.com, et n'est pas corroborée par d’autres sources [F2]"
     ]
    },
-   "analysis": {
-    "event_id": "E-reko-diq",
-    "impact_direction": "haussier",
-    "horizon": "long terme",
-    "confidence": 0.6,
-    "sections": [
-     {
-      "key": "quoi",
-      "title": "Que s'est-il passé ?",
-      "text": "Un incident de sécurité sur un projet en développement, pas sur une mine en production [F1] [F2]. Le maillon touché est le pipeline de nouvelle offre, pas l'offre actuelle. Plusieurs sites ont présenté l'événement comme un arrêt de mine : c'est inexact."
-     },
-     {
-      "key": "ampleur",
-      "title": "Quelle ampleur ?",
-      "text": "Offre retirée à court terme : nulle [F2]. À plein régime, le projet représenterait en moyenne 354,05 kt par an [C1] [F4], soit environ 1,54 % de la production minière mondiale 2025e [C2] [D1]."
-     },
-     {
-      "key": "duree",
-      "title": "Combien de temps ?",
-      "text": "Le calendrier était déjà glissant [F3]. Hypothèse : l'attaque rend plus probable un report du premier cuivre au-delà de 2028, ce qui décale cette offre à la fin de la décennie."
-     },
-     {
-      "key": "substitution",
-      "title": "Substitution ?",
-      "text": "Aucun besoin de substitution immédiat. Le vrai sujet est le stock de projets : chaque projet retardé réduit la marge de sécurité de l'offre future. Hypothèse : d'autres projets en zone à risque subiront une hausse de leur coût de capital."
-     },
-     {
-      "key": "prix_risque",
-      "title": "Prix et risque",
-      "text": "Effet sur le prix spot probablement négligeable, faute d'offre retirée [F2]. L'effet joue sur la partie longue de la courbe : un pipeline plus incertain soutient les contrats lointains. À surveiller : les annonces de Barrick sur la revue de sécurité [F3] et la prime de risque pays sur le financement du projet."
-     }
-    ]
-   },
-   "computed": [
-    {
-     "id": "C1",
-     "label": "Production moyenne annuelle de Reko Diq sur la durée de vie",
-     "formula": "13.1 * 1000 / 37",
-     "unit": "kt/an",
-     "value": 354.05,
-     "source_label": "Calcul (code)",
-     "source_url": ""
-    },
-    {
-     "id": "C2",
-     "label": "Part dans la production minière mondiale 2025e",
-     "formula": "C1 / 23000 * 100",
-     "unit": "%",
-     "value": 1.54,
-     "source_label": "Calcul (code)",
-     "source_url": ""
-    }
-   ],
+   "analysis": null,
+   "analysis_withheld_reason": "- Chiffres sans source : 24\n- Le fondeur Horne, seul smelter de cuivre du Canada, poursuit des travaux d’upgrade de ses installations est présenté comme un fait alors qu’il repose sur une source unique non corroborée\n- C1 rejeté : opérande non sourcé : 0.011",
+   "computed": [],
    "facts": [
     {
-     "id": "F1",
-     "status": "confirme",
-     "claim": "Des militants ont attaqué un camp du projet Reko Diq de Barrick et pris plusieurs personnes en otage, dont des étrangers.",
-     "evidence": [
-      {
-       "url": "https://www.ctvnews.ca/business/article/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/",
-       "domain": "ctvnews.ca",
-       "origin": "reuters",
-       "quote": "took several people hostage, including foreign nationals",
-       "match_score": 100.0
-      },
-      {
-       "url": "https://www.devdiscourse.com/article/international/4016881-militants-take-hostages-at-barrick-mining-project-in-pakistan",
-       "domain": "devdiscourse.com",
-       "origin": "reuters",
-       "quote": "Barrick Mining confirmed an attack at its Reko Diq project in Pakistan",
-       "match_score": 100.0
-      },
-      {
-       "url": "https://www.trtworld.com/article/24d30bab2c94",
-       "domain": "trtworld.com",
-       "origin": "trtworld.com",
-       "quote": "attacked a camp at Barrick Mining's Reko Diq copper-gold project",
-       "match_score": 100.0
-      }
-     ]
-    },
-    {
      "id": "F2",
-     "status": "confirme",
-     "claim": "Le projet n'est pas encore en production : le premier cuivre était attendu en 2028.",
+     "claim": "Le fondeur Horne est le seul fondeur de cuivre du Canada",
+     "quote": "Ongoing upgrades at Canada’s only copper smelter include...",
+     "article_id": "A342f4a4e0d",
+     "entities": [
+      "Horne smelter"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [],
      "evidence": [
       {
-       "url": "https://www.arabnews.pk/node/2638618",
-       "domain": "arabnews.pk",
-       "origin": "arabnews.pk",
-       "quote": "expected to begin production in 2028",
-       "match_score": 100.0
-      },
-      {
-       "url": "https://profit.pakistantoday.com.pk/2026/02/18/pakistan-reassures-barrick-gold-on-reko-diq-project-security-amid-recent-attacks-in-balochistan",
-       "domain": "profit.pakistantoday.com.pk",
-       "origin": "profit.pakistantoday.com.pk",
-       "quote": "is expected to begin production in 2028",
+       "article_id": "A342f4a4e0d",
+       "url": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Ongoing upgrades at Canada’s only copper smelter include...",
        "match_score": 100.0
       }
-     ]
-    },
-    {
-     "id": "F3",
+     ],
      "status": "source_unique",
-     "claim": "Barrick avait déjà ralenti le développement et repoussé les travaux clés vers mi-2027 en raison de la sécurité.",
-     "evidence": [
-      {
-       "url": "https://www.mining.com/pakistan-separatists-unravel-barricks-reko-diq-plans/",
-       "domain": "mining.com",
-       "origin": "mining.com",
-       "quote": "pushing key work towards mid-2027 as security conditions deteriorate",
-       "match_score": 100.0
-      }
-     ]
-    },
-    {
-     "id": "F4",
-     "status": "source_unique",
-     "claim": "Le plan minier prévoit environ 37 ans de production et environ 13,1 Mt de cuivre sur la durée de vie.",
-     "evidence": [
-      {
-       "url": "https://en.dailypakistan.com.pk/?p=343209",
-       "domain": "dailypakistan.com.pk",
-       "origin": "dailypakistan.com.pk",
-       "quote": "around 37 years of production, with previous estimates pointing to approximately 13.1 million tonnes",
-       "match_score": 100.0
-      }
-     ]
+     "reject_reason": null
     }
    ],
-   "analysis_withheld_reason": null,
    "control": {
-    "passed": true,
-    "issues": [],
-    "ungrounded_numbers": [],
+    "event_id": "E-124-horne-smelter",
+    "passed": false,
+    "issues": [
+     "Le fondeur Horne, seul smelter de cuivre du Canada, poursuit des travaux d’upgrade de ses installations est présenté comme un fait alors qu’il repose sur une source unique non corroborée",
+     "C1 rejeté : opérande non sourcé : 0.011"
+    ],
+    "ungrounded_numbers": [
+     "24"
+    ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-06T17:00:00+00:00"
-   },
-   "seed": true
+    "checked_at": "2026-12-08T21:54:08.853664Z"
+   }
   },
   {
    "event": {
-    "id": "E-los-chancas",
+    "id": "E-124-glencore",
     "commodity": "copper",
-    "title": "Los Chancas (Pérou) bloqué par des mineurs illégaux",
-    "date": "2026-12-03",
-    "site_id": "los-chancas",
-    "country_iso": "604",
-    "lat": -14.15,
-    "lon": -73.13,
-    "status": "confirme"
+    "title": "Reprise des travaux chez Horne",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F3"
+    ],
+    "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-los-chancas",
-    "title": "Los Chancas (Pérou) bloqué par des mineurs illégaux",
+    "event_id": "E-124-glencore",
+    "title": "Reprise des travaux chez Horne",
     "bullets": [
-     "Environ 250 mineurs illégaux occupent la concession de Los Chancas (Southern Copper, région d'Apurímac), qui ne peut pas entrer en construction. [F1]",
-     "Le projet est dimensionné pour environ 130 000 t de cuivre par an. [F2]",
-     "Selon Finimize, qui reprend Reuters, la construction pourrait glisser à fin 2028 ou 2029. [F3]"
+     "Selon northernminer.com, Glencore aurait repris les travaux au fondeur Horne six mois après l’annonce de la reprise. [F3]",
+     "La reprise des activités aurait eu lieu six mois après l’annonce initiale de la reprise. [F3]",
+     "Cette information provient d’une source unique, northernminer.com. [F3]"
     ]
    },
-   "analysis": {
-    "event_id": "E-los-chancas",
-    "impact_direction": "haussier",
-    "horizon": "long terme",
-    "confidence": 0.55,
-    "sections": [
-     {
-      "key": "quoi",
-      "title": "Que s'est-il passé ?",
-      "text": "Un conflit foncier avec l'exploitation minière artisanale bloque un projet avant construction [F1]. Maillon touché : nouvelle offre minière, pas l'offre actuelle."
-     },
-     {
-      "key": "ampleur",
-      "title": "Quelle ampleur ?",
-      "text": "La capacité prévue [F2] équivaut à 0,57 % de la production minière mondiale 2025e [C1] [D1] et à 4,81 % de celle du Pérou [C2] [D37]."
-     },
-     {
-      "key": "duree",
-      "title": "Combien de temps ?",
-      "text": "Long terme : la construction pourrait glisser à fin 2028 ou 2029 [F3], information en source unique. Hypothèse : pas de production avant la fin de la décennie."
-     },
-     {
-      "key": "substitution",
-      "title": "Substitution ?",
-      "text": "Pas d'effet sur l'offre actuelle. Le signal plus large concerne le Pérou, 11,74 % de l'offre minière mondiale [D38] : l'essor de la mine artisanale y freine les nouveaux projets."
-     },
-     {
-      "key": "prix_risque",
-      "title": "Prix et risque",
-      "text": "Pas d'effet sur le prix spot. Comme pour Reko Diq, l'effet porte sur l'offre future et la partie longue de la courbe. À surveiller : l'évacuation effective du site et la reprise des études environnementales."
-     }
+   "analysis": null,
+   "analysis_withheld_reason": "- réponse de l'analyste invalide",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F3",
+     "claim": "Glencore a repris les travaux au fondeur Horne six mois après l’annonce de la reprise",
+     "quote": "six months after the company announced it was resuming the work",
+     "article_id": "A342f4a4e0d",
+     "entities": [
+      "Glencore",
+      "Horne smelter"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A342f4a4e0d",
+       "url": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "six months after the company announced it was resuming the work",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-124-glencore",
+    "passed": true,
+    "issues": [
+     "réponse de l'analyste invalide"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T21:56:08.685049Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-180-copper-intelligence",
+    "commodity": "copper",
+    "title": "Forage cuivre prévu à Butembo 2027",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "180",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F5",
+     "F6",
+     "F7",
+     "F8",
+     "F9",
+     "F10",
+     "F11",
+     "F12"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-180-copper-intelligence",
+    "title": "Forage cuivre prévu à Butembo 2027",
+    "bullets": [
+     "Copper Intelligence prévoit de forer entre 12 000 et 14 000 m en 2027 à Butembo, en RDC. [F5]",
+     "Le forage doit permettre d’établir une première estimation des ressources au second semestre 2027. [F6]",
+     "Un laboratoire indépendant a analysé 67 échantillons provenant de six trous, dont 21 contenant plus de 1 % de cuivre avec une teneur moyenne de 8,2 % contre 3,7 % en terrain. [F7] [F8]",
+     "Un échantillon de canal de 3,2 m a donné une teneur de 3,9 % de cuivre. [F9]",
+     "Les équipes terminent la construction d’une route sur le plateau Kundelungu, le camp installé nécessite eau, communications satellite, réfrigération, générateurs, nourriture, cuisiniers et véhicules, et des autorisations sont requises pour introduire des drones afin de réaliser du LiDAR. [F10] [F11] [F12]"
     ]
    },
+   "analysis": null,
+   "analysis_withheld_reason": "- All statements rely on source_unique data presented as confirmed without noting the single‑source limitation\n- réponse de l'analyste invalide",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F5",
+     "claim": "Copper Intelligence prévoit de forer entre 12 000 et 14 000 m en 2027 à Butembo, en RDC.",
+     "quote": "plans to drill 12,000–14,000 metres in 2027 at Butembo in the Democratic Republic of Congo (DRC)",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence",
+      "Butembo",
+      "Democratic Republic of Congo"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "12000",
+      "14000",
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "plans to drill 12,000–14,000 metres in 2027 at Butembo in the Democratic Republic of Congo (DRC)",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F6",
+     "claim": "Le forage doit permettre d’établir une première estimation des ressources au second semestre 2027.",
+     "quote": "drilling will support an initial resource estimate in the second half of 2027.",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "drilling will support an initial resource estimate in the second half of 2027.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F7",
+     "claim": "Un laboratoire indépendant a analysé 67 échantillons provenant de six trous.",
+     "quote": "independent lab tested 67 samples from six holes.",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "67"
+     ],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "independent lab tested 67 samples from six holes.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F8",
+     "claim": "21 échantillons contenant plus de 1 % de cuivre ont une teneur moyenne de 8,2 %, contre 3,7 % en terrain.",
+     "quote": "The 21 samples grading above 1% copper averaged 8.2%, compared with 3.7% for the same samples tested in the field.",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "21",
+      "1",
+      "8.2",
+      "3.7"
+     ],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "The 21 samples grading above 1% copper averaged 8.2%, compared with 3.7% for the same samples tested in the field.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F9",
+     "claim": "Un échantillon de canal de 3,2 m a donné une teneur de 3,9 % de cuivre.",
+     "quote": "A 3.2-metre channel sample across an outcrop, including waste rock, graded 3.9% copper",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "3.2",
+      "3.9"
+     ],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "A 3.2-metre channel sample across an outcrop, including waste rock, graded 3.9% copper",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F10",
+     "claim": "Les équipes terminent la construction d’une route sur le plateau Kundelungu.",
+     "quote": "Crews are finishing a road up the Kundelungu plateau.",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Crews are finishing a road up the Kundelungu plateau.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F11",
+     "claim": "Le camp a été installé et nécessite eau, communications satellite, réfrigération, générateurs, nourriture, cuisiniers et véhicules.",
+     "quote": "Water, satellite comms, refrigeration, generators, food, cooks, vehicles.",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Water, satellite comms, refrigeration, generators, food, cooks, vehicles.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F12",
+     "claim": "Des autorisations sont requises pour introduire des drones dans la zone militaire afin de réaliser du LiDAR.",
+     "quote": "you’re just having to get clearances to bring drones in and have all the LiDAR",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "you’re just having to get clearances to bring drones in and have all the LiDAR",
+       "match_score": 96.15384615384616
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-180-copper-intelligence",
+    "passed": false,
+    "issues": [
+     "All statements rely on source_unique data presented as confirmed without noting the single‑source limitation",
+     "réponse de l'analyste invalide"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T21:58:10.821852Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-xx-copper-intelligence",
+    "commodity": "copper",
+    "title": "Copper Intelligence lève 10 M$",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": null,
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F13",
+     "F14",
+     "F15"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-xx-copper-intelligence",
+    "title": "Copper Intelligence lève 10 M$",
+    "bullets": [
+     "Selon northernminer.com, Copper Intelligence aurait levé environ 10 millions de dollars (14,3 M$ C) cette année. [F13]",
+     "Selon northernminer.com, l’entreprise ne posséderait aucune dette et disposerait de liquidités sur son bilan. [F14]",
+     "Selon northernminer.com, l’entreprise n’aurait pas encore engagé son futur cuivre auprès d’un acheteur. [F15]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- Chiffres sans source : 100, 0.5\n- Affirmation non soutenue par les faits/données cités concernant l'absence de communication publique sur la capacité de production de Copper Intelligence",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F13",
+     "claim": "Copper Intelligence a levé environ 10 millions de dollars (14,3 M$ C) cette année.",
+     "quote": "Copper Intelligence reported raising about $10 million (C$14.3 million) this year.",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "10",
+      "14.3"
+     ],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Copper Intelligence reported raising about $10 million (C$14.3 million) this year.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F14",
+     "claim": "L’entreprise ne possède aucune dette et dispose de liquidités sur son bilan.",
+     "quote": "We have no debt and we have cash on the balance sheet",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "We have no debt and we have cash on the balance sheet",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F15",
+     "claim": "L’entreprise n’a pas encore engagé son futur cuivre auprès d’un acheteur.",
+     "quote": "The company has yet to commit its future copper to a buyer",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "The company has yet to commit its future copper to a buyer",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-xx-copper-intelligence",
+    "passed": false,
+    "issues": [
+     "Affirmation non soutenue par les faits/données cités concernant l'absence de communication publique sur la capacité de production de Copper Intelligence"
+    ],
+    "ungrounded_numbers": [
+     "100",
+     "0.5"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:00:15.694357Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-710-copper-intelligence",
+    "commodity": "copper",
+    "title": "Analyse de 14 trous en Afrique du Sud",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "710",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F16"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-710-copper-intelligence",
+    "title": "Analyse de 14 trous en Afrique du Sud",
+    "bullets": [
+     "Selon northernminer.com, les prochains 14 trous sont analysés [F16]",
+     "L’analyse est réalisée dans un laboratoire [F16]",
+     "Le laboratoire se situe en Afrique du Sud [F16]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- Attribution to northernminer.com is not supported by the cited source [F16]; the source does not indicate northernminer.com as the origin of the information\n- Claims relying on references D1, D2, and D3 are unsupported because no data or sources for these references are provided",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F16",
+     "claim": "Les prochains 14 trous sont analysés dans un laboratoire en Afrique du Sud.",
+     "quote": "The next 14 holes are in the lab at the moment in South Africa",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence",
+      "South Africa"
+     ],
+     "site_id": null,
+     "country_iso": "710",
+     "numbers": [
+      "14"
+     ],
+     "evidence": [
+      {
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "The next 14 holes are in the lab at the moment in South Africa",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-710-copper-intelligence",
+    "passed": false,
+    "issues": [
+     "Attribution to northernminer.com is not supported by the cited source [F16]; the source does not indicate northernminer.com as the origin of the information",
+     "Claims relying on references D1, D2, and D3 are unsupported because no data or sources for these references are provided"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:02:08.492689Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-800-copper-intelligence",
+    "commodity": "copper",
+    "title": "Exploration de couches multiples de cuivre",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "800",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F17"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-800-copper-intelligence",
+    "title": "Exploration de couches multiples de cuivre",
+    "bullets": [
+     "L’entreprise envisage d’exploiter plusieurs couches de cuivre, à l’image du gisement de Kilembe en Ouganda [F17]",
+     "Cette exploration s’inspire du modèle du gisement de Kilembe, situé en Ouganda [F17]",
+     "Selon northernminer.com, le projet porte sur la mise en place de plusieurs strates de cuivre [F17]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- Chiffres sans source : 9800, 43\n- Affirmation attribuée à northernminer.com n'est pas soutenue par la source citée (F17).\n- Fait provenant d'une source unique (F17) présenté comme confirmé, ce qui constitue un problème de fiabilité.\n- L'affirmation que la démarche concerne le maillon minier de la chaîne d'approvisionnement du cuivre n'est pas soutenue par les faits cités.",
    "computed": [
     {
      "id": "C1",
-     "label": "Capacité de Los Chancas / production minière mondiale 2025e",
-     "formula": "130000 / 1000 / 23000 * 100",
-     "unit": "%",
-     "value": 0.57,
+     "label": "Ratio production minière / réserves mondiales",
+     "value": 0.02,
+     "unit": "ratio",
+     "source_url": "",
      "source_label": "Calcul (code)",
-     "source_url": ""
-    },
-    {
-     "id": "C2",
-     "label": "Capacité de Los Chancas / production minière du Pérou 2025e",
-     "formula": "130000 / 1000 / 2700 * 100",
-     "unit": "%",
-     "value": 4.81,
-     "source_label": "Calcul (code)",
-     "source_url": ""
+     "formula": "23000/980000"
     }
    ],
    "facts": [
     {
-     "id": "F1",
-     "status": "confirme",
-     "claim": "Environ 250 mineurs illégaux occupent la concession de Los Chancas, ce qui empêche le lancement de la construction.",
+     "id": "F17",
+     "claim": "L’entreprise explore la possibilité de plusieurs couches de cuivre, à l’image du gisement de Kilembe en Ouganda.",
+     "quote": "there might be multiple layers of copper as well, like Kilembe in Uganda.",
+     "article_id": "Aaa7e54bdb3",
+     "entities": [
+      "Copper Intelligence",
+      "Kilembe",
+      "Uganda"
+     ],
+     "site_id": null,
+     "country_iso": "800",
+     "numbers": [],
      "evidence": [
       {
-       "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/southern-copper-says-perus-los-chancas-start-hinges-removal-illegal",
-       "domain": "kitco.com",
-       "origin": "reuters",
-       "quote": "about 250 illegal miners are operating inside the Los Chancas concession",
-       "match_score": 100.0
-      },
-      {
-       "url": "https://news.metal.com/newscontent/77WJAN6N7IGYLK52UM22WGZNSOR4QGUGZLOKHWA-southern-copper-los-chancas-blocked-by-illegal-miners",
-       "domain": "news.metal.com",
-       "origin": "news.metal.com",
-       "quote": "approximately 250 illegal miners occupy the Los Chancas concession",
-       "match_score": 100.0
+       "article_id": "Aaa7e54bdb3",
+       "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "there might be multiple layers of copper as well, like Kilembe in Uganda.",
+       "match_score": 98.63013698630137
       }
-     ]
-    },
-    {
-     "id": "F2",
-     "status": "confirme",
-     "claim": "Le projet est conçu pour produire environ 130 000 t de cuivre par an.",
-     "evidence": [
-      {
-       "url": "https://mining.com/?p=1123460",
-       "domain": "mining.com",
-       "origin": "mining.com",
-       "quote": "Los Chancas would produce some 130,000 tons of copper a year",
-       "match_score": 100.0
-      },
-      {
-       "url": "https://gestion.pe/economia/en-las-montanas-de-peru-el-auge-de-la-mineria-artesanal-frustra-plan-de-gigante-del-cobre-noticia/",
-       "domain": "gestion.pe",
-       "origin": "gestion.pe",
-       "quote": "producir en Los Chancas unas 130,000 toneladas anuales de cobre",
-       "match_score": 100.0
-      }
-     ]
-    },
-    {
-     "id": "F3",
+     ],
      "status": "source_unique",
-     "claim": "Le blocage pourrait repousser la construction à fin 2028 ou 2029.",
-     "evidence": [
-      {
-       "url": "https://finimize.com/content/illegal-miners-put-southern-coppers-peru-project-on-pause",
-       "domain": "finimize.com",
-       "origin": "reuters",
-       "quote": "could delay construction to late 2028 or 2029",
-       "match_score": 100.0
-      }
-     ]
+     "reject_reason": null
     }
    ],
-   "analysis_withheld_reason": null,
    "control": {
+    "event_id": "E-800-copper-intelligence",
+    "passed": false,
+    "issues": [
+     "Affirmation attribuée à northernminer.com n'est pas soutenue par la source citée (F17).",
+     "Fait provenant d'une source unique (F17) présenté comme confirmé, ce qui constitue un problème de fiabilité.",
+     "L'affirmation que la démarche concerne le maillon minier de la chaîne d'approvisionnement du cuivre n'est pas soutenue par les faits cités."
+    ],
+    "ungrounded_numbers": [
+     "9800",
+     "43"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:04:09.759253Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-586-mining-industry",
+    "commodity": "copper",
+    "title": "Attaque contre l'industrie minière",
+    "date": "2026-12-07",
+    "site_id": null,
+    "country_iso": "586",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F19"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-586-mining-industry",
+    "title": "Attaque contre l'industrie minière",
+    "bullets": [
+     "L'attaque s'inscrit dans plusieurs semaines de violence croissante contre l'industrie minière, selon northernminer.com [F19]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- Utilisation d'une source unique [F19] présentée comme un fait confirmé sans mention de sa singularité\n- Les pourcentages de production minière mondiale pour la RDC (13.91 %) et le Chili (23.04 %) sont avancés sans citation de source\n- L'exposition potentielle de 0 % à 23 % de l'offre mondiale est déduite sans données justificatives\n- Le facteur {C1} dans l'affirmation sur les réserves mondiales de cuivre n'est pas défini, rendant la comparaison avec la production 2025 non étayée\n- C1 rejeté : expression non autorisée",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F19",
+     "claim": "L'attaque s'inscrit dans plusieurs semaines de violence croissante contre l'industrie minière.",
+     "quote": "followed weeks of increasing violence against the mining industry",
+     "article_id": "A4b28d763b8",
+     "entities": [
+      "mining industry",
+      "Pakistan"
+     ],
+     "site_id": null,
+     "country_iso": "586",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A4b28d763b8",
+       "url": "https://www.northernminer.com/news/barrick-attack-followed-weeks-of-mounting-threats-to-pakistan-miners/1003898747/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "followed weeks of increasing violence against the mining industry",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-586-mining-industry",
+    "passed": false,
+    "issues": [
+     "Utilisation d'une source unique [F19] présentée comme un fait confirmé sans mention de sa singularité",
+     "Les pourcentages de production minière mondiale pour la RDC (13.91 %) et le Chili (23.04 %) sont avancés sans citation de source",
+     "L'exposition potentielle de 0 % à 23 % de l'offre mondiale est déduite sans données justificatives",
+     "Le facteur {C1} dans l'affirmation sur les réserves mondiales de cuivre n'est pas défini, rendant la comparaison avec la production 2025 non étayée",
+     "C1 rejeté : expression non autorisée"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:06:10.187160Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-300-eldorado-gold",
+    "commodity": "copper",
+    "title": "Eldorado Gold débute expédition de concentré",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "300",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F20"
+    ],
+    "status": "confirme"
+   },
+   "summary": {
+    "event_id": "E-300-eldorado-gold",
+    "title": "Eldorado Gold débute expédition de concentré",
+    "bullets": [
+     "Eldorado Gold a commencé à expédier du concentré cuivre‑or de la mine Skouries en Grèce [F20]",
+     "Le concentré est acheminé vers un fondeur européen situé en Bulgarie [F20]",
+     "Cette première expédition marque le lancement commercial du concentré cuivre‑or de Skouries [F20]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- L’affirmation selon laquelle l’exposition serait « marginale » par rapport à la production mondiale de cuivre n’est pas directement soutenue par les faits ou données fournis (aucune donnée chiffrée sur le volume expédié).\n- La phrase « Le concentré peut être remplacé par d’autres flux provenant de mines européennes ou africaines, ou par des stocks de concentré déjà disponibles dans les ports de la Méditerranée » constitue une spéculation non marquée comme hypothèse et n’est pas appuyée par les sources citées.",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F20",
+     "claim": "Eldorado Gold a commencé à expédier du concentré cuivre‑or de la mine Skouries en Grèce vers un fondeur européen en Bulgarie.",
+     "quote": "has commenced shipments of copper-gold concentrate from its Skouries mine in northern Greece to a European smelter in Bulgaria.",
+     "article_id": "A44e83051b5",
+     "entities": [
+      "Eldorado Gold",
+      "Skouries",
+      "Greece",
+      "Bulgaria"
+     ],
+     "site_id": null,
+     "country_iso": "300",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A44e83051b5",
+       "url": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "has commenced shipments of copper-gold concentrate from its Skouries mine in northern Greece to a European smelter in Bulgaria.",
+       "match_score": 100.0
+      },
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Eldorado Gold has begun shipping copper-gold concentrate from its Skouries mine in northern Greece to a smelter in Bulgaria.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-300-eldorado-gold",
+    "passed": false,
+    "issues": [
+     "L’affirmation selon laquelle l’exposition serait « marginale » par rapport à la production mondiale de cuivre n’est pas directement soutenue par les faits ou données fournis (aucune donnée chiffrée sur le volume expédié).",
+     "La phrase « Le concentré peut être remplacé par d’autres flux provenant de mines européennes ou africaines, ou par des stocks de concentré déjà disponibles dans les ports de la Méditerranée » constitue une spéculation non marquée comme hypothèse et n’est pas appuyée par les sources citées."
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:08:08.170701Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-100-eldorado-gold",
+    "commodity": "copper",
+    "title": "Eldorado Gold transportera concentré à Pirdop",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "100",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F21"
+    ],
+    "status": "confirme"
+   },
+   "summary": {
+    "event_id": "E-100-eldorado-gold",
+    "title": "Eldorado Gold transportera concentré à Pirdop",
+    "bullets": [
+     "Eldorado a conclu des accords d’offtake prévoyant le transport du concentré vers les installations de raffinage d’Aurubis en Bulgarie [F21]",
+     "Le concentré sera acheminé vers la raffinerie d’Aurubis située à Pirdop, Bulgarie [F21]",
+     "Ces accords d’offtake impliquent le transfert du concentré d’Eldorado vers la raffinerie bulgare d’Aurubis [F21]"
+    ]
+   },
+   "analysis": {
+    "event_id": "E-100-eldorado-gold",
+    "sections": [
+     {
+      "key": "quoi",
+      "title": "Quoi",
+      "text": "Eldorado Gold, société minière basée à Vancouver, a conclu des accords d’offtake prévoyant le transport du concentré de cuivre extrait de ses mines vers les installations de raffinage d’Aurubis Bulgarie à Pirdop [F21]."
+     },
+     {
+      "key": "ampleur",
+      "title": "Ampleur",
+      "text": "Le volume exact du concentré transporté n’est pas communiqué, ce qui empêche de quantifier la part de l’offre mondiale directement exposée. Le raffinage mondial de cuivre en 2025 s’élève à 29 000 kt [D2]; la capacité de raffinage d’Aurubis Bulgarie n’est pas fournie, de sorte que l’exposition ne peut être estimée avec les données disponibles."
+     },
+     {
+      "key": "duree",
+      "title": "Durée",
+      "text": "Hypothèse : les accords d’offtake sont souvent contractuels sur plusieurs années, ce qui pourrait impliquer une exposition moyen terme, mais aucune source ne confirme la durée des contrats d’Eldorado avec Aurubis."
+     },
+     {
+      "key": "substitution",
+      "title": "Substitution",
+      "text": "Hypothèse : en cas d’interruption, le concentré pourrait être redirigé vers d’autres raffineries européennes, mais aucune donnée ne confirme l’existence de capacités excédentaires, de stocks disponibles chez Aurubis ou de contraintes logistiques majeures."
+     },
+     {
+      "key": "prix_risque",
+      "title": "Prix / Risque",
+      "text": "Sans volume précis, l’impact direct sur le prix du cuivre est difficile à chiffrer. Une perturbation ponctuelle pourrait affecter le spread concentré‑copper, mais cela reste hypothétique. Aucun indice de suivi spécifique (ex. « Aurubis Bulgaria Throughput Index ») n’est mentionné dans les sources fournies. Les acteurs exposés seraient les producteurs de concentré et les raffineurs dépendants de ce flux."
+     }
+    ],
+    "impact_direction": "neutre",
+    "horizon": "moyen",
+    "confidence": 0.45
+   },
+   "analysis_withheld_reason": null,
+   "computed": [],
+   "facts": [
+    {
+     "id": "F21",
+     "claim": "Selon ses accords d’offtake, Eldorado transportera le concentré vers les installations de raffinage d’Aurubis Bulgarie à Pirdop.",
+     "quote": "Under its offtake agreements, the Vancouver-based mining company will transport the concentrate to Aurubis Bulgaria’s refining operations in Pirdop.",
+     "article_id": "A44e83051b5",
+     "entities": [
+      "Eldorado Gold",
+      "Aurubis Bulgaria",
+      "Pirdop",
+      "Bulgaria"
+     ],
+     "site_id": null,
+     "country_iso": "100",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A44e83051b5",
+       "url": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "Under its offtake agreements, the Vancouver-based mining company will transport the concentrate to Aurubis Bulgaria’s refining operations in Pirdop.",
+       "match_score": 100.0
+      },
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The concentrate is being transported about 450km by truck to Aurubis Bulgaria’s refinery in Pirdop",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-100-eldorado-gold",
+    "passed": true,
+    "issues": [
+     "C1 rejeté : expression non autorisée"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:10:09.838071Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-xx-european-union",
+    "commodity": "copper",
+    "title": "Union européenne classe le cuivre comme minéral critique",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": null,
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F22"
+    ],
+    "status": "confirme"
+   },
+   "summary": {
+    "event_id": "E-xx-european-union",
+    "title": "Union européenne classe le cuivre comme minéral critique",
+    "bullets": [
+     "L’Union européenne a classé le cuivre comme minéral critique et stratégique [F22]",
+     "Cette classification a été confirmée par le média canadianminingjournal.com [F22]",
+     "Le cuivre figure désormais parmi les minéraux jugés critiques par l’UE [F22]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- La phrase « Cette classification a été confirmée par le média canadianminingjournal.com » n’est pas soutenue par les faits fournis ; la source citée [F22] ne prouve pas la confirmation par ce média, ce qui constitue une affirmation non étayée.\n- C1 rejeté : opérande non sourcé : 0.021",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F22",
+     "claim": "L’Union européenne a classé le cuivre comme minéral critique et stratégique.",
+     "quote": "The European Union has designated copper as both a critical and strategic mineral.",
+     "article_id": "A44e83051b5",
+     "entities": [
+      "European Union"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A44e83051b5",
+       "url": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "The European Union has designated copper as both a critical and strategic mineral.",
+       "match_score": 98.78048780487805
+      },
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Copper has been identified by the EU as both a critical and strategic metal",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-xx-european-union",
+    "passed": false,
+    "issues": [
+     "La phrase « Cette classification a été confirmée par le média canadianminingjournal.com » n’est pas soutenue par les faits fournis ; la source citée [F22] ne prouve pas la confirmation par ce média, ce qui constitue une affirmation non étayée.",
+     "C1 rejeté : opérande non sourcé : 0.021"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:12:09.987443Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-300-skouries",
+    "commodity": "copper",
+    "title": "Mise en service et production de la mine Skouries",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "300",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F23"
+    ],
+    "status": "confirme"
+   },
+   "summary": {
+    "event_id": "E-300-skouries",
+    "title": "Mise en service et production de la mine Skouries",
+    "bullets": [
+     "La mine Skouries progresse dans la mise en service. [F23]",
+     "La production de la mine Skouries est en cours d'augmentation. [F23]",
+     "Une production commerciale de la mine Skouries est attendue plus tard cette année. [F23]"
+    ]
+   },
+   "analysis": {
+    "event_id": "E-300-skouries",
+    "sections": [
+     {
+      "key": "quoi",
+      "title": "Quoi",
+      "text": "La mine Skouries en Grèce progresse dans la mise en service et la phase de ramp‑up, avec une production commerciale attendue plus tard cette année [F23]."
+     },
+     {
+      "key": "ampleur",
+      "title": "Ampleur",
+      "text": "Aucun chiffre de production n’est communiqué pour Skouries ; il est donc impossible de quantifier précisément la part de l’offre mondiale de cuivre (23 000 kt en 2025 selon [D1]) que représenterait cette nouvelle source. Hypothèse : si la mine produisait X kt, sa contribution serait X/23 000 ≈ 0,0 X % de la production minière mondiale."
+     },
+     {
+      "key": "duree",
+      "title": "Durée",
+      "text": "Le lancement commercial est prévu pour la fin de l’année en cours, ce qui implique un impact à court terme (mise en service) suivi d’une période de ramp‑up qui s’étendra sur le moyen terme [F23]."
+     },
+     {
+      "key": "substitution",
+      "title": "Substitution",
+      "text": "Les principaux fournisseurs de cuivre (Chili, RD Congo, Australie) restent les plus grands contributeurs de l’offre mondiale ([D13],[D19],[D7]). L’ajout de Skouries constitue une source supplémentaire mais, en l’absence de données de capacité, il ne peut être affirmé avec certitude qu’il réduira de façon notable la dépendance aux producteurs existants. Hypothèse : une petite augmentation de l’offre pourrait être absorbée par les stocks existants et les capacités de production déjà en place."
+     },
+     {
+      "key": "prix_risque",
+      "title": "Prix / Risque",
+      "text": "Hypothèse : l’entrée d’une nouvelle source de cuivre, même modeste, exercerait une pression à la baisse sur les cours du cuivre LME, l’effet étant probablement limité compte tenu de la part incertaine de l’offre. Les acteurs exposés sont les producteurs majeurs, les traders et les consommateurs industriels. Les indicateurs à surveiller sont le prix LME du cuivre, les niveaux d’inventaire des entrepôts LME et les rapports de production mensuels des grands mines ([D13],[D19],[D7])."
+     }
+    ],
+    "impact_direction": "baissier",
+    "horizon": "court|moyen terme",
+    "confidence": 0.6
+   },
+   "analysis_withheld_reason": null,
+   "computed": [],
+   "facts": [
+    {
+     "id": "F23",
+     "claim": "La mine Skouries progresse dans la mise en service et l’augmentation de la production, avec une production commerciale attendue plus tard cette année.",
+     "quote": "Skouries is progressing through commissioning and ramp-up, with commercial production expected in later this year.",
+     "article_id": "A44e83051b5",
+     "entities": [
+      "Skouries",
+      "Greece"
+     ],
+     "site_id": null,
+     "country_iso": "300",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A44e83051b5",
+       "url": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "Skouries is progressing through commissioning and ramp-up, with commercial production expected in later this year.",
+       "match_score": 100.0
+      },
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The company plans to reach commercial production by the end of the fourth quarter of 2026.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-300-skouries",
     "passed": true,
     "issues": [],
     "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-06T17:00:00+00:00"
+    "checked_at": "2026-12-08T22:14:08.411276Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-xx-eldorado-gold",
+    "commodity": "copper",
+    "title": "Eldorado Gold : projets d'approvisionnement en cuivre",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": null,
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F24",
+     "F35",
+     "F38",
+     "F43"
+    ],
+    "status": "confirme"
    },
-   "seed": true
+   "summary": {
+    "event_id": "E-xx-eldorado-gold",
+    "title": "Eldorado Gold : projets d'approvisionnement en cuivre",
+    "bullets": [
+     "Eldorado vise à fournir une source de cuivre à long terme et responsable, soutenant la compétitivité industrielle, la sécurité d’approvisionnement et la demande croissante de matières premières critiques en Europe [F24]",
+     "Eldorado Gold aurait commencé à expédier du concentré cuivre‑or de sa mine de Skouries en Grèce du Nord vers une fonderie en Bulgarie, selon mining-technology.com [F35]",
+     "Les accords d’offtake d’Eldorado Gold privilégient la livraison aux fonderies de l’Union européenne, selon mining-technology.com [F38]",
+     "L’entreprise prévoirait d’atteindre la production commerciale d’ici la fin du quatrième trimestre 2026, selon mining-technology.com [F43]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- Le texte affirme que les fonderies européennes sont déjà en place pour traiter le concentré, alors que cela n’est pas étayé par les faits ou données cités.\n- L’affirmation selon laquelle l’exposition du projet serait marginale par rapport à l’offre mondiale n’est pas directement soutenue par les données fournies et devrait être présentée comme une hypothèse.",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F24",
+     "claim": "Eldorado vise à fournir une source de cuivre à long terme et responsable, soutenant la compétitivité industrielle, la sécurité d’approvisionnement et la demande croissante de matières premières critiques en Europe.",
+     "quote": "providing a long-term, responsible source of copper that supports Europe’s industrial competitiveness, supply security and growing demand for critical raw materials.",
+     "article_id": "A44e83051b5",
+     "entities": [
+      "Eldorado Gold",
+      "Europe"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A44e83051b5",
+       "url": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "providing a long-term, responsible source of copper that supports Europe’s industrial competitiveness, supply security and growing demand for critical raw materials.",
+       "match_score": 100.0
+      },
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "providing a long-term, responsible source of copper that supports Europe’s industrial competitiveness, supply security and growing demand for critical raw materials",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    },
+    {
+     "id": "F35",
+     "claim": "Eldorado Gold a commencé à expédier du concentré cuivre-or de sa mine de Skouries en Grèce du Nord vers une fonderie en Bulgarie.",
+     "quote": "Eldorado Gold has begun shipping copper-gold concentrate from its Skouries mine in northern Greece to a smelter in Bulgaria.",
+     "article_id": "A538e568aa3",
+     "entities": [
+      "Eldorado Gold",
+      "Skouries mine",
+      "Grèce",
+      "Bulgarie"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Eldorado Gold has begun shipping copper-gold concentrate from its Skouries mine in northern Greece to a smelter in Bulgaria.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F38",
+     "claim": "Les accords d’offtake d’Eldorado Gold privilégient la livraison aux fonderies de l’Union européenne.",
+     "quote": "Eldorado Gold’s concentrate offtake arrangements prioritise delivering to smelters within the European Union (EU).",
+     "article_id": "A538e568aa3",
+     "entities": [
+      "Eldorado Gold",
+      "Union européenne"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Eldorado Gold’s concentrate offtake arrangements prioritise delivering to smelters within the European Union (EU).",
+       "match_score": 99.12280701754386
+      },
+      {
+       "article_id": "A44e83051b5",
+       "url": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "Under its offtake agreements, the Vancouver-based mining company will transport the concentrate to Aurubis Bulgaria’s refining operations",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    },
+    {
+     "id": "F43",
+     "claim": "L’entreprise prévoit d’atteindre la production commerciale d’ici la fin du quatrième trimestre 2026.",
+     "quote": "The company plans to reach commercial production by the end of the fourth quarter of 2026.",
+     "article_id": "A538e568aa3",
+     "entities": [
+      "Eldorado Gold"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "2026"
+     ],
+     "evidence": [
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The company plans to reach commercial production by the end of the fourth quarter of 2026.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": "contredit par canadianminingjournal.com - à arbitrer"
+    }
+   ],
+   "control": {
+    "event_id": "E-xx-eldorado-gold",
+    "passed": false,
+    "issues": [
+     "Le texte affirme que les fonderies européennes sont déjà en place pour traiter le concentré, alors que cela n’est pas étayé par les faits ou données cités.",
+     "L’affirmation selon laquelle l’exposition du projet serait marginale par rapport à l’offre mondiale n’est pas directement soutenue par les données fournies et devrait être présentée comme une hypothèse."
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:16:10.046989Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-100-aurubis-bulgaria",
+    "commodity": "copper",
+    "title": "Transport du concentré vers la raffinerie d'Aurubis Bulgarie",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "100",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F25",
+     "F36"
+    ],
+    "status": "confirme"
+   },
+   "summary": {
+    "event_id": "E-100-aurubis-bulgaria",
+    "title": "Transport du concentré vers la raffinerie d'Aurubis Bulgarie",
+    "bullets": [
+     "Aurubis Bulgarie est une filiale d'Aurubis AG, producteur européen de cuivre et l'un des plus grands recycleurs de cuivre au monde [F25]",
+     "Le concentré de cuivre est transporté d'environ 450 km par camion jusqu'à la raffinerie d'Aurubis Bulgarie à Pirdop, à l'est de Sofia [F36]",
+     "La raffinerie d'Aurubis Bulgarie se situe à Pirdop, à l'est de Sofia [F36]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- L'affirmation selon laquelle aucune donnée publique ne précise la part de l’offre mondiale de cuivre raffinée par la raffinerie d'Aurubis Bulgaria n'est pas soutenue par le fait cité [F25] qui ne traite que du statut d'Aurubis AG, pas de la disponibilité de données sur la part de marché.\n- Le fait que le concentré est transporté sur environ 450 km par camion jusqu'à la raffinerie d'Aurubis Bulgarie est présenté comme confirmé alors qu'il ne provient que d'une source unique ([F36]), ce qui constitue un fait en source unique présenté comme confirmé.",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F25",
+     "claim": "Aurubis Bulgarie appartient à Aurubis AG, producteur européen de cuivre et l’un des plus grands recycleurs de cuivre au monde.",
+     "quote": "Aurubis Bulgaria is part of Aurubis AG, a European copper producer and one of the world’s largest copper recyclers.",
+     "article_id": "A44e83051b5",
+     "entities": [
+      "Aurubis Bulgaria",
+      "Aurubis AG",
+      "Bulgaria"
+     ],
+     "site_id": null,
+     "country_iso": "100",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A44e83051b5",
+       "url": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "Aurubis Bulgaria is part of Aurubis AG, a European copper producer and one of the world’s largest copper recyclers.",
+       "match_score": 100.0
+      },
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Aurubis Bulgaria is a subsidiary of the Aurubis Group, a major copper producer and recycler in Europe.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    },
+    {
+     "id": "F36",
+     "claim": "Le concentré est transporté d'environ 450 km par camion jusqu'à la raffinerie Aurubis Bulgarie à Pirdop, à l’est de Sofia.",
+     "quote": "The concentrate is being transported about 450km by truck to Aurubis Bulgaria’s refinery in Pirdop, east of Sofia.",
+     "article_id": "A538e568aa3",
+     "entities": [
+      "Aurubis Bulgaria",
+      "Pirdop",
+      "Sofia"
+     ],
+     "site_id": null,
+     "country_iso": "100",
+     "numbers": [
+      "450"
+     ],
+     "evidence": [
+      {
+       "article_id": "A538e568aa3",
+       "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The concentrate is being transported about 450km by truck to Aurubis Bulgaria’s refinery in Pirdop, east of Sofia.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-100-aurubis-bulgaria",
+    "passed": false,
+    "issues": [
+     "L'affirmation selon laquelle aucune donnée publique ne précise la part de l’offre mondiale de cuivre raffinée par la raffinerie d'Aurubis Bulgaria n'est pas soutenue par le fait cité [F25] qui ne traite que du statut d'Aurubis AG, pas de la disponibilité de données sur la part de marché.",
+     "Le fait que le concentré est transporté sur environ 450 km par camion jusqu'à la raffinerie d'Aurubis Bulgarie est présenté comme confirmé alors qu'il ne provient que d'une source unique ([F36]), ce qui constitue un fait en source unique présenté comme confirmé."
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:18:08.504327Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-036-worley",
+    "commodity": "copper",
+    "title": "Accord de services d'ingénierie Worley-BHP",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "036",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F26",
+     "F28"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-036-worley",
+    "title": "Accord de services d'ingénierie Worley-BHP",
+    "bullets": [
+     "Worley aurait signé un accord de services d'ingénierie avec BHP pour les opérations de cuivre en Australie‑Sud, selon mining-technology.com. [F26]",
+     "Ledit accord concernerait spécifiquement les activités de cuivre de BHP en Australie‑Sud, selon mining-technology.com. [F26]",
+     "Worley soutiendrait le maintien des opérations et l'amélioration des performances d'infrastructure des actifs cuivre de BHP, selon mining-technology.com. [F28]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- réponse de l'analyste invalide",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F26",
+     "claim": "Worley a signé un accord de services d'ingénierie avec BHP pour les opérations de cuivre en Australie‑Sud",
+     "quote": "and Copper South Australia operations.",
+     "article_id": "A0480f19f1a",
+     "entities": [
+      "Worley",
+      "BHP"
+     ],
+     "site_id": null,
+     "country_iso": "036",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A0480f19f1a",
+       "url": "https://www.mining-technology.com/news/bhp-engineering-contract-worley-australian-assets/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "and Copper South Australia operations.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F28",
+     "claim": "Worley soutiendra le maintien des opérations et l'amélioration des performances d'infrastructure des actifs cuivre de BHP",
+     "quote": "Worley will support efforts to sustain operations and improve infrastructure performance, as well as assist with project delivery across the portfolio.",
+     "article_id": "A0480f19f1a",
+     "entities": [
+      "Worley",
+      "BHP"
+     ],
+     "site_id": null,
+     "country_iso": "036",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A0480f19f1a",
+       "url": "https://www.mining-technology.com/news/bhp-engineering-contract-worley-australian-assets/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Worley will support efforts to sustain operations and improve infrastructure performance, as well as assist with project delivery across the portfolio.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-036-worley",
+    "passed": true,
+    "issues": [
+     "réponse de l'analyste invalide"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:19:08.503108Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-036-bhp",
+    "commodity": "copper",
+    "title": "Projets d'expansion du cuivre de BHP en Australie‑Sud",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "036",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F27"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-036-bhp",
+    "title": "Projets d'expansion du cuivre de BHP en Australie‑Sud",
+    "bullets": [
+     "Selon mining-technology.com, BHP envisagerait d’étendre ses activités de cuivre en Australie‑Sud [F27]",
+     "Ces projets d’expansion seraient soumis à une décision finale d’investissement (FID) [F27]",
+     "La finalisation de la décision d’investissement reste en attente, d’après le même source [F27]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- Chiffres sans source : 40\n- Affirmation non soutenue par les faits cités : \"BHP envisagerait d’étendre ses activités de cuivre en Australie‑Sud\" n’est pas explicitement présentée dans la source [F27]\n- Affirmation non soutenue par les faits cités : les chiffres de production australienne de cuivre en 2025 (730 kt, 3,17 % de la production mondiale) et le calcul d’exposition maximale ne sont appuyés par aucune source fournie\n- Affirmation non soutenue par les faits cités : les réserves mondiales de cuivre (980 000 kt), la production prévue en 2025 (23 000 kt) et les parts de marché du Chili, de la RD Congo, etc., ne sont appuyés par aucune source fournie",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F27",
+     "claim": "Les projets d'expansion du cuivre en Australie‑Sud de BHP sont soumis à une décision finale d'investissement (FID)",
+     "quote": "The expansions are part of BHP’s Copper South Australia growth plans and remain subject to a final investment decision (FID) by BHP.",
+     "article_id": "A0480f19f1a",
+     "entities": [
+      "BHP"
+     ],
+     "site_id": null,
+     "country_iso": "036",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A0480f19f1a",
+       "url": "https://www.mining-technology.com/news/bhp-engineering-contract-worley-australian-assets/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The expansions are part of BHP’s Copper South Australia growth plans and remain subject to a final investment decision (FID) by BHP.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-036-bhp",
+    "passed": false,
+    "issues": [
+     "Affirmation non soutenue par les faits cités : \"BHP envisagerait d’étendre ses activités de cuivre en Australie‑Sud\" n’est pas explicitement présentée dans la source [F27]",
+     "Affirmation non soutenue par les faits cités : les chiffres de production australienne de cuivre en 2025 (730 kt, 3,17 % de la production mondiale) et le calcul d’exposition maximale ne sont appuyés par aucune source fournie",
+     "Affirmation non soutenue par les faits cités : les réserves mondiales de cuivre (980 000 kt), la production prévue en 2025 (23 000 kt) et les parts de marché du Chili, de la RD Congo, etc., ne sont appuyés par aucune source fournie"
+    ],
+    "ungrounded_numbers": [
+     "40"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:21:09.066768Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-124-phoenix-metals",
+    "commodity": "copper",
+    "title": "Acquisition de revendications par Phoenix Metals",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F29",
+     "F30",
+     "F32",
+     "F34"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-124-phoenix-metals",
+    "title": "Acquisition de revendications par Phoenix Metals",
+    "bullets": [
+     "Selon mining-technology.com, Phoenix Metals aurait accepté d’acquérir 7 482 ha de revendications de Grizzly Discoveries près du projet Greenwood Copper Gold en Colombie‑Britannique, Canada. [F29]",
+     "Selon mining-technology.com, l’accord inclurait le transfert de 42 revendications ainsi que des portions subdivisées des revendications Boundary West et Sappho Main à Phoenix Metals. [F30]",
+     "Selon mining-technology.com, la composante actions de la transaction serait évaluée à environ 1,85 M$ CA, basée sur le prix moyen pondéré sur 30 jours précédant l’accord. [F32]",
+     "Selon mining-technology.com, Phoenix Metals envisagerait que la transaction soit finalisée avant la fin décembre 2026. [F34]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- F29 présenté comme confirmé alors qu’il provient d’une source unique\n- F30 présenté comme confirmé alors qu’il provient d’une source unique\n- F32 présenté comme confirmé alors qu’il provient d’une source unique\n- F34 présenté comme confirmé alors qu’il provient d’une source unique",
+   "computed": [
+    {
+     "id": "C2",
+     "label": "Part du Canada dans la production minière mondiale de cuivre",
+     "value": 2.17,
+     "unit": "%",
+     "source_url": "",
+     "source_label": "Calcul (code)",
+     "formula": "(500 / 23000) * 100"
+    }
+   ],
+   "facts": [
+    {
+     "id": "F29",
+     "claim": "Phoenix Metals a accepté d’acquérir 7 482 ha de revendications de Grizzly Discoveries près du projet Greenwood Copper Gold en Colombie‑Britannique, Canada.",
+     "quote": "Phoenix Metals has agreed to acquire 7,482 hectares (ha) of claims from Grizzly Discoveries beside its Greenwood Copper Gold Project near Grand Forks, British Columbia (BC), Canada.",
+     "article_id": "Addba323f09",
+     "entities": [
+      "Phoenix Metals",
+      "Grizzly Discoveries",
+      "Greenwood Copper Gold Project"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "7482"
+     ],
+     "evidence": [
+      {
+       "article_id": "Addba323f09",
+       "url": "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Phoenix Metals has agreed to acquire 7,482 hectares (ha) of claims from Grizzly Discoveries beside its Greenwood Copper Gold Project near Grand Forks, British Columbia (BC), Canada.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F30",
+     "claim": "L’accord prévoit le transfert de 42 revendications, ainsi que des portions subdivisées des revendications Boundary West et Sappho Main, à Phoenix Metals.",
+     "quote": "Grizzly Discoveries will transfer 42 claims, along with subdivided portions of the Boundary West and Sappho Main claims, to Phoenix Metals.",
+     "article_id": "Addba323f09",
+     "entities": [
+      "Phoenix Metals",
+      "Grizzly Discoveries"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "42"
+     ],
+     "evidence": [
+      {
+       "article_id": "Addba323f09",
+       "url": "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Grizzly Discoveries will transfer 42 claims, along with subdivided portions of the Boundary West and Sappho Main claims, to Phoenix Metals.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F32",
+     "claim": "La valeur totale de la composante actions est d’environ 1,85 M$ CA, basée sur le prix moyen pondéré sur 30 jours précédant l’accord.",
+     "quote": "This places the aggregate issue value of the share component at around C$1.85m, based on the 30-day volume-weighted average trading price prior to the agreement.",
+     "article_id": "Addba323f09",
+     "entities": [
+      "Phoenix Metals"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "1.85",
+      "30"
+     ],
+     "evidence": [
+      {
+       "article_id": "Addba323f09",
+       "url": "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "This places the aggregate issue value of the share component at around C$1.85m, based on the 30-day volume-weighted average trading price prior to the agreement.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F34",
+     "claim": "Phoenix Metals prévoit que la transaction sera finalisée avant la fin décembre 2026.",
+     "quote": "Phoenix Metals expects the transaction to close before the end of December 2026.",
+     "article_id": "Addba323f09",
+     "entities": [
+      "Phoenix Metals"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "2026"
+     ],
+     "evidence": [
+      {
+       "article_id": "Addba323f09",
+       "url": "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Phoenix Metals expects the transaction to close before the end of December 2026.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-124-phoenix-metals",
+    "passed": false,
+    "issues": [
+     "F29 présenté comme confirmé alors qu’il provient d’une source unique",
+     "F30 présenté comme confirmé alors qu’il provient d’une source unique",
+     "F32 présenté comme confirmé alors qu’il provient d’une source unique",
+     "F34 présenté comme confirmé alors qu’il provient d’une source unique"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:23:08.622453Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-124-grizzly-discoveries",
+    "commodity": "copper",
+    "title": "Grizzly recevra paiement en espèces et actions",
+    "date": "2026-12-08",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F31"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-124-grizzly-discoveries",
+    "title": "Grizzly recevra paiement en espèces et actions",
+    "bullets": [
+     "Grizzly devrait recevoir 2 M$ CA en espèces et 1,75 M d’actions Phoenix Metals évaluées à 1,06 $ CA chacune, selon mining-technology.com. [F31]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "- contrôle critique indisponible\n- réponse de l'analyste invalide",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F31",
+     "claim": "En contrepartie, Grizzly recevra 2 M$ CA en espèces et 1,75 M d’actions Phoenix Metals, évaluées à 1,06 $ CA chacune.",
+     "quote": "Grizzly will receive C$2m ($1.4m) in cash and 1.75m shares in Phoenix Metals, with the shares valued at a deemed price of C$1.06 each.",
+     "article_id": "Addba323f09",
+     "entities": [
+      "Grizzly Discoveries",
+      "Phoenix Metals"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "2",
+      "1.4",
+      "1.75",
+      "1.06"
+     ],
+     "evidence": [
+      {
+       "article_id": "Addba323f09",
+       "url": "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Grizzly will receive C$2m ($1.4m) in cash and 1.75m shares in Phoenix Metals, with the shares valued at a deemed price of C$1.06 each.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-124-grizzly-discoveries",
+    "passed": false,
+    "issues": [
+     "contrôle critique indisponible",
+     "réponse de l'analyste invalide"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-08T22:26:53.877371Z"
+   }
   }
- ],
- "market": {
-  "label": "Plus haut 2026 du cuivre LME (cash)",
-  "value": 14850,
-  "unit": "$/t",
-  "date": "2026-08-17",
-  "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/102026-lme-week-copper-supply-struggles-to-keep-pace-with-electrification-demand",
-  "source": "S&P Global Energy, 20 oct. 2026"
- }
+ ]
 }

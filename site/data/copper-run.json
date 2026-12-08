@@ -1,12 +1,57 @@
 {
- "updated": "2026-12-06T17:00:00+00:00",
+ "updated": "2026-12-08T21:41:00+00:00",
  "offline": false,
- "seed": true,
  "trace": [
   {
-   "agent": "amorcage_manuel",
-   "note": "Événements rédigés à la main le 6 déc. 2026 et passés par les contrôles par code ; remplacés au premier run du pipeline."
+   "agent": "collecteur",
+   "out": 11
+  },
+  {
+   "agent": "extracteur",
+   "out": 55
+  },
+  {
+   "agent": "verificateur",
+   "confirmes": 9,
+   "source_unique": 42,
+   "rejetes": 4
+  },
+  {
+   "agent": "resumeur+analyste",
+   "evenements": 17
+  },
+  {
+   "agent": "controleur",
+   "valides": 4
   }
  ],
- "rejected": []
+ "llm_calls": {
+  "groq": 128
+ },
+ "rejected": [
+  {
+   "id": "F1",
+   "url": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/",
+   "claim": "Glencore prévoit de dépenser environ 400 millions de dollars pour réduire les émissions du fondeur Horne au Québec",
+   "reason": "citation introuvable dans la source (score 93)"
+  },
+  {
+   "id": "F4",
+   "url": "https://www.northernminer.com/news/altars-measured-and-indicated-copper-climbs-48/1003898782/",
+   "claim": "Aldebaran Resources a ajouté 10,7 milliards de livres de cuivre à ses ressources mesurées et indiquées du projet Altar en Argentine, portant le total à 32,7 milliards de livres.",
+   "reason": "chiffres absents de la citation : [32.7]"
+  },
+  {
+   "id": "F18",
+   "url": "https://www.northernminer.com/news/barrick-attack-followed-weeks-of-mounting-threats-to-pakistan-miners/1003898747/",
+   "claim": "Une attaque mortelle a visé le projet cuivre-or de Barrick Mining à Reko Diq au Pakistan.",
+   "reason": "citation introuvable dans la source (score 74)"
+  },
+  {
+   "id": "F50",
+   "url": "https://www.mining-technology.com/news/eight-killed-barricks-reko-diq-pakistan/",
+   "claim": "Les familles des victimes ont été informées et Barrick offre un soutien en partenariat avec leurs gouvernements d'origine.",
+   "reason": "citation introuvable dans la source (score 82)"
+  }
+ ]
 }
