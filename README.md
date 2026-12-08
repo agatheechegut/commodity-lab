@@ -28,7 +28,7 @@ pip install -r requirements.txt
 pytest -q                                   # garde-fous : citations, chiffres, calculs
 python -m pipeline.run --offline            # chaîne complète sur données fictives, sans clé
 python -m pipeline.run --data-only          # couche données seule → site/data/copper.json
-GITHUB_TOKEN=... python -m pipeline.run --days 1 --max-articles 5   # run réel, gratuit
+GROQ_API_KEY=... python -m pipeline.run --days 4 --max-articles 5   # run réel, gratuit
 cd site && python -m http.server 8000       # site sur http://localhost:8000
 ```
 
@@ -37,7 +37,7 @@ Le test hors-ligne prouve la chaîne : un fait dont la citation est inventée (�
 ## Mise en ligne sur GitHub
 
 1. Crée un dépôt et pousse ce dossier.
-2. Rien à configurer pour le modèle : le workflow utilise GitHub Models avec son propre jeton. Optionnel : ajoute un secret `GROQ_API_KEY` (gratuit) comme secours.
+2. *Settings → Secrets and variables → Actions* : ajoute le secret `GROQ_API_KEY` (gratuit, console.groq.com). Optionnel : `GEMINI_API_KEY` comme secours.
 3. *Settings → Pages* : source **GitHub Actions**.
 4. *Actions → Pipeline quotidien → Run workflow* pour le premier passage. Ensuite il tourne chaque matin (05:17 UTC), commit `site/data/` et redéploie le site.
 
@@ -45,12 +45,13 @@ Le test hors-ligne prouve la chaîne : un fait dont la citation est inventée (�
 
 | Fournisseur | Prix | Clé | Rôle |
 |---|---|---|---|
-| GitHub Models | gratuit, quota journalier | `GITHUB_TOKEN` (automatique dans Actions) | par défaut : `gpt-4o-mini` pour extraire, vérifier, résumer ; `gpt-4o` pour analyser et contrôler |
-| Groq | gratuit, quota | `GROQ_API_KEY` | secours quand le quota GitHub est atteint |
-| Gemini | gratuit, quota | `GEMINI_API_KEY` + `GEMINI_MODEL` | optionnel |
+| Groq | gratuit, quota (~1 000 requêtes/jour, 8 000 tokens/min par modèle) | `GROQ_API_KEY` | par défaut : `openai/gpt-oss-120b` pour extraire, résumer, analyser, contrôler ; `qwen/qwen3.8-27b` (autre famille) pour vérifier |
+| Gemini | gratuit, quota | `GEMINI_API_KEY` | secours quand Groq atteint son quota |
 | Claude | payant à l'usage | `ANTHROPIC_API_KEY` | optionnel, meilleure qualité d'analyse |
 
-Ordre réglé par `LLM_PROVIDERS` (défaut `github,groq`). Un fournisseur qui renvoie « quota atteint » est sauté pour le reste du run ; si tous sont épuisés, les éléments restants sont abandonnés, jamais publiés sans contrôle. `--max-articles` (défaut 12) et `--max-calls` plafonnent un run. Le nombre d'appels par fournisseur est écrit dans `site/data/copper-run.json`.
+GitHub Models a été fermé par GitHub le 30 juillet 2026 et n'est plus utilisé.
+
+Ordre réglé par `LLM_PROVIDERS` (défaut `groq,gemini`). Un fournisseur qui renvoie « quota atteint » est sauté pour le reste du run ; si tous sont épuisés, les éléments restants sont abandonnés, jamais publiés sans contrôle. `--max-articles` (défaut 12) et `--max-calls` plafonnent un run. Le nombre d'appels par fournisseur est écrit dans `site/data/copper-run.json`.
 
 Les quotas gratuits changent : vérifie-les sur la page de chaque fournisseur. Un modèle plus modeste fait surtout monter le nombre de faits rejetés, car les contrôles sont faits par code.
 
