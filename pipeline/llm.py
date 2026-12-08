@@ -1,11 +1,8 @@
 """Accès aux modèles de langage. Chaque agent a son propre prompt système.
 
-Fournisseurs (choisis par LLM_PROVIDERS, dans l'ordre, défaut "github,groq") :
-- github    : GitHub Models, gratuit avec quota. En GitHub Actions, le GITHUB_TOKEN
-              du workflow suffit (permission `models: read`). En local : un jeton
-              personnel avec la permission Models → Read.
+Fournisseurs (choisis par LLM_PROVIDERS, dans l'ordre, défaut "groq,gemini") :
 - groq      : Groq, gratuit avec quota, clé GROQ_API_KEY (sans carte bancaire).
-- gemini    : Google AI Studio, gratuit avec quota, clé GEMINI_API_KEY + GEMINI_MODEL.
+- gemini    : Google AI Studio, gratuit avec quota, clé GEMINI_API_KEY (GEMINI_MODEL optionnel).
 - anthropic : Claude, payant à l'usage, clé ANTHROPIC_API_KEY.
 Quand un fournisseur atteint son quota, la requête passe au suivant ; s'ils sont tous
 épuisés, l'élément est abandonné proprement (jamais publié « au mieux »).
@@ -49,6 +46,9 @@ def ask(llm: LLM, agent: str, system: str, user: str, schema: type[T], retries: 
         except LLMUnavailable as e:
             print(f"[llm] {agent} : aucun fournisseur disponible ({e})")
             return None
+        except Exception as e:  # ne jamais faire tomber tout le run pour un appel
+            print(f"[llm] {agent} : erreur inattendue {type(e).__name__} : {e}")
+            return None
         try:
             return schema.model_validate_json(_extract_json(raw))
         except ValidationError as e:
@@ -59,27 +59,25 @@ def ask(llm: LLM, agent: str, system: str, user: str, schema: type[T], retries: 
 # --- Fournisseurs compatibles OpenAI (GitHub Models, Groq, Gemini) -------------------------
 
 PRESETS = {
-    "github": {
-        "url": "https://models.github.ai/inference/chat/completions",
-        "key_env": "GITHUB_TOKEN",
-        # Modèles « bas » (quota plus large) pour les tâches nombreuses,
-        # modèle « haut » pour l'analyse et le contrôle, peu d'appels.
-        "models": {"default": "openai/gpt-4o-mini", "analyst": "openai/gpt-4o", "controller": "openai/gpt-4o"},
-        "min_interval": 4.5,   # secondes entre deux appels
-    },
+    # Groq, offre gratuite (sans carte). Limites vérifiées le 8 déc. 2026 :
+    # ~1 000 requêtes/jour et 8 000 tokens/minute par modèle → appels espacés.
+    # Le vérificateur tourne sur une autre famille de modèle (Qwen) que l'extracteur
+    # (gpt-oss) : il ne valide pas les erreurs de son propre modèle.
     "groq": {
         "url": "https://api.groq.com/openai/v1/chat/completions",
         "key_env": "GROQ_API_KEY",
-        "models": {"default": "llama-3.3-70b-versatile"},
-        "min_interval": 2.5,
+        "models": {"default": "openai/gpt-oss-120b", "verifier": "qwen/qwen3.8-27b"},
+        "min_interval": 20.0,
     },
+    # Google AI Studio, offre gratuite. Secours si Groq atteint son quota.
     "gemini": {
         "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
         "key_env": "GEMINI_API_KEY",
-        "models": {"default": os.environ.get("GEMINI_MODEL", "")},
+        "models": {"default": os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")},
         "min_interval": 6.0,
     },
 }
+# Note : GitHub Models a été fermé par GitHub le 30 juillet 2026 ; il n'est plus proposé.
 
 
 class OpenAICompatLLM:
@@ -88,8 +86,12 @@ class OpenAICompatLLM:
         import httpx
         self.name, self.url, self.models = name, url, models
         self.min_interval, self.max_calls = min_interval, max_calls
-        self.client = client or httpx.Client(timeout=90, headers={"Authorization": f"Bearer {api_key}"})
+        self.client = client or httpx.Client(
+            timeout=90, follow_redirects=True,
+            headers={"Authorization": f"Bearer {api_key}", "Accept": "application/json",
+                     "X-GitHub-Api-Version": "2022-11-28"})
         self.calls, self._last, self.exhausted = 0, 0.0, False
+        self.bad_streak = 0   # réponses inexploitables consécutives
 
     def model_for(self, agent: str) -> str:
         override = os.environ.get(f"{self.name.upper()}_MODEL_{agent.upper()}")
@@ -105,19 +107,25 @@ class OpenAICompatLLM:
                          {"role": "user", "content": user}],
             "response_format": {"type": "json_object"},
         }
-        for attempt in range(3):
+        for attempt in range(5):
             wait = self.min_interval - (time.monotonic() - self._last)
             if wait > 0:
                 time.sleep(wait)
             self._last = time.monotonic()
-            r = self.client.post(self.url, json=body)
+            try:
+                r = self.client.post(self.url, json=body)
+            except Exception as e:  # timeout, coupure réseau
+                if attempt == 4:
+                    raise LLMUnavailable(f"{self.name} : erreur réseau {type(e).__name__}") from e
+                time.sleep(5 * (attempt + 1))
+                continue
             self.calls += 1
             if r.status_code == 429:
                 retry = float(r.headers.get("retry-after", "0") or 0)
-                if retry > 90 or attempt == 2:      # quota journalier : on passe au suivant
+                if retry > 300 or attempt == 4:     # quota journalier : on passe au suivant
                     self.exhausted = True
                     raise LLMUnavailable(f"{self.name} : quota atteint (429)")
-                time.sleep(max(retry, 10 * (attempt + 1)))
+                time.sleep(max(retry, 15 * (attempt + 1)))   # quota par minute : on attend
                 continue
             if r.status_code == 400 and "response_format" in r.text and "response_format" in body:
                 body.pop("response_format")        # modèle sans mode JSON : la consigne suffit
@@ -127,8 +135,18 @@ class OpenAICompatLLM:
                 continue
             if r.status_code >= 400:
                 raise LLMUnavailable(f"{self.name} : erreur {r.status_code} {r.text[:200]}")
-            return r.json()["choices"][0]["message"]["content"] or ""
-        raise LLMUnavailable(f"{self.name} : pas de réponse après 3 essais")
+            try:
+                content = r.json()["choices"][0]["message"]["content"] or ""
+            except (ValueError, KeyError, IndexError, TypeError):
+                self.bad_streak += 1
+                if self.bad_streak >= 3:
+                    self.exhausted = True
+                raise LLMUnavailable(
+                    f"{self.name} : réponse inexploitable (HTTP {r.status_code}, "
+                    f"type {r.headers.get('content-type', '?')}, modèle {body['model']}) : {r.text[:300]!r}")
+            self.bad_streak = 0
+            return content
+        raise LLMUnavailable(f"{self.name} : pas de réponse après 5 essais")
 
 
 class AnthropicLLM:
@@ -159,7 +177,7 @@ class FallbackLLM:
 
     def __init__(self, providers: list):
         if not providers:
-            raise LLMUnavailable("aucun fournisseur configuré : définis GITHUB_TOKEN, GROQ_API_KEY ou ANTHROPIC_API_KEY")
+            raise LLMUnavailable("aucun fournisseur configuré : définis GROQ_API_KEY, GEMINI_API_KEY ou ANTHROPIC_API_KEY")
         self.providers = providers
         self.used: dict[str, int] = {}
 
@@ -178,7 +196,7 @@ class FallbackLLM:
 
 
 def make_llm(max_calls: int | None = None) -> FallbackLLM:
-    order = [x.strip() for x in os.environ.get("LLM_PROVIDERS", "github,groq").split(",") if x.strip()]
+    order = [x.strip() for x in os.environ.get("LLM_PROVIDERS", "groq,gemini").split(",") if x.strip()]
     providers = []
     for name in order:
         if name == "anthropic":
@@ -186,11 +204,12 @@ def make_llm(max_calls: int | None = None) -> FallbackLLM:
                 providers.append(AnthropicLLM())
             continue
         cfg = PRESETS.get(name)
-        if not cfg:
-            raise ValueError(f"fournisseur inconnu : {name}")
+        if not cfg:  # ex. "github" : GitHub Models a été fermé, on l'ignore sans planter
+            print(f"[llm] {name} ignoré : fournisseur inconnu ou fermé")
+            continue
         key = os.environ.get(cfg["key_env"])
         if not key or not cfg["models"]["default"]:
-            print(f"[llm] {name} ignoré : {cfg['key_env']} absent" + (" ou GEMINI_MODEL absent" if name == "gemini" else ""))
+            print(f"[llm] {name} ignoré : {cfg['key_env']} absent" + (""))
             continue
         providers.append(OpenAICompatLLM(name, cfg["url"], key, cfg["models"], cfg["min_interval"], max_calls))
     print("[llm] fournisseurs actifs :", [p.name for p in providers])
