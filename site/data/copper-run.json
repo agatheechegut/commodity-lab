@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:41:00+00:00",
+ "updated": "2026-12-08T22:52:43+00:00",
  "offline": false,
  "trace": [
   {
@@ -8,50 +8,34 @@
   },
   {
    "agent": "extracteur",
-   "out": 55
+   "out": 5
   },
   {
    "agent": "verificateur",
-   "confirmes": 9,
-   "source_unique": 42,
-   "rejetes": 4
+   "confirmes": 0,
+   "source_unique": 4,
+   "rejetes": 1
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 17
+   "evenements": 1,
+   "analyses": 1,
+   "breves": 0
   },
   {
    "agent": "controleur",
-   "valides": 4
+   "analyses_validees": 0
   }
  ],
  "llm_calls": {
-  "groq": 128
+  "groq": 2
  },
  "rejected": [
   {
-   "id": "F1",
+   "id": "F2",
    "url": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/",
-   "claim": "Glencore prévoit de dépenser environ 400 millions de dollars pour réduire les émissions du fondeur Horne au Québec",
-   "reason": "citation introuvable dans la source (score 93)"
-  },
-  {
-   "id": "F4",
-   "url": "https://www.northernminer.com/news/altars-measured-and-indicated-copper-climbs-48/1003898782/",
-   "claim": "Aldebaran Resources a ajouté 10,7 milliards de livres de cuivre à ses ressources mesurées et indiquées du projet Altar en Argentine, portant le total à 32,7 milliards de livres.",
-   "reason": "chiffres absents de la citation : [32.7]"
-  },
-  {
-   "id": "F18",
-   "url": "https://www.northernminer.com/news/barrick-attack-followed-weeks-of-mounting-threats-to-pakistan-miners/1003898747/",
-   "claim": "Une attaque mortelle a visé le projet cuivre-or de Barrick Mining à Reko Diq au Pakistan.",
-   "reason": "citation introuvable dans la source (score 74)"
-  },
-  {
-   "id": "F50",
-   "url": "https://www.mining-technology.com/news/eight-killed-barricks-reko-diq-pakistan/",
-   "claim": "Les familles des victimes ont été informées et Barrick offre un soutien en partenariat avec leurs gouvernements d'origine.",
-   "reason": "citation introuvable dans la source (score 82)"
+   "claim": "Quebec’s Bill 11 extended Horne smelter’s permit to March 2033 and gave a two‑year reprieve to meet a tighter arsenic limit.",
+   "reason": "chiffres absents de la citation : [11.0]"
   }
  ]
 }
