@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-09T18:59:35+00:00",
+ "updated": "2026-12-10T20:55:56+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 12
+   "out": 8
   },
   {
    "agent": "extracteur",
-   "out": 47
+   "out": 25
   },
   {
    "agent": "verificateur",
-   "confirmes": 12,
-   "source_unique": 27,
-   "rejetes": 8
+   "confirmes": 0,
+   "source_unique": 25,
+   "rejetes": 0
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 8,
+   "evenements": 6,
    "analyses": 5,
-   "breves": 3
+   "breves": 1
   },
   {
    "agent": "controleur",
@@ -28,56 +28,7 @@
   }
  ],
  "llm_calls": {
-  "groq": 52
+  "groq": 20
  },
- "rejected": [
-  {
-   "id": "F1",
-   "url": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/",
-   "claim": "Glencore prévoit d’investir environ 400 millions de dollars pour réduire les émissions du fondeur Horne au Québec.",
-   "reason": "citation introuvable dans la source (score 93)"
-  },
-  {
-   "id": "F2",
-   "url": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/",
-   "claim": "La loi 11 du Québec prolonge le permis du fondeur Horne jusqu’en mars 2033 et accorde un délai jusqu’au 16 mars 2029 pour respecter la nouvelle limite d’arsenic.",
-   "reason": "citation introuvable dans la source (score 93)"
-  },
-  {
-   "id": "F4",
-   "url": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/",
-   "claim": "Après avoir manqué la date butoir du 31 janvier, Glencore a gelé près d’un milliard de dollars de dépenses prévues, dont 300 millions pour la réduction des émissions.",
-   "reason": "chiffres absents de la citation : [31.0]"
-  },
-  {
-   "id": "F6",
-   "url": "https://www.northernminer.com/news/altars-measured-and-indicated-copper-climbs-48/1003898782/",
-   "claim": "Aldebaran Resources a augmenté de 10,7 milliards de livres la ressource mesurée et indiquée de cuivre à Altar, portant le total à 32,7 milliards de livres.",
-   "reason": "chiffres absents de la citation : [32.7]"
-  },
-  {
-   "id": "F7",
-   "url": "https://www.northernminer.com/news/altars-measured-and-indicated-copper-climbs-48/1003898782/",
-   "claim": "Le tonnage mesuré et indiqué a augmenté de 60 % par rapport à l’estimation 2024, tandis que la teneur moyenne en cuivre est passée de 0,42 % à 0,39 %.",
-   "reason": "chiffres absents de la citation : [0.39]"
-  },
-  {
-   "id": "F12",
-   "url": "https://www.northernminer.com/technology/sponsored-qa-andrew-groves-copper-butembo-drc/1003898689/",
-   "claim": "Independent lab testing of 67 samples showed 21 samples above 1% copper averaging 8.2% copper.",
-   "reason": "chiffres absents de la citation : [67.0]"
-  },
-  {
-   "id": "F30",
-   "url": "https://www.mining-technology.com/news/hudbay-construction-copper-world-project-arizona/",
-   "claim": "Hudbay s'engage volontairement à recharger plus de 105 % des eaux souterraines consommées par le projet Copper World.",
-   "reason": "chiffres absents de la citation : [105.0]"
-  },
-  {
-   "id": "F31",
-   "url": "https://www.mining-technology.com/news/rio-tinto-2-9bn-investment-extend-kennecott-2041/",
-   "claim": "Rio Tinto investira 2,9 milliards de dollars sur neuf ans pour prolonger la durée de vie opérationnelle de la mine de cuivre Kennecott jusqu’en 2041.",
-   "reason": "chiffres absents de la citation : [2041.0]"
-  }
- ]
+ "rejected": []
 }
