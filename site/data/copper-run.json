@@ -1,34 +1,53 @@
 {
- "updated": "2026-12-10T20:55:56+00:00",
+ "updated": "2026-12-11T21:59:53+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 8
+   "out": 11
   },
   {
    "agent": "extracteur",
-   "out": 25
+   "out": 32
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 25,
-   "rejetes": 0
+   "source_unique": 29,
+   "rejetes": 3
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 6,
+   "evenements": 9,
    "analyses": 5,
-   "breves": 1
+   "breves": 4
   },
   {
    "agent": "controleur",
-   "analyses_validees": 0
+   "analyses_validees": 1
   }
  ],
  "llm_calls": {
-  "groq": 20
+  "groq": 43
  },
- "rejected": []
+ "rejected": [
+  {
+   "id": "F3",
+   "url": "https://www.northernminer.com/news/copper-drill-down-pecoy-leads-with-727m-hit-in-peru/1003903387/",
+   "claim": "Pecoy Copper recorded a 727.25‑metre intercept with 0.3 % copper at its southern Peru project.",
+   "reason": "chiffres absents de la citation : [0.3]"
+  },
+  {
+   "id": "F4",
+   "url": "https://www.northernminer.com/news/copper-drill-down-pecoy-leads-with-727m-hit-in-peru/1003903387/",
+   "claim": "The 727 m interval averaged 0.11 g/t gold.",
+   "reason": "chiffres absents de la citation : [727.0]"
+  },
+  {
+   "id": "F15",
+   "url": "https://www.northernminer.com/news/us-backs-studies-for-congo-copper-cobalt-refinery/1003898917/",
+   "claim": "In 2025, the Democratic Republic of the Congo was the second‑largest global producer of mined copper.",
+   "reason": "chiffres absents de la citation : [2025.0]"
+  }
+ ]
 }
