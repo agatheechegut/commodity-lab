@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:45:59+00:00",
+ "updated": "2026-12-13T19:58:30+00:00",
  "offline": false,
  "trace": [
   {
@@ -8,19 +8,19 @@
   },
   {
    "agent": "extracteur",
-   "out": 34
+   "out": 35
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 33,
-   "rejetes": 1
+   "source_unique": 32,
+   "rejetes": 3
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 8,
+   "evenements": 7,
    "analyses": 5,
-   "breves": 3
+   "breves": 2
   },
   {
    "agent": "controleur",
@@ -28,14 +28,26 @@
   }
  ],
  "llm_calls": {
-  "groq": 47
+  "groq": 40
  },
  "rejected": [
   {
-   "id": "F22",
+   "id": "F6",
+   "url": "https://www.northernminer.com/news/copper-drill-down-pecoy-leads-with-727m-hit-in-peru/1003903387/",
+   "claim": "Pecoy Copper a percé un intervalle de 727,25 m à 0,3 % de cuivre.",
+   "reason": "chiffres absents de la citation : [0.3]"
+  },
+  {
+   "id": "F25",
    "url": "https://www.northernminer.com/news/us-backs-studies-for-congo-copper-cobalt-refinery/1003898917/",
-   "claim": "La RDC était le deuxième producteur mondial de cuivre extrait après le Chili en 2025.",
+   "claim": "Le Congo était le deuxième plus grand producteur mondial de cuivre extrait après le Chili en 2025.",
    "reason": "chiffres absents de la citation : [2025.0]"
+  },
+  {
+   "id": "F26",
+   "url": "https://www.canadianminingjournal.com/news/bhp-secures-labour-deal-at-chiles-spence-copper-mine/",
+   "claim": "Spence a produit 254 800 tonnes de cuivre en 2023.",
+   "reason": "chiffres absents de la citation : [2023.0]"
   }
  ]
 }
