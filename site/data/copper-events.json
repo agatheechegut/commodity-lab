@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-13T19:58:30+00:00",
+ "updated": "2026-12-14T22:43:14+00:00",
  "events": [
   {
    "brief": false,
    "event": {
     "id": "E-124-british-columbia",
     "commodity": "copper",
-    "title": "Projet de cuivre en Colombie‑Britannique",
+    "title": "Exportations et projets de cuivre en Colombie‑Britannique",
     "date": "2026-12-11",
     "site_id": null,
     "country_iso": "124",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F1",
-     "F2",
-     "F3",
-     "F4",
-     "F5"
+     "F11",
+     "F12",
+     "F13",
+     "F14",
+     "F15"
     ],
     "status": "source_unique"
    },
    "summary": {
     "event_id": "E-124-british-columbia",
-    "title": "Projet de cuivre en Colombie‑Britannique",
+    "title": "Exportations et projets de cuivre en Colombie‑Britannique",
     "bullets": [
-     "Selon northernminer.com, le Canada exporte environ 235 000 tonnes de cuivre contenu dans des concentrés, principalement provenant de la Colombie‑Britannique. [F1]",
-     "Selon northernminer.com, de nouveaux mines et extensions au Canada pourraient ajouter environ 700 000 tonnes de production annuelle de cuivre. [F2]",
-     "Selon northernminer.com, la Chine produit environ la moitié du cuivre raffiné mondial, ce qui nuit à la compétitivité des usines occidentales. [F3]",
-     "Selon northernminer.com, des discussions à Shanghai ont envisagé des frais de traitement négatifs de –200 $ par tonne de concentré. [F4]",
-     "Selon northernminer.com, un projet de smelter côtier en Colombie‑Britannique pourrait produire 250 000 tonnes de cuivre par an. [F5]"
+     "Selon northernminer.com, le Canada exporte environ 235 000 tonnes de cuivre contenues dans des concentrés, principalement provenant de la Colombie‑Britannique. [F11]",
+     "Selon northernminer.com, de nouveaux projets miniers et d’extensions en Colombie‑Britannique, au Yukon et en Ontario pourraient ajouter environ 700 000 tonnes de production annuelle de cuivre. [F12]",
+     "Selon northernminer.com, la Chine produit environ la moitié du cuivre raffiné mondial, et son excédent de capacité de fusion nuit à la compétitivité des usines occidentales. [F13]",
+     "Selon northernminer.com, des discussions à Shanghai ont envisagé des frais de traitement négatifs de –200 $ par tonne de concentré. [F14]",
+     "Selon northernminer.com, Mackey propose des contrats de différence où le gouvernement compenserait le fondeur si les frais de traitement descendent sous un seuil convenu. [F15]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Les pourcentages {C1}, {C2} et {C3} ne sont pas étayés par les faits ou données fournis ; ils sont présentés comme des valeurs chiffrées alors qu’aucune source ou calcul n’est indiqué (utilisation de D1 et D2 non fournies).\n- Le calcul « Les exportations actuelles de concentrés de la Colombie‑Britannique représentent {C1}% de la production minière mondiale estimée à 23 000 kt en 2025 [D1] (F1) » n’est pas supporté par les faits cités et repose sur une extrapolation non justifiée.\n- Le calcul « Les nouvelles mines et extensions pourraient augmenter l’offre de cuivre de {C2}% (F2, D1) » ainsi que « Le smelter côtier envisagé pourrait absorber {C3}% de la production raffinée mondiale de 29 000 kt en 2025 [D2] (F5) » sont des extrapolations présentées comme certaines sans justification ni source.\n- C1 rejeté : opérande non sourcé : 235\n- C2 rejeté : opérande non sourcé : 700\n- C3 rejeté : opérande non sourcé : 250",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Les exportations canadiennes de concentrés représentent {C1}% de la production raffinée mondiale de cuivre (29 000 kt) [D2] – citation D2 non fournie et valeur {C1} non étayée par les faits cités\n- Les projets envisagés pourraient augmenter la production minière mondiale de cuivre de {C2}% (en se basant sur la production minière mondiale estimée à 23 000 kt en 2025) [D1] – citation D1 non fournie et valeur {C2} non étayée\n- Le Canada détient 2,17 % de la production minière mondiale (500 kt) [D11] – citation D11 non fournie et chiffre non soutenu par les faits présentés\n- Les stocks mondiaux de cuivre s’élèvent à 980 000 kt, offrant une marge de manœuvre en cas de perturbation de l’offre [D3] – citation D3 non fournie et donnée non corroborée par les faits\n- C1 rejeté : opérande non sourcé : 235\n- C2 rejeté : opérande non sourcé : 700",
    "computed": [],
    "facts": [
     {
-     "id": "F1",
-     "claim": "Le Canada exporte environ 235 000 tonnes de cuivre contenu dans des concentrés, principalement de la Colombie‑Britannique.",
+     "id": "F11",
+     "claim": "Le Canada exporte environ 235 000 tonnes de cuivre contenu dans des concentrés, principalement de la Colombie‑Britannique.",
      "quote": "Canada exports about 235,000 tonnes of copper contained in concentrates, principally from B.C., Mackey said.",
      "article_id": "A0e1edf37a3",
      "entities": [
@@ -64,12 +64,13 @@
      "reject_reason": null
     },
     {
-     "id": "F2",
-     "claim": "De nouveaux mines et extensions au Canada pourraient ajouter 700 000 tonnes de production annuelle de cuivre.",
+     "id": "F12",
+     "claim": "De nouveaux projets miniers et d’extensions en Colombie‑Britannique, Yukon et Ontario pourraient ajouter 700 000 tonnes de production annuelle de cuivre.",
      "quote": "Potential new mines and expansions in the province, Yukon and Ontario could account for another 700,000 tonnes of annual red metal production.",
      "article_id": "A0e1edf37a3",
      "entities": [
       "Canada",
+      "British Columbia",
       "Yukon",
       "Ontario"
      ],
@@ -92,9 +93,9 @@
      "reject_reason": null
     },
     {
-     "id": "F3",
-     "claim": "La Chine produit environ la moitié du cuivre raffiné mondial, ce qui nuit à la compétitivité des usines occidentales.",
-     "quote": "China produces about half the world’s refined copper, Mackey said, and its excess smelting capacity has undermined the economics of building competing plants.",
+     "id": "F13",
+     "claim": "La Chine produit environ la moitié du cuivre raffiné mondial, et son excédent de capacité de fusion nuit à la compétitivité des usines occidentales.",
+     "quote": "China produces about half the world’s refined copper, Mackey said, and its excess smelting capacity has undermined the economics.",
      "article_id": "A0e1edf37a3",
      "entities": [
       "China"
@@ -108,21 +109,20 @@
        "url": "https://www.northernminer.com/news/london-symposium-ottawa-urged-to-build-bc-smelter/1003903368/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "China produces about half the world’s refined copper, Mackey said, and its excess smelting capacity has undermined the economics of building competing plants.",
-       "match_score": 99.36708860759494
+       "quote": "China produces about half the world’s refined copper, Mackey said, and its excess smelting capacity has undermined the economics.",
+       "match_score": 99.2248062015504
       }
      ],
      "status": "source_unique",
      "reject_reason": null
     },
     {
-     "id": "F4",
+     "id": "F14",
      "claim": "Des discussions à Shanghai ont envisagé des frais de traitement négatifs de –200 $ par tonne de concentré.",
      "quote": "Industry discussions in Shanghai in November included proposals for treatment charges of minus $200 (C$285) per tonne of concentrate, Mackey said.",
      "article_id": "A0e1edf37a3",
      "entities": [
-      "China",
-      "Shanghai"
+      "China"
      ],
      "site_id": null,
      "country_iso": "156",
@@ -144,27 +144,24 @@
      "reject_reason": null
     },
     {
-     "id": "F5",
-     "claim": "Un projet de smelter côtier en Colombie‑Britannique pourrait produire 250 000 tonnes de cuivre par an.",
-     "quote": "A coastal plant capable of producing about 250,000 tonnes of copper a year could serve as the foundation for a broader manufacturing hub.",
+     "id": "F15",
+     "claim": "Mackey propose des contrats de différence où le gouvernement compenserait le fondeur si les frais de traitement descendent sous un seuil convenu.",
+     "quote": "Mackey proposes using contracts for difference, under which the government would compensate a processor when treatment charges fall below an agreed level.",
      "article_id": "A0e1edf37a3",
      "entities": [
-      "British Columbia",
       "Canada"
      ],
      "site_id": null,
      "country_iso": "124",
-     "numbers": [
-      "250000"
-     ],
+     "numbers": [],
      "evidence": [
       {
        "article_id": "A0e1edf37a3",
        "url": "https://www.northernminer.com/news/london-symposium-ottawa-urged-to-build-bc-smelter/1003903368/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "A coastal plant capable of producing about 250,000 tonnes of copper a year could serve as the foundation for a broader manufacturing hub.",
-       "match_score": 99.27007299270073
+       "quote": "Mackey proposes using contracts for difference, under which the government would compensate a processor when treatment charges fall below an agreed level.",
+       "match_score": 100.0
       }
      ],
      "status": "source_unique",
@@ -175,205 +172,26 @@
     "event_id": "E-124-british-columbia",
     "passed": false,
     "issues": [
-     "Les pourcentages {C1}, {C2} et {C3} ne sont pas étayés par les faits ou données fournis ; ils sont présentés comme des valeurs chiffrées alors qu’aucune source ou calcul n’est indiqué (utilisation de D1 et D2 non fournies).",
-     "Le calcul « Les exportations actuelles de concentrés de la Colombie‑Britannique représentent {C1}% de la production minière mondiale estimée à 23 000 kt en 2025 [D1] (F1) » n’est pas supporté par les faits cités et repose sur une extrapolation non justifiée.",
-     "Le calcul « Les nouvelles mines et extensions pourraient augmenter l’offre de cuivre de {C2}% (F2, D1) » ainsi que « Le smelter côtier envisagé pourrait absorber {C3}% de la production raffinée mondiale de 29 000 kt en 2025 [D2] (F5) » sont des extrapolations présentées comme certaines sans justification ni source.",
+     "Les exportations canadiennes de concentrés représentent {C1}% de la production raffinée mondiale de cuivre (29 000 kt) [D2] – citation D2 non fournie et valeur {C1} non étayée par les faits cités",
+     "Les projets envisagés pourraient augmenter la production minière mondiale de cuivre de {C2}% (en se basant sur la production minière mondiale estimée à 23 000 kt en 2025) [D1] – citation D1 non fournie et valeur {C2} non étayée",
+     "Le Canada détient 2,17 % de la production minière mondiale (500 kt) [D11] – citation D11 non fournie et chiffre non soutenu par les faits présentés",
+     "Les stocks mondiaux de cuivre s’élèvent à 980 000 kt, offrant une marge de manœuvre en cas de perturbation de l’offre [D3] – citation D3 non fournie et donnée non corroborée par les faits",
      "C1 rejeté : opérande non sourcé : 235",
-     "C2 rejeté : opérande non sourcé : 700",
-     "C3 rejeté : opérande non sourcé : 250"
+     "C2 rejeté : opérande non sourcé : 700"
     ],
     "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-13T20:03:37.487167Z"
+    "checked_at": "2026-12-14T22:47:21.230948Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-578-norway",
+    "id": "E-124-sky-gold",
     "commodity": "copper",
-    "title": "Évaluation du cuivre en Norvège",
-    "date": "2026-12-11",
-    "site_id": null,
-    "country_iso": "578",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F11",
-     "F12",
-     "F13",
-     "F14",
-     "F15"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-578-norway",
-    "title": "Évaluation du cuivre en Norvège",
-    "bullets": [
-     "Selon northernminer.com, le grade de cuivre relevé dans certains échantillons du plateau continental norvégien dépasserait celui de nombreux projets miniers terrestres modernes. [F11]",
-     "Selon northernminer.com, l'évaluation indiquerait que les dépôts sulfureux contiendraient environ 142 millions de tonnes de cuivre. [F12]",
-     "Selon northernminer.com, l'évaluation de 2023 estimerait 38,1 millions de tonnes de cuivre sur une zone plus étendue. [F13]",
-     "Selon northernminer.com, le premier tour de licences pour l'exploitation minière en haute mer aurait été suspendu en décembre 2024. [F14]",
-     "Selon northernminer.com, l'extraction de minéraux du plateau continental nécessiterait une autorisation distincte. [F15]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 980\n- Le pourcentage des réserves mondiales de cuivre ({C1}%) n’est pas fourni et la phrase reste incomplète, ce qui n’est pas soutenu par les faits ou données cités.\n- Le fait que les dépôts sulfureux contiennent environ 142 Mt de cuivre est présenté comme une donnée confirmée alors qu’il provient d’une source unique ; il aurait dû être présenté comme une hypothèse.\n- C1 rejeté : opérande non sourcé : 980",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F11",
-     "claim": "Le grade de cuivre relevé dans certains échantillons du plateau continental norvégien dépasse celui de nombreux projets miniers terrestres modernes.",
-     "quote": "Copper grades in some samples topped those typical of many modern land-based mining projects",
-     "article_id": "A131f950217",
-     "entities": [
-      "Norway"
-     ],
-     "site_id": null,
-     "country_iso": "578",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A131f950217",
-       "url": "https://www.northernminer.com/news/norway-finds-higher-copper-grades-in-seabed-samples/1003898890/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Copper grades in some samples topped those typical of many modern land-based mining projects",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F12",
-     "claim": "L'évaluation indique que les dépôts sulfureux contiennent environ 142 millions de tonnes de cuivre.",
-     "quote": "estimates that sulphide deposits in the area contain about 142 million tonnes of copper",
-     "article_id": "A131f950217",
-     "entities": [
-      "Norway"
-     ],
-     "site_id": null,
-     "country_iso": "578",
-     "numbers": [
-      "142"
-     ],
-     "evidence": [
-      {
-       "article_id": "A131f950217",
-       "url": "https://www.northernminer.com/news/norway-finds-higher-copper-grades-in-seabed-samples/1003898890/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "estimates that sulphide deposits in the area contain about 142 million tonnes of copper",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F13",
-     "claim": "L'évaluation de 2023 estimait 38,1 millions de tonnes de cuivre sur une zone plus étendue.",
-     "quote": "The 2023 assessment estimated 38.1 million tonnes of copper across a wider area",
-     "article_id": "A131f950217",
-     "entities": [
-      "Norway"
-     ],
-     "site_id": null,
-     "country_iso": "578",
-     "numbers": [
-      "2023",
-      "38.1"
-     ],
-     "evidence": [
-      {
-       "article_id": "A131f950217",
-       "url": "https://www.northernminer.com/news/norway-finds-higher-copper-grades-in-seabed-samples/1003898890/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The 2023 assessment estimated 38.1 million tonnes of copper across a wider area",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F14",
-     "claim": "Le premier tour de licences pour l'exploitation minière en haute mer a été suspendé en décembre 2024.",
-     "quote": "The government first put the licensing round on hold in December 2024",
-     "article_id": "A131f950217",
-     "entities": [
-      "Norway"
-     ],
-     "site_id": null,
-     "country_iso": "578",
-     "numbers": [
-      "2024"
-     ],
-     "evidence": [
-      {
-       "article_id": "A131f950217",
-       "url": "https://www.northernminer.com/news/norway-finds-higher-copper-grades-in-seabed-samples/1003898890/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The government first put the licensing round on hold in December 2024",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F15",
-     "claim": "L'extraction de minéraux du plateau continental nécessitera une autorisation distincte.",
-     "quote": "Extracting minerals would require separate approval",
-     "article_id": "A131f950217",
-     "entities": [
-      "Norway"
-     ],
-     "site_id": null,
-     "country_iso": "578",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A131f950217",
-       "url": "https://www.northernminer.com/news/norway-finds-higher-copper-grades-in-seabed-samples/1003898890/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Extracting minerals would require separate approval",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-578-norway",
-    "passed": false,
-    "issues": [
-     "Le pourcentage des réserves mondiales de cuivre ({C1}%) n’est pas fourni et la phrase reste incomplète, ce qui n’est pas soutenu par les faits ou données cités.",
-     "Le fait que les dépôts sulfureux contiennent environ 142 Mt de cuivre est présenté comme une donnée confirmée alors qu’il provient d’une source unique ; il aurait dû être présenté comme une hypothèse.",
-     "C1 rejeté : opérande non sourcé : 980"
-    ],
-    "ungrounded_numbers": [
-     "980"
-    ],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-13T20:05:36.321870Z"
-   }
-  },
-  {
-   "brief": false,
-   "event": {
-    "id": "E-124-eldorado-gold",
-    "commodity": "copper",
-    "title": "Eldorado Gold : nouvelles ressources de cuivre",
-    "date": "2026-12-10",
+    "title": "Acquisition du projet Switchback par Sky Gold",
+    "date": "2026-12-14",
     "site_id": null,
     "country_iso": "124",
     "lat": null,
@@ -388,42 +206,41 @@
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-124-eldorado-gold",
-    "title": "Eldorado Gold : nouvelles ressources de cuivre",
+    "event_id": "E-124-sky-gold",
+    "title": "Acquisition du projet Switchback par Sky Gold",
     "bullets": [
-     "Eldorado aurait identifié environ 706 millions de livres de cuivre dans les ressources inférées des zones Tesla et Bridge, selon northernminer.com [F16]",
-     "Les réserves prouvées et probables du gisement McIlvenna Bay contiendraient environ 780 millions de livres de cuivre, selon northernminer.com [F17]",
-     "Eldorado envisagerait d’augmenter de 43 % la capacité du moulin de McIlvenna Bay, portant le débit à 7 000 tonnes par jour, selon northernminer.com [F18]",
-     "Le Bureau des grands projets d’Ottawa envisagerait une durée de vie opérationnelle pouvant atteindre 40 ans pour le site, selon northernminer.com [F19]",
-     "Les nouvelles ressources contiendraient presque autant de cuivre que les réserves existantes, selon northernminer.com [F20]"
+     "Selon mining-technology.com, Sky Gold aurait acquis 100 % du projet Switchback en Colombie‑Britannique, Canada. [F16]",
+     "Le contrat envisagerait l’émission de 1,7 million d’actions et un paiement en espèces de C$165 000 réparti sur quatre ans. [F17]",
+     "Les vendeurs conserveraient une redevance de 2,5 % et Sky Gold pourrait racheter 1 % pour C$250 000. [F18]",
+     "Un permis d’exploration autorisant le forage et 500 m de tranchées serait valable jusqu’au 31 mars 2027, et les échantillons de roche auraient montré un cuivre maximal de 17,01 % dans les veines sulfureuses. [F19] [F20]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.3\n- Assertion of total resources and reserves in kilotonnes and as a percentage of projected 2025 global copper production ({C2} kt, {C3} %) is not supported by the cited facts\n- Assertion of the share of Canadian copper production ({C4} %) is not supported by the cited facts\n- Claim that global copper stocks total 980 000 kt ([D3]) is not supported by any provided source\n- Claim that Chile and the DRC account for 23.04 % and 13.91 % of world production respectively ([D13],[D19]) is not supported by any provided source\n- Use of placeholder variables ({C2},{C3},{C4}) without accompanying data or calculation\n- C1 rejeté : opérande non sourcé : 7.06e+08\n- C2 rejeté : expression non autorisée\n- C3 rejeté : expression non autorisée\n- C4 rejeté : expression non autorisée",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.11, 0.11\n- Le fait que Sky Gold a acquis 100 % du projet Switchback est présenté comme confirmé alors qu’il provient d’une source unique (F16).\n- Le contrat prévoyant l’émission de 1,7 million d’actions et un paiement en espèces de C$165 000 est présenté comme confirmé alors qu’il provient d’une source unique (F17).\n- La redevance de 2,5 % et le droit de rachat de 1 % pour C$250 000 sont présentés comme confirmés alors qu’ils proviennent d’une source unique (F18).\n- Le permis d’exploration valable jusqu’au 31 mars 2027 est présenté comme confirmé alors qu’il provient d’une source unique (F19).\n- Les échantillons de roche montrant un cuivre maximal de 17,01 % sont présentés comme confirmés alors qu’ils proviennent d’une source unique (F20).\n- C1 rejeté : expression non autorisée\n- C2 rejeté : expression non autorisée",
    "computed": [],
    "facts": [
     {
      "id": "F16",
-     "claim": "Eldorado a identifié 706 millions de livres de cuivre dans les ressources inférées des zones Tesla et Bridge.",
-     "quote": "Initial inferred resources at the Tesla and Bridge zones contain a combined 706 million lb. copper",
-     "article_id": "A28c1d03843",
+     "claim": "Sky Gold a acquis 100 % du projet Switchback en Colombie‑Britannique, Canada.",
+     "quote": "Sky Gold has acquired a 100% interest in the Switchback silver-copper property, located about 55km east of Terrace, British Columbia, Canada.",
+     "article_id": "Afdacb2049d",
      "entities": [
-      "Eldorado Gold",
-      "Tesla zone",
-      "Bridge zone"
+      "Sky Gold",
+      "Switchback"
      ],
      "site_id": null,
      "country_iso": "124",
      "numbers": [
-      "706"
+      "100",
+      "55"
      ],
      "evidence": [
       {
-       "article_id": "A28c1d03843",
-       "url": "https://www.northernminer.com/news/eldorado-boosts-mcilvenna-bay-copper-potential/1003898925/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Initial inferred resources at the Tesla and Bridge zones contain a combined 706 million lb. copper",
+       "article_id": "Afdacb2049d",
+       "url": "https://www.mining-technology.com/news/sky-gold-buys-switchback-property/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Sky Gold has acquired a 100% interest in the Switchback silver-copper property, located about 55km east of Terrace, British Columbia, Canada.",
        "match_score": 100.0
       }
      ],
@@ -432,28 +249,26 @@
     },
     {
      "id": "F17",
-     "claim": "Les réserves prouvées et probables du gisement McIlvenna Bay contiennent 780 millions de livres de cuivre.",
-     "quote": "Contained metal totals 780 million lb. copper, 1.44 billion lb. zinc, 412,000 oz. gold and 14.5 million oz. silver",
-     "article_id": "A28c1d03843",
+     "claim": "Le contrat prévoit l’émission de 1,7 million d’actions et un paiement en espèces de C$165 000 sur quatre ans.",
+     "quote": "Under the agreement, Sky Gold will issue 1.7 million shares and make C$165,000 ($114,711) in cash payments to the vendors over four years.",
+     "article_id": "Afdacb2049d",
      "entities": [
-      "Eldorado Gold",
-      "McIlvenna Bay"
+      "Sky Gold"
      ],
      "site_id": null,
-     "country_iso": "124",
+     "country_iso": null,
      "numbers": [
-      "780",
-      "1.44",
-      "412000",
-      "14.5"
+      "1.7",
+      "165000",
+      "114711"
      ],
      "evidence": [
       {
-       "article_id": "A28c1d03843",
-       "url": "https://www.northernminer.com/news/eldorado-boosts-mcilvenna-bay-copper-potential/1003898925/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Contained metal totals 780 million lb. copper, 1.44 billion lb. zinc, 412,000 oz. gold and 14.5 million oz. silver",
+       "article_id": "Afdacb2049d",
+       "url": "https://www.mining-technology.com/news/sky-gold-buys-switchback-property/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Under the agreement, Sky Gold will issue 1.7 million shares and make C$165,000 ($114,711) in cash payments to the vendors over four years.",
        "match_score": 100.0
       }
      ],
@@ -462,26 +277,27 @@
     },
     {
      "id": "F18",
-     "claim": "Eldorado étudie une expansion de 43 % de la capacité du moulin de McIlvenna Bay, portant le débit à 7 000 tonnes par jour.",
-     "quote": "Eldorado is already studying an expansion of McIlvenna Bay’s mill capacity by 43% to 7,000 tonnes per day",
-     "article_id": "A28c1d03843",
+     "claim": "Les vendeurs conservent une redevance de 2,5 % et Sky Gold peut racheter 1 % pour C$250 000.",
+     "quote": "The vendors will retain a 2.5% royalty, with the company able to buy back a 1% interest at any time for C$250,000.",
+     "article_id": "Afdacb2049d",
      "entities": [
-      "Eldorado Gold",
-      "McIlvenna Bay"
+      "vendors",
+      "Sky Gold"
      ],
      "site_id": null,
-     "country_iso": "124",
+     "country_iso": null,
      "numbers": [
-      "43",
-      "7000"
+      "2.5",
+      "1",
+      "250000"
      ],
      "evidence": [
       {
-       "article_id": "A28c1d03843",
-       "url": "https://www.northernminer.com/news/eldorado-boosts-mcilvenna-bay-copper-potential/1003898925/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Eldorado is already studying an expansion of McIlvenna Bay’s mill capacity by 43% to 7,000 tonnes per day",
+       "article_id": "Afdacb2049d",
+       "url": "https://www.mining-technology.com/news/sky-gold-buys-switchback-property/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The vendors will retain a 2.5% royalty, with the company able to buy back a 1% interest at any time for C$250,000.",
        "match_score": 100.0
       }
      ],
@@ -490,24 +306,26 @@
     },
     {
      "id": "F19",
-     "claim": "Le Bureau des grands projets d’Ottawa envisage une durée de vie opérationnelle pouvant atteindre 40 ans pour le site.",
-     "quote": "Ottawa’s Major Projects Office sees the potential for an operating life of up to 40 years",
-     "article_id": "A28c1d03843",
+     "claim": "Un permis d’exploration autorisant le forage et 500 m de tranchées est valable jusqu’au 31 mars 2027.",
+     "quote": "An exploration permit allowing drilling and 500m of trenching remains valid until 31 March 2027.",
+     "article_id": "Afdacb2049d",
      "entities": [
-      "Ottawa’s Major Projects Office"
+      "exploration permit"
      ],
      "site_id": null,
-     "country_iso": "124",
+     "country_iso": null,
      "numbers": [
-      "40"
+      "500",
+      "31",
+      "2027"
      ],
      "evidence": [
       {
-       "article_id": "A28c1d03843",
-       "url": "https://www.northernminer.com/news/eldorado-boosts-mcilvenna-bay-copper-potential/1003898925/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Ottawa’s Major Projects Office sees the potential for an operating life of up to 40 years",
+       "article_id": "Afdacb2049d",
+       "url": "https://www.mining-technology.com/news/sky-gold-buys-switchback-property/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "An exploration permit allowing drilling and 500m of trenching remains valid until 31 March 2027.",
        "match_score": 100.0
       }
      ],
@@ -516,204 +334,25 @@
     },
     {
      "id": "F20",
-     "claim": "Les nouvelles ressources contiennent presque autant de cuivre que les réserves existantes.",
-     "quote": "The new resources contain almost as much copper as those reserves",
-     "article_id": "A28c1d03843",
+     "claim": "Les échantillons de roche ont montré un cuivre maximal de 17,01 % dans les veines sulfureuses.",
+     "quote": "These returned peak grades of 1,975g/t silver and 17.01% copper.",
+     "article_id": "Afdacb2049d",
      "entities": [
-      "Eldorado Gold"
-     ],
-     "site_id": null,
-     "country_iso": "124",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A28c1d03843",
-       "url": "https://www.northernminer.com/news/eldorado-boosts-mcilvenna-bay-copper-potential/1003898925/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The new resources contain almost as much copper as those reserves",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-124-eldorado-gold",
-    "passed": false,
-    "issues": [
-     "Assertion of total resources and reserves in kilotonnes and as a percentage of projected 2025 global copper production ({C2} kt, {C3} %) is not supported by the cited facts",
-     "Assertion of the share of Canadian copper production ({C4} %) is not supported by the cited facts",
-     "Claim that global copper stocks total 980 000 kt ([D3]) is not supported by any provided source",
-     "Claim that Chile and the DRC account for 23.04 % and 13.91 % of world production respectively ([D13],[D19]) is not supported by any provided source",
-     "Use of placeholder variables ({C2},{C3},{C4}) without accompanying data or calculation",
-     "C1 rejeté : opérande non sourcé : 7.06e+08",
-     "C2 rejeté : expression non autorisée",
-     "C3 rejeté : expression non autorisée",
-     "C4 rejeté : expression non autorisée"
-    ],
-    "ungrounded_numbers": [
-     "0.3"
-    ],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-13T20:07:37.869125Z"
-   }
-  },
-  {
-   "brief": false,
-   "event": {
-    "id": "E-840-kennecott-utah-copper",
-    "commodity": "copper",
-    "title": "Accord de streaming lié à Kennecott Utah Copper",
-    "date": "2026-12-10",
-    "site_id": null,
-    "country_iso": "840",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F31",
-     "F32",
-     "F33",
-     "F34",
-     "F35"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-840-kennecott-utah-copper",
-    "title": "Accord de streaming lié à Kennecott Utah Copper",
-    "bullets": [
-     "Selon mining-technology.com, l’accord de streaming serait lié à la production de l’opération cuivre Kennecott dans l’Utah, États‑Unis. [F31]",
-     "Selon mining-technology.com, Rio Tinto conserverait la pleine propriété et le contrôle opérationnel de Kennecott, sans modification de son exposition à la production de cuivre. [F32]",
-     "Selon mining-technology.com, Kennecott Utah Copper ne serait pas partie à l’accord de streaming. [F33]",
-     "Selon mining-technology.com, aucune approbation de tiers ou réglementaire ne serait requise pour finaliser l’accord. [F34]",
-     "Selon mining-technology.com, Rio Tinto indiquerait que la transaction contribuerait à son objectif de libération de capital de 5 à 10 milliards de dollars en débloquant des liquidités de son portefeuille d’actifs existants. [F35]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Le pourcentage de la production minière mondiale de cuivre attribué aux États‑Unis en 2025 ({C1}%) n’est pas étayé par les faits fournis et utilise un placeholder non défini, ce qui constitue une affirmation non soutenue.\n- La conclusion selon laquelle l’accord de streaming n’aurait qu’un impact limité voire neutre sur les prix du cuivre n’est pas directement dérivée des faits cités et constitue une affirmation de prix non justifiée par le raisonnement présenté.\n- C1 rejeté : expression non autorisée",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F31",
-     "claim": "L'accord de streaming est lié à la production de l'opération cuivre Kennecott dans l'Utah, États-Unis.",
-     "quote": "linked to production from the Kennecott copper operation in Utah, US",
-     "article_id": "A2b8b8d186b",
-     "entities": [
-      "Kennecott Utah Copper",
-      "Rio Tinto",
-      "Franco-Nevada"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A2b8b8d186b",
-       "url": "https://www.mining-technology.com/news/rio-tinto-2-75bn-silver-streaming-deal-franco-nevada/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "linked to production from the Kennecott copper operation in Utah, US",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F32",
-     "claim": "Rio Tinto conserve la pleine propriété et le contrôle opérationnel de Kennecott, sans modification de son exposition à la production de cuivre.",
-     "quote": "allows Rio Tinto to retain full ownership and operational control of Kennecott, with no changes to its exposure to copper, gold or molybdenum output",
-     "article_id": "A2b8b8d186b",
-     "entities": [
-      "Rio Tinto",
-      "Kennecott Utah Copper"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A2b8b8d186b",
-       "url": "https://www.mining-technology.com/news/rio-tinto-2-75bn-silver-streaming-deal-franco-nevada/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "allows Rio Tinto to retain full ownership and operational control of Kennecott, with no changes to its exposure to copper, gold or molybdenum output",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F33",
-     "claim": "Kennecott Utah Copper n'est pas partie à l'accord de streaming.",
-     "quote": "Kennecott Utah Copper is not included as a party in the agreement",
-     "article_id": "A2b8b8d186b",
-     "entities": [
-      "Kennecott Utah Copper"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A2b8b8d186b",
-       "url": "https://www.mining-technology.com/news/rio-tinto-2-75bn-silver-streaming-deal-franco-nevada/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Kennecott Utah Copper is not included as a party in the agreement",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F34",
-     "claim": "Aucune approbation de tiers ou réglementaire n'est requise pour finaliser l'accord.",
-     "quote": "No third party or regulatory approvals are required",
-     "article_id": "A2b8b8d186b",
-     "entities": [],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A2b8b8d186b",
-       "url": "https://www.mining-technology.com/news/rio-tinto-2-75bn-silver-streaming-deal-franco-nevada/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "No third party or regulatory approvals are required",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F35",
-     "claim": "Rio Tinto indique que la transaction contribuera à son objectif de libération de capital de 5 à 10 milliards de dollars en débloquant des liquidités de son portefeuille d'actifs existants.",
-     "quote": "the transaction will contribute to its stated $5-10bn capital release ambition by unlocking cash from its existing asset base",
-     "article_id": "A2b8b8d186b",
-     "entities": [
-      "Rio Tinto"
+      "rock grab samples"
      ],
      "site_id": null,
      "country_iso": null,
      "numbers": [
-      "5",
-      "10"
+      "1975",
+      "17.01"
      ],
      "evidence": [
       {
-       "article_id": "A2b8b8d186b",
-       "url": "https://www.mining-technology.com/news/rio-tinto-2-75bn-silver-streaming-deal-franco-nevada/",
+       "article_id": "Afdacb2049d",
+       "url": "https://www.mining-technology.com/news/sky-gold-buys-switchback-property/",
        "domain": "mining-technology.com",
        "origin": "mining-technology.com",
-       "quote": "the transaction will contribute to its stated $5-10bn capital release ambition by unlocking cash from its existing asset base",
+       "quote": "These returned peak grades of 1,975g/t silver and 17.01% copper.",
        "match_score": 100.0
       }
      ],
@@ -722,72 +361,275 @@
     }
    ],
    "control": {
-    "event_id": "E-840-kennecott-utah-copper",
+    "event_id": "E-124-sky-gold",
     "passed": false,
     "issues": [
-     "Le pourcentage de la production minière mondiale de cuivre attribué aux États‑Unis en 2025 ({C1}%) n’est pas étayé par les faits fournis et utilise un placeholder non défini, ce qui constitue une affirmation non soutenue.",
-     "La conclusion selon laquelle l’accord de streaming n’aurait qu’un impact limité voire neutre sur les prix du cuivre n’est pas directement dérivée des faits cités et constitue une affirmation de prix non justifiée par le raisonnement présenté.",
-     "C1 rejeté : expression non autorisée"
+     "Le fait que Sky Gold a acquis 100 % du projet Switchback est présenté comme confirmé alors qu’il provient d’une source unique (F16).",
+     "Le contrat prévoyant l’émission de 1,7 million d’actions et un paiement en espèces de C$165 000 est présenté comme confirmé alors qu’il provient d’une source unique (F17).",
+     "La redevance de 2,5 % et le droit de rachat de 1 % pour C$250 000 sont présentés comme confirmés alors qu’ils proviennent d’une source unique (F18).",
+     "Le permis d’exploration valable jusqu’au 31 mars 2027 est présenté comme confirmé alors qu’il provient d’une source unique (F19).",
+     "Les échantillons de roche montrant un cuivre maximal de 17,01 % sont présentés comme confirmés alors qu’ils proviennent d’une source unique (F20).",
+     "C1 rejeté : expression non autorisée",
+     "C2 rejeté : expression non autorisée"
     ],
-    "ungrounded_numbers": [],
+    "ungrounded_numbers": [
+     "0.11",
+     "0.11"
+    ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-13T20:09:36.966055Z"
+    "checked_at": "2026-12-14T22:49:41.065715Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-604-pecoy-copper",
+    "id": "E-oyu-tolgoi",
     "commodity": "copper",
-    "title": "Résultats de forage de Pecoy et autres projets",
-    "date": "2026-12-11",
-    "site_id": null,
-    "country_iso": "604",
-    "lat": null,
-    "lon": null,
+    "title": "Perspectives de production de cuivre de Rio Tinto",
+    "date": "2026-12-14",
+    "site_id": "oyu-tolgoi",
+    "country_iso": "496",
+    "lat": 43.0,
+    "lon": 106.85,
     "fact_ids": [
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-oyu-tolgoi",
+    "title": "Perspectives de production de cuivre de Rio Tinto",
+    "bullets": [
+     "Rio Tinto s’attend, selon northernminer.com, à ce que la production de cuivre atteigne le haut de sa fourchette de 800 000 à 870 000 tonnes cette année. [F2]",
+     "La production de cuivre devrait augmenter d’environ 8 % pour atteindre 890 000 à 980 000 tonnes en 2027, grâce à l’augmentation de la production souterraine à Oyu Tolgoi. [F3]",
+     "Rio Tinto vise, selon northernminer.com, une production annuelle de cuivre d’un million de tonnes d’ici 2030 afin de réduire sa dépendance au minerai de fer. [F4]",
+     "Le projet Los Azules a obtenu le statut de projet stratégique dans le cadre du Critical Raw Materials Act de l’Union européenne. [F5]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 870, 980, 3.8, 3.8\n- Attribution of the 2023 production reaching the high end (870 kt) to underground exploitation at Oyu Tolgoi is not supported by the cited source [F2]\n- Use of placeholders {C1} and {C2} and calculation of Rio Tinto’s share of global copper production (3.8 %–4.3 %) relies on an uncited source [D1] and is therefore unsupported\n- World copper reserve figures, country production volumes and refining capacity percentages are presented without any of the provided sources (D3, D13, D19, D37, D6, D9) and thus lack verification\n- The percentage range (3.8 %–4.3 %) used in the hypothesis is derived from the unsupported share calculation\n- Facts drawn from single sources ([F2], [F3], [F4], [F5]) are presented as confirmed statements despite being source‑unique\n- C1 rejeté : opérande non sourcé : 870\n- C2 rejeté : opérande non sourcé : 980",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F2",
+     "claim": "Rio Tinto s’attend à ce que la production de cuivre atteigne le haut de sa fourchette de 800 000 à 870 000 tonnes cette année.",
+     "quote": "Rio Tinto expects copper output to reach the upper end of its 800,000- to 870,000-tonne guidance range this year",
+     "article_id": "A0aec40b3ba",
+     "entities": [
+      "Rio Tinto",
+      "copper"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "800000",
+      "870000"
+     ],
+     "evidence": [
+      {
+       "article_id": "A0aec40b3ba",
+       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Rio Tinto expects copper output to reach the upper end of its 800,000- to 870,000-tonne guidance range this year",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F3",
+     "claim": "La production de cuivre devrait augmenter d’environ 8 % pour atteindre 890 000 à 980 000 tonnes en 2027 grâce à l’augmentation de la production souterraine à Oyu Tolgoi.",
+     "quote": "Production is forecast to increase by about 8% to between 890,000 and 980,000 tonnes in 2027 as underground production at Oyu Tolgoi in Mongolia ramps up",
+     "article_id": "A0aec40b3ba",
+     "entities": [
+      "Rio Tinto",
+      "Oyu Tolgoi",
+      "copper"
+     ],
+     "site_id": "oyu-tolgoi",
+     "country_iso": "496",
+     "numbers": [
+      "8",
+      "890000",
+      "980000",
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "A0aec40b3ba",
+       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Production is forecast to increase by about 8% to between 890,000 and 980,000 tonnes in 2027 as underground production at Oyu Tolgoi in Mongolia ramps up",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F4",
+     "claim": "Rio Tinto vise une production annuelle de cuivre d’un million de tonnes d’ici 2030 afin de réduire sa dépendance au minerai de fer.",
+     "quote": "The company is targeting annual copper production of 1 million tonnes by 2030 as it reduces its reliance on iron ore",
+     "article_id": "A0aec40b3ba",
+     "entities": [
+      "Rio Tinto",
+      "copper"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "1",
+      "2030"
+     ],
+     "evidence": [
+      {
+       "article_id": "A0aec40b3ba",
+       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "The company is targeting annual copper production of 1 million tonnes by 2030 as it reduces its reliance on iron ore",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F5",
+     "claim": "Le projet Los Azules a obtenu le statut de projet stratégique sous le Critical Raw Materials Act de l’Union européenne.",
+     "quote": "Los Azules last week became the first copper project in the Americas to receive strategic project status under the European Union’s Critical Raw Materials Act",
+     "article_id": "A0aec40b3ba",
+     "entities": [
+      "Los Azules",
+      "copper",
+      "European Union"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A0aec40b3ba",
+       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Los Azules last week became the first copper project in the Americas to receive strategic project status under the European Union’s Critical Raw Materials Act",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-oyu-tolgoi",
+    "passed": false,
+    "issues": [
+     "Attribution of the 2023 production reaching the high end (870 kt) to underground exploitation at Oyu Tolgoi is not supported by the cited source [F2]",
+     "Use of placeholders {C1} and {C2} and calculation of Rio Tinto’s share of global copper production (3.8 %–4.3 %) relies on an uncited source [D1] and is therefore unsupported",
+     "World copper reserve figures, country production volumes and refining capacity percentages are presented without any of the provided sources (D3, D13, D19, D37, D6, D9) and thus lack verification",
+     "The percentage range (3.8 %–4.3 %) used in the hypothesis is derived from the unsupported share calculation",
+     "Facts drawn from single sources ([F2], [F3], [F4], [F5]) are presented as confirmed statements despite being source‑unique",
+     "C1 rejeté : opérande non sourcé : 870",
+     "C2 rejeté : opérande non sourcé : 980"
+    ],
+    "ungrounded_numbers": [
+     "870",
+     "980",
+     "3.8",
+     "3.8"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-14T22:51:41.689871Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-escondida",
+    "commodity": "copper",
+    "title": "Réduction de capacité des fonderies chinoises et production d'Escondida",
+    "date": "2026-12-14",
+    "site_id": "escondida",
+    "country_iso": "152",
+    "lat": -24.27,
+    "lon": -69.07,
+    "fact_ids": [
+     "F6",
      "F7",
      "F8",
-     "F9",
      "F10"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-604-pecoy-copper",
-    "title": "Résultats de forage de Pecoy et autres projets",
+    "event_id": "E-escondida",
+    "title": "Réduction de capacité des fonderies chinoises et production d'Escondida",
     "bullets": [
-     "L'intervalle percé par Pecoy a présenté une teneur moyenne de 0,11 g/t d’or. [F7]",
-     "C3 Metals a enregistré 64,9 m à 2,53 % de cuivre au projet Khaleesi au Pérou. [F8]",
-     "Osisko Metals a obtenu 552,5 m à 0,3 % de cuivre au projet Gaspé Copper au Québec, Canada. [F9]",
-     "Le classement des forages multiplie la teneur en cuivre par la longueur percée. [F10]"
+     "Selon northernminer.com, les plus grandes fonderies de cuivre chinoises envisageraient de réduire leur production de plus de 10 % de leur capacité conçue. [F6]",
+     "Selon northernminer.com, les dirigeants auraient demandé de limiter la construction de nouvelles capacités de fonderie utilisant du concentré minier. [F7]",
+     "Selon northernminer.com, les frais de traitement au comptant se seraient améliorés à moins 189 $ la tonne. [F8]",
+     "Selon northernminer.com, la production d'Escondida aurait reculé de 16 % pour atteindre 100 800 tonnes. [F10]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - La phrase affirmant que les projets pourraient être intégrés aux flux existants sans nécessiter de nouvelles routes logistiques majeures n’est pas soutenue par les faits ou données fournis (aucune source ne justifie cette affirmation).\n- L’affirmation selon laquelle les projets sont situés dans des pays déjà producteurs de cuivre disposant de capacités d’extraction et de raffinage établies n’est pas appuyée par les faits cités (aucune source F‑n° ne le confirme).",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.44, 2.5\n- Fait provenant d'une source unique présenté comme confirmé : réduction de production des fonderies chinoises (F6).\n- Fait provenant d'une source unique présenté comme confirmé : demande de limiter la construction de nouvelles capacités de fonderie (F7).\n- Fait provenant d'une source unique présenté comme confirmé : amélioration des frais de traitement à -189 $/t (F8).\n- Fait provenant d'une source unique présenté comme confirmé : baisse de production d'Escondida de 16 % (F10).\n- C1 rejeté : expression non autorisée\n- C2 rejeté : expression non autorisée",
    "computed": [],
    "facts": [
     {
-     "id": "F7",
-     "claim": "L'intervalle percé par Pecoy a présenté une teneur moyenne de 0,11 g/t d’or.",
-     "quote": "The interval also averaged 0.11 gram gold per tonne",
-     "article_id": "A647a8c9716",
+     "id": "F6",
+     "claim": "Les plus grands fonderies de cuivre chinoises envisagent de réduire leur production de plus de 10 % de leur capacité conçue.",
+     "quote": "China’s biggest copper smelters are proposing to cut output by more than 10% of their designed capacity",
+     "article_id": "A476dd5f8c9",
      "entities": [
-      "Pecoy Copper"
+      "China",
+      "copper smelters"
      ],
      "site_id": null,
-     "country_iso": "604",
+     "country_iso": null,
      "numbers": [
-      "0.11"
+      "10"
      ],
      "evidence": [
       {
-       "article_id": "A647a8c9716",
-       "url": "https://www.northernminer.com/news/copper-drill-down-pecoy-leads-with-727m-hit-in-peru/1003903387/",
+       "article_id": "A476dd5f8c9",
+       "url": "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "The interval also averaged 0.11 gram gold per tonne",
+       "quote": "China’s biggest copper smelters are proposing to cut output by more than 10% of their designed capacity",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F7",
+     "claim": "Les dirigeants ont demandé de limiter la construction de nouvelles capacités de fonderie utilisant du concentré minier.",
+     "quote": "Executives have also called for limits on the construction of new smelting capacity that uses mined concentrate",
+     "article_id": "A476dd5f8c9",
+     "entities": [
+      "China",
+      "smelters"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A476dd5f8c9",
+       "url": "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Executives have also called for limits on the construction of new smelting capacity that uses mined concentrate",
        "match_score": 100.0
       }
      ],
@@ -796,55 +638,26 @@
     },
     {
      "id": "F8",
-     "claim": "C3 Metals a enregistré 64,9 m à 2,53 % de cuivre au projet Khaleesi au Pérou.",
-     "quote": "64.9 metres from 337.6 metres downhole averaged 2.53% copper.",
-     "article_id": "A647a8c9716",
+     "claim": "Les frais de traitement au comptant se sont améliorés à moins 189 $ la tonne.",
+     "quote": "Spot treatment charges improved to minus $189 (C$272) per tonne last week",
+     "article_id": "A476dd5f8c9",
      "entities": [
-      "C3 Metals"
+      "treatment charges",
+      "copper"
      ],
      "site_id": null,
-     "country_iso": "604",
+     "country_iso": null,
      "numbers": [
-      "64.9",
-      "337.6",
-      "2.53"
+      "189",
+      "272"
      ],
      "evidence": [
       {
-       "article_id": "A647a8c9716",
-       "url": "https://www.northernminer.com/news/copper-drill-down-pecoy-leads-with-727m-hit-in-peru/1003903387/",
+       "article_id": "A476dd5f8c9",
+       "url": "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "64.9 metres from 337.6 metres downhole averaged 2.53% copper.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F9",
-     "claim": "Osisko Metals a obtenu 552,5 m à 0,3 % de cuivre au projet Gaspé Copper au Québec, Canada.",
-     "quote": "552.5 metres at 0.3% copper from 106 metres at Quebec’s Gaspé Copper project.",
-     "article_id": "A647a8c9716",
-     "entities": [
-      "Osisko Metals",
-      "Gaspé Copper project"
-     ],
-     "site_id": null,
-     "country_iso": "124",
-     "numbers": [
-      "552.5",
-      "0.3",
-      "106"
-     ],
-     "evidence": [
-      {
-       "article_id": "A647a8c9716",
-       "url": "https://www.northernminer.com/news/copper-drill-down-pecoy-leads-with-727m-hit-in-peru/1003903387/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "552.5 metres at 0.3% copper from 106 metres at Quebec’s Gaspé Copper project.",
+       "quote": "Spot treatment charges improved to minus $189 (C$272) per tonne last week",
        "match_score": 100.0
       }
      ],
@@ -853,330 +666,26 @@
     },
     {
      "id": "F10",
-     "claim": "Le classement des forages multiplie la teneur en cuivre par la longueur percée.",
-     "quote": "by multiplying copper grade by drilled length",
-     "article_id": "A647a8c9716",
-     "entities": [],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A647a8c9716",
-       "url": "https://www.northernminer.com/news/copper-drill-down-pecoy-leads-with-727m-hit-in-peru/1003903387/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "by multiplying copper grade by drilled length",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-604-pecoy-copper",
-    "passed": false,
-    "issues": [
-     "La phrase affirmant que les projets pourraient être intégrés aux flux existants sans nécessiter de nouvelles routes logistiques majeures n’est pas soutenue par les faits ou données fournis (aucune source ne justifie cette affirmation).",
-     "L’affirmation selon laquelle les projets sont situés dans des pays déjà producteurs de cuivre disposant de capacités d’extraction et de raffinage établies n’est pas appuyée par les faits cités (aucune source F‑n° ne le confirme)."
-    ],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-13T20:11:35.887189Z"
-   }
-  },
-  {
-   "event": {
-    "id": "E-180-buenassa-resources",
-    "commodity": "copper",
-    "title": "Le DFC des États‑Unis a engagé 5 millions de dollars pour l’étude de faisabilité et…",
-    "date": "2026-12-10",
-    "site_id": null,
-    "country_iso": "180",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F21",
-     "F22",
-     "F23",
-     "F24"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-180-buenassa-resources",
-    "title": "Le DFC des États‑Unis a engagé 5 millions de dollars pour l’étude de faisabilité et…",
-    "bullets": [
-     "Le DFC des États‑Unis a engagé 5 millions de dollars pour l’étude de faisabilité et l’évaluation environnementale du projet de raffinerie. [F21]",
-     "La première phase de la raffinerie devrait produire 30 000 tonnes de cathode de cuivre par an. [F22]",
-     "Le démarrage prévu a été repoussé à 2031 au lieu de 2027 en raison de retards de soutien gouvernemental. [F23]",
-     "Le fonds de développement industriel du Congo a accordé une subvention de 3,5 M$ en 2023 pour les travaux initiaux du projet. [F24]"
-    ]
-   },
-   "brief": true,
-   "analysis": null,
-   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F21",
-     "claim": "Le DFC des États‑Unis a engagé 5 millions de dollars pour l’étude de faisabilité et l’évaluation environnementale du projet de raffinerie.",
-     "quote": "Buenassa put the DFC commitment at $5 million (C$7.1 million) in a government-published industry yearbook.",
-     "article_id": "Aa05393bc91",
+     "claim": "La production d'Escondida a reculé de 16 % pour atteindre 100 800 tonnes.",
+     "quote": "production at Escondida sank 16% to 100,800 tonnes",
+     "article_id": "A476dd5f8c9",
      "entities": [
-      "United States",
-      "DFC",
-      "Buenassa Resources"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "5",
-      "7.1"
-     ],
-     "evidence": [
-      {
-       "article_id": "Aa05393bc91",
-       "url": "https://www.northernminer.com/news/us-backs-studies-for-congo-copper-cobalt-refinery/1003898917/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Buenassa put the DFC commitment at $5 million (C$7.1 million) in a government-published industry yearbook.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F22",
-     "claim": "La première phase de la raffinerie devrait produire 30 000 tonnes de cathode de cuivre par an.",
-     "quote": "The plant would initially produce 30,000 tonnes of copper cathode and about 5,000 tonnes of cobalt metal annually.",
-     "article_id": "Aa05393bc91",
-     "entities": [
-      "Buenassa Resources"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "30000",
-      "5000"
-     ],
-     "evidence": [
-      {
-       "article_id": "Aa05393bc91",
-       "url": "https://www.northernminer.com/news/us-backs-studies-for-congo-copper-cobalt-refinery/1003898917/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The plant would initially produce 30,000 tonnes of copper cathode and about 5,000 tonnes of cobalt metal annually.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F23",
-     "claim": "Le démarrage prévu a été repoussé à 2031 au lieu de 2027 en raison de retards de soutien gouvernemental.",
-     "quote": "Delays in securing government support pushed the refinery’s expected start to 2031 from 2027.",
-     "article_id": "Aa05393bc91",
-     "entities": [
-      "Buenassa Resources",
-      "Congo government"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "2031",
-      "2027"
-     ],
-     "evidence": [
-      {
-       "article_id": "Aa05393bc91",
-       "url": "https://www.northernminer.com/news/us-backs-studies-for-congo-copper-cobalt-refinery/1003898917/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Delays in securing government support pushed the refinery’s expected start to 2031 from 2027.",
-       "match_score": 98.9247311827957
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F24",
-     "claim": "Le fonds de développement industriel du Congo a accordé une subvention de 3,5 M$ en 2023 pour les travaux initiaux du projet.",
-     "quote": "Congo’s industrial development fund provided a $3.5-million grant in 2023 to support initial project work.",
-     "article_id": "Aa05393bc91",
-     "entities": [
-      "Congo industrial development fund",
-      "Buenassa Resources"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "3.5",
-      "2023"
-     ],
-     "evidence": [
-      {
-       "article_id": "Aa05393bc91",
-       "url": "https://www.northernminer.com/news/us-backs-studies-for-congo-copper-cobalt-refinery/1003898917/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Congo’s industrial development fund provided a $3.5-million grant in 2023 to support initial project work.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "passed": true,
-    "issues": [],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true
-   }
-  },
-  {
-   "event": {
-    "id": "E-escondida",
-    "commodity": "copper",
-    "title": "BHP a conclu un accord de travail de 36 mois avec le syndicat des superviseurs de…",
-    "date": "2026-12-10",
-    "site_id": "escondida",
-    "country_iso": "152",
-    "lat": -24.27,
-    "lon": -69.07,
-    "fact_ids": [
-     "F27",
-     "F28",
-     "F29",
-     "F30"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-escondida",
-    "title": "BHP a conclu un accord de travail de 36 mois avec le syndicat des superviseurs de…",
-    "bullets": [
-     "BHP a conclu un accord de travail de 36 mois avec le syndicat des superviseurs de Spence, assurant une plus grande certitude de main‑d’œuvre. [F27]",
-     "BHP a évité de justesse une grève en octobre à la mine Escondida, la plus grande mine de cuivre au monde. [F28]",
-     "Le syndicat des superviseurs représente plus de 500 travailleurs. [F29]",
-     "L’accord comprend une prime de signature de 21 millions de pesos chiliens et un prêt sans intérêt de 3 millions de pesos. [F30]"
-    ]
-   },
-   "brief": true,
-   "analysis": null,
-   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F27",
-     "claim": "BHP a conclu un accord de travail de 36 mois avec le syndicat des superviseurs de Spence, assurant une plus grande certitude de main‑d’œuvre.",
-     "quote": "BHP has secured a 36-month labour agreement with the supervisors’ union at Spence.",
-     "article_id": "Adfd9c68171",
-     "entities": [
-      "BHP",
-      "Spence",
-      "syndicat des superviseurs"
-     ],
-     "site_id": null,
-     "country_iso": "152",
-     "numbers": [
-      "36"
-     ],
-     "evidence": [
-      {
-       "article_id": "Adfd9c68171",
-       "url": "https://www.canadianminingjournal.com/news/bhp-secures-labour-deal-at-chiles-spence-copper-mine/",
-       "domain": "canadianminingjournal.com",
-       "origin": "northern-miner-group",
-       "quote": "BHP has secured a 36-month labour agreement with the supervisors’ union at Spence.",
-       "match_score": 98.78048780487805
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F28",
-     "claim": "BHP a évité de justesse une grève en octobre à la mine Escondida, la plus grande mine de cuivre au monde.",
-     "quote": "where it also narrowly avoided a strike in October at Escondida, the world’s largest copper mine.",
-     "article_id": "Adfd9c68171",
-     "entities": [
-      "BHP",
-      "Escondida"
+      "Escondida",
+      "copper"
      ],
      "site_id": "escondida",
      "country_iso": "152",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "Adfd9c68171",
-       "url": "https://www.canadianminingjournal.com/news/bhp-secures-labour-deal-at-chiles-spence-copper-mine/",
-       "domain": "canadianminingjournal.com",
-       "origin": "northern-miner-group",
-       "quote": "where it also narrowly avoided a strike in October at Escondida, the world’s largest copper mine.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F29",
-     "claim": "Le syndicat des superviseurs représente plus de 500 travailleurs.",
-     "quote": "The supervisors’ union, which represents more than 500 workers, focused its demands on improving working conditions",
-     "article_id": "Adfd9c68171",
-     "entities": [
-      "syndicat des superviseurs"
-     ],
-     "site_id": null,
-     "country_iso": "152",
      "numbers": [
-      "500"
+      "16",
+      "100800"
      ],
      "evidence": [
       {
-       "article_id": "Adfd9c68171",
-       "url": "https://www.canadianminingjournal.com/news/bhp-secures-labour-deal-at-chiles-spence-copper-mine/",
-       "domain": "canadianminingjournal.com",
+       "article_id": "A476dd5f8c9",
+       "url": "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436/",
+       "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "The supervisors’ union, which represents more than 500 workers, focused its demands on improving working conditions",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F30",
-     "claim": "L’accord comprend une prime de signature de 21 millions de pesos chiliens et un prêt sans intérêt de 3 millions de pesos.",
-     "quote": "The agreement includes a signing bonus of 21 million Chilean pesos ($205,000) and an interest-free loan of 3 million pesos ($2,900)",
-     "article_id": "Adfd9c68171",
-     "entities": [
-      "BHP",
-      "syndicat des superviseurs"
-     ],
-     "site_id": null,
-     "country_iso": "152",
-     "numbers": [
-      "21",
-      "205000",
-      "3",
-      "2900"
-     ],
-     "evidence": [
-      {
-       "article_id": "Adfd9c68171",
-       "url": "https://www.canadianminingjournal.com/news/bhp-secures-labour-deal-at-chiles-spence-copper-mine/",
-       "domain": "canadianminingjournal.com",
-       "origin": "northern-miner-group",
-       "quote": "The agreement includes a signing bonus of 21 million Chilean pesos ($205,000) and an interest-free loan of 3 million pesos ($2,900)",
+       "quote": "production at Escondida sank 16% to 100,800 tonnes",
        "match_score": 100.0
       }
      ],
@@ -1185,11 +694,23 @@
     }
    ],
    "control": {
-    "passed": true,
-    "issues": [],
-    "ungrounded_numbers": [],
+    "event_id": "E-escondida",
+    "passed": false,
+    "issues": [
+     "Fait provenant d'une source unique présenté comme confirmé : réduction de production des fonderies chinoises (F6).",
+     "Fait provenant d'une source unique présenté comme confirmé : demande de limiter la construction de nouvelles capacités de fonderie (F7).",
+     "Fait provenant d'une source unique présenté comme confirmé : amélioration des frais de traitement à -189 $/t (F8).",
+     "Fait provenant d'une source unique présenté comme confirmé : baisse de production d'Escondida de 16 % (F10).",
+     "C1 rejeté : expression non autorisée",
+     "C2 rejeté : expression non autorisée"
+    ],
+    "ungrounded_numbers": [
+     "0.44",
+     "2.5"
+    ],
     "unknown_refs": [],
-    "needs_human_review": true
+    "needs_human_review": true,
+    "checked_at": "2026-12-14T22:53:42.111243Z"
    }
   }
  ]

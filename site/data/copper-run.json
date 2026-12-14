@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-13T19:58:30+00:00",
+ "updated": "2026-12-14T22:43:14+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 10
+   "out": 5
   },
   {
    "agent": "extracteur",
-   "out": 35
+   "out": 20
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 32,
-   "rejetes": 3
+   "source_unique": 18,
+   "rejetes": 2
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 7,
-   "analyses": 5,
-   "breves": 2
+   "evenements": 4,
+   "analyses": 4,
+   "breves": 0
   },
   {
    "agent": "controleur",
@@ -28,26 +28,20 @@
   }
  ],
  "llm_calls": {
-  "groq": 40
+  "groq": 32
  },
  "rejected": [
   {
-   "id": "F6",
-   "url": "https://www.northernminer.com/news/copper-drill-down-pecoy-leads-with-727m-hit-in-peru/1003903387/",
-   "claim": "Pecoy Copper a percé un intervalle de 727,25 m à 0,3 % de cuivre.",
-   "reason": "chiffres absents de la citation : [0.3]"
+   "id": "F1",
+   "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
+   "claim": "Rio Tinto prévoit d’investir 4 milliards de dollars supplémentaires pour accélérer la production de cuivre.",
+   "reason": "citation introuvable dans la source (score 90)"
   },
   {
-   "id": "F25",
-   "url": "https://www.northernminer.com/news/us-backs-studies-for-congo-copper-cobalt-refinery/1003898917/",
-   "claim": "Le Congo était le deuxième plus grand producteur mondial de cuivre extrait après le Chili en 2025.",
-   "reason": "chiffres absents de la citation : [2025.0]"
-  },
-  {
-   "id": "F26",
-   "url": "https://www.canadianminingjournal.com/news/bhp-secures-labour-deal-at-chiles-spence-copper-mine/",
-   "claim": "Spence a produit 254 800 tonnes de cuivre en 2023.",
-   "reason": "chiffres absents de la citation : [2023.0]"
+   "id": "F9",
+   "url": "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436/",
+   "claim": "La production minière de cuivre du Chili a chuté de 7 % en glissement annuel en octobre, à 422 400 tonnes.",
+   "reason": "citation introuvable dans la source (score 89)"
   }
  ]
 }
