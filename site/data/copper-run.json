@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-14T22:43:14+00:00",
+ "updated": "2026-12-16T01:14:46+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 5
+   "out": 7
   },
   {
    "agent": "extracteur",
-   "out": 20
+   "out": 30
   },
   {
    "agent": "verificateur",
-   "confirmes": 0,
-   "source_unique": 18,
-   "rejetes": 2
+   "confirmes": 6,
+   "source_unique": 23,
+   "rejetes": 1
   },
   {
    "agent": "resumeur+analyste",
@@ -28,20 +28,14 @@
   }
  ],
  "llm_calls": {
-  "groq": 32
+  "groq": 35
  },
  "rejected": [
   {
-   "id": "F1",
-   "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-   "claim": "Rio Tinto prévoit d’investir 4 milliards de dollars supplémentaires pour accélérer la production de cuivre.",
-   "reason": "citation introuvable dans la source (score 90)"
-  },
-  {
-   "id": "F9",
-   "url": "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436/",
-   "claim": "La production minière de cuivre du Chili a chuté de 7 % en glissement annuel en octobre, à 422 400 tonnes.",
-   "reason": "citation introuvable dans la source (score 89)"
+   "id": "F4",
+   "url": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/",
+   "claim": "BMO a réduit ses prévisions de bénéfices de 17 % pour les producteurs de cuivre en 2027.",
+   "reason": "chiffres absents de la citation : [2027.0]"
   }
  ]
 }
