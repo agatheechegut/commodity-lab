@@ -1,464 +1,67 @@
 {
- "updated": "2026-12-16T01:14:46+00:00",
+ "updated": "2026-12-16T16:00:18+00:00",
  "events": [
-  {
-   "brief": false,
-   "event": {
-    "id": "E-oyu-tolgoi",
-    "commodity": "copper",
-    "title": "Plan d'investissement et objectifs de production de Rio Tinto",
-    "date": "2026-12-15",
-    "site_id": "oyu-tolgoi",
-    "country_iso": "496",
-    "lat": 43.0,
-    "lon": 106.85,
-    "fact_ids": [
-     "F11",
-     "F12",
-     "F13",
-     "F14",
-     "F15",
-     "F26",
-     "F27",
-     "F28",
-     "F29",
-     "F30"
-    ],
-    "status": "confirme"
-   },
-   "summary": {
-    "event_id": "E-oyu-tolgoi",
-    "title": "Plan d'investissement et objectifs de production de Rio Tinto",
-    "bullets": [
-     "Rio Tinto prévoit d'investir 4 milliards de dollars supplémentaires pour accélérer la production de cuivre. [F11] [F26]",
-     "La société s'attend à ce que la production de cuivre atteigne le haut de sa fourchette de 800 000 à 870 000 tonnes en 2024. [F12]",
-     "Elle anticipe une hausse d'environ 8 % de la production en 2027, pour atteindre 890 000 à 980 000 tonnes, grâce à l'expansion d'Oyu Tolgoi. [F13] [F28]",
-     "Selon northernminer.com, Rio Tinto viserait une production annuelle d'un million de tonnes de cuivre d'ici 2030. [F15]",
-     "Selon mining-technology.com, la société cible une croissance annuelle composée de 3 % de la production équivalente cuivre entre 2024 et 2030. [F27]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 870, 980\n- F15 is presented as a confirmed fact despite being sourced from a single source (source_unique)\n- F27 is presented as a confirmed fact despite being sourced from a single source (source_unique)\n- The statement that the $4 billion additional investment is \"notamment en augmentant la production de l'opération souterraine d'Oyu Tolgoi\" is not supported by the cited facts and constitutes an unsupported extrapolation\n- Citation of source D1 is undefined in the provided facts, making the related percentage calculations unsupported\n- The claim that global copper stocks amount to 980 000 kt is not backed by any provided fact\n- The assertion that no capacity constraints are documented for mines in Chile or the DRC lacks supporting evidence\n- C1 rejeté : opérande non sourcé : 870\n- C2 rejeté : opérande non sourcé : 980",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F11",
-     "claim": "Rio Tinto prévoit d'investir 4 milliards de dollars supplémentaires pour accélérer la production de cuivre.",
-     "quote": "Rio Tinto (LSE, ASX, NYSE: RIO) plans to invest an additional $4 billion (C$5.7 billion) to accelerate copper production",
-     "article_id": "A0aec40b3ba",
-     "entities": [
-      "Rio Tinto"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "4",
-      "5.7"
-     ],
-     "evidence": [
-      {
-       "article_id": "A0aec40b3ba",
-       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Rio Tinto (LSE, ASX, NYSE: RIO) plans to invest an additional $4 billion (C$5.7 billion) to accelerate copper production",
-       "match_score": 100.0
-      },
-      {
-       "article_id": "Ad9621eea41",
-       "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Rio Tinto has announced plans to allocate about $4bn of released capital to copper growth",
-       "match_score": 100.0
-      }
-     ],
-     "status": "confirme",
-     "reject_reason": null
-    },
-    {
-     "id": "F12",
-     "claim": "Rio Tinto s'attend à ce que la production de cuivre atteigne le haut de sa fourchette de 800 000 à 870 000 tonnes cette année.",
-     "quote": "Rio Tinto expects copper output to reach the upper end of its 800,000- to 870,000-tonne guidance range this year",
-     "article_id": "A0aec40b3ba",
-     "entities": [
-      "Rio Tinto"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "800000",
-      "870000"
-     ],
-     "evidence": [
-      {
-       "article_id": "A0aec40b3ba",
-       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Rio Tinto expects copper output to reach the upper end of its 800,000- to 870,000-tonne guidance range this year",
-       "match_score": 100.0
-      },
-      {
-       "article_id": "Ad9621eea41",
-       "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Rio Tinto consequently expects 2026 copper output at the upper end of its 800,000-870,000-tonne guidance range",
-       "match_score": 100.0
-      }
-     ],
-     "status": "confirme",
-     "reject_reason": null
-    },
-    {
-     "id": "F13",
-     "claim": "La production de cuivre devrait augmenter d'environ 8 % pour atteindre 890 000 à 980 000 tonnes en 2027 grâce à la montée en puissance d'Oyu Tolgoi.",
-     "quote": "Production is forecast to increase by about 8% to between 890,000 and 980,000 tonnes in 2027 as underground production at Oyu Tolgoi ramps up",
-     "article_id": "A0aec40b3ba",
-     "entities": [
-      "Rio Tinto",
-      "Oyu Tolgoi"
-     ],
-     "site_id": "oyu-tolgoi",
-     "country_iso": "496",
-     "numbers": [
-      "8",
-      "890000",
-      "980000",
-      "2027"
-     ],
-     "evidence": [
-      {
-       "article_id": "A0aec40b3ba",
-       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Production is forecast to increase by about 8% to between 890,000 and 980,000 tonnes in 2027 as underground production at Oyu Tolgoi ramps up",
-       "match_score": 95.0354609929078
-      },
-      {
-       "article_id": "Ad9621eea41",
-       "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Copper production is forecast to increase by an estimated 8% in 2027, primarily through the continued ramp-up of the Oyu Tolgoi underground operation",
-       "match_score": 100.0
-      }
-     ],
-     "status": "confirme",
-     "reject_reason": null
-    },
-    {
-     "id": "F14",
-     "claim": "Los Azules est le premier projet de cuivre des Amériques à obtenir le statut de projet stratégique au titre de la Critical Raw Materials Act de l'Union européenne.",
-     "quote": "Los Azules last week became the first copper project in the Americas to receive strategic project status under the European Union’s Critical Raw Materials Act",
-     "article_id": "A0aec40b3ba",
-     "entities": [
-      "Los Azules",
-      "European Union"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A0aec40b3ba",
-       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Los Azules last week became the first copper project in the Americas to receive strategic project status under the European Union’s Critical Raw Materials Act",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F15",
-     "claim": "Rio Tinto vise une production annuelle de cuivre d'un million de tonnes d'ici 2030.",
-     "quote": "The company is targeting annual copper production of 1 million tonnes by 2030 as it reduces its reliance on iron ore",
-     "article_id": "A0aec40b3ba",
-     "entities": [
-      "Rio Tinto"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "1",
-      "2030"
-     ],
-     "evidence": [
-      {
-       "article_id": "A0aec40b3ba",
-       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The company is targeting annual copper production of 1 million tonnes by 2030 as it reduces its reliance on iron ore",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F26",
-     "claim": "Rio Tinto prévoit d’allouer environ 4 milliards de dollars de capitaux libérés à la croissance du cuivre.",
-     "quote": "Rio Tinto has announced plans to allocate about $4bn of released capital to copper growth",
-     "article_id": "Ad9621eea41",
-     "entities": [
-      "Rio Tinto"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "4"
-     ],
-     "evidence": [
-      {
-       "article_id": "Ad9621eea41",
-       "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Rio Tinto has announced plans to allocate about $4bn of released capital to copper growth",
-       "match_score": 100.0
-      },
-      {
-       "article_id": "A0aec40b3ba",
-       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "plans to invest an additional $4 billion (C$5.7 billion) to accelerate copper production",
-       "match_score": 100.0
-      }
-     ],
-     "status": "confirme",
-     "reject_reason": null
-    },
-    {
-     "id": "F27",
-     "claim": "Rio Tinto cible une croissance annuelle composée de 3 % de la production équivalente cuivre entre 2024 et 2030.",
-     "quote": "The company said it was targeting 3% compound annual growth in copper-equivalent production between 2024 and 2030",
-     "article_id": "Ad9621eea41",
-     "entities": [
-      "Rio Tinto"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "3",
-      "2024",
-      "2030"
-     ],
-     "evidence": [
-      {
-       "article_id": "Ad9621eea41",
-       "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "The company said it was targeting 3% compound annual growth in copper-equivalent production between 2024 and 2030",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F28",
-     "claim": "La production de cuivre devrait augmenter d’environ 8 % en 2027 grâce à la montée en puissance de l’opération souterraine d’Oyu Tolgoi.",
-     "quote": "Copper production is forecast to increase by an estimated 8% in 2027, primarily through the continued ramp-up of the Oyu Tolgoi underground operation",
-     "article_id": "Ad9621eea41",
-     "entities": [
-      "Oyu Tolgoi"
-     ],
-     "site_id": "oyu-tolgoi",
-     "country_iso": "496",
-     "numbers": [
-      "8",
-      "2027"
-     ],
-     "evidence": [
-      {
-       "article_id": "Ad9621eea41",
-       "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Copper production is forecast to increase by an estimated 8% in 2027, primarily through the continued ramp-up of the Oyu Tolgoi underground operation",
-       "match_score": 100.0
-      },
-      {
-       "article_id": "A0aec40b3ba",
-       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "increase by about 8% to between 890,000 and 980,000 tonnes in 2027 as underground production at Oyu Tolgoi",
-       "match_score": 100.0
-      }
-     ],
-     "status": "confirme",
-     "reject_reason": null
-    },
-    {
-     "id": "F29",
-     "claim": "La production de cuivre d’Oyu Tolgoi était plus de 20 % supérieure à celle de la même période en 2025.",
-     "quote": "Oyu Tolgoi’s copper production in the year to November was more than 20% above the corresponding 2025 period",
-     "article_id": "Ad9621eea41",
-     "entities": [
-      "Oyu Tolgoi"
-     ],
-     "site_id": "oyu-tolgoi",
-     "country_iso": "496",
-     "numbers": [
-      "20",
-      "2025"
-     ],
-     "evidence": [
-      {
-       "article_id": "Ad9621eea41",
-       "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Oyu Tolgoi’s copper production in the year to November was more than 20% above the corresponding 2025 period",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F30",
-     "claim": "Rio Tinto a annoncé un investissement de 2,9 milliards de dollars à la mine de cuivre Kennecott pour débloquer deux millions de tonnes de production équivalente cuivre.",
-     "quote": "the company announced a $2.9bn investment at the Kennecott copper mine, aimed at unlocking a further two million tonnes of copper-equivalent production",
-     "article_id": "Ad9621eea41",
-     "entities": [
-      "Kennecott"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [
-      "2.9"
-     ],
-     "evidence": [
-      {
-       "article_id": "Ad9621eea41",
-       "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "the company announced a $2.9bn investment at the Kennecott copper mine, aimed at unlocking a further two million tonnes of copper-equivalent production",
-       "match_score": 100.0
-      },
-      {
-       "article_id": "A0aec40b3ba",
-       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Rio approved a $2.9-billion expansion of the Bingham Canyon open pit in Utah to extend the life of its Kennecott copper operation",
-       "match_score": 100.0
-      }
-     ],
-     "status": "confirme",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-oyu-tolgoi",
-    "passed": false,
-    "issues": [
-     "F15 is presented as a confirmed fact despite being sourced from a single source (source_unique)",
-     "F27 is presented as a confirmed fact despite being sourced from a single source (source_unique)",
-     "The statement that the $4 billion additional investment is \"notamment en augmentant la production de l'opération souterraine d'Oyu Tolgoi\" is not supported by the cited facts and constitutes an unsupported extrapolation",
-     "Citation of source D1 is undefined in the provided facts, making the related percentage calculations unsupported",
-     "The claim that global copper stocks amount to 980 000 kt is not backed by any provided fact",
-     "The assertion that no capacity constraints are documented for mines in Chile or the DRC lacks supporting evidence",
-     "C1 rejeté : opérande non sourcé : 870",
-     "C2 rejeté : opérande non sourcé : 980"
-    ],
-    "ungrounded_numbers": [
-     "870",
-     "980"
-    ],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-16T01:19:32.450686Z"
-   }
-  },
   {
    "brief": false,
    "event": {
     "id": "E-escondida",
     "commodity": "copper",
-    "title": "Prévisions et contexte du cuivre selon BMO",
+    "title": "Réduction des prévisions BMO et évolutions du cuivre",
     "date": "2026-12-15",
     "site_id": "escondida",
     "country_iso": "152",
     "lat": -24.27,
     "lon": -69.07,
     "fact_ids": [
-     "F1",
-     "F2",
-     "F3",
-     "F5",
-     "F16",
-     "F17",
-     "F18",
-     "F19",
-     "F20"
+     "F15",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F27"
     ],
     "status": "source_unique"
    },
    "summary": {
     "event_id": "E-escondida",
-    "title": "Prévisions et contexte du cuivre selon BMO",
+    "title": "Réduction des prévisions BMO et évolutions du cuivre",
     "bullets": [
-     "BMO aurait revu à la baisse sa prévision de prix du cuivre pour 2027, la ramenant à 13 300 $ la tonne, soit une réduction de 9 % [F1].",
-     "Selon northernminer.com, BMO privilégierait le cuivre plutôt que l’aluminium et le nickel malgré cette révision de prix [F2].",
-     "La volatilité récente des prix du cuivre pourrait, d’après le même source, ralentir les décisions d’investissement dans de nouvelles mines [F3].",
-     "BMO anticiperait une demande plus forte et une offre serrée soutenant les prix du cuivre au second semestre 2027 si le dollar s’affaiblit, tandis que les plus grands fonderies de cuivre chinoises envisageraient de réduire leur production de plus de 10 % de leur capacité conçue et les dirigeants auraient demandé de limiter la construction de nouvelles capacités de fonderie utilisant du concentré minier [F5][F16][F17].",
-     "La production minière de cuivre du Chili aurait diminué de 7 % en glissement annuel en octobre, atteignant 422 400 tonnes, et la production d’Escondida aurait reculé de 16 % pour atteindre 100 800 tonnes ; les frais de traitement au comptant se seraient améliorés à moins 189 $ la tonne, contre moins 200 $ la semaine précédente [F19][F20][F18]."
+     "Selon northernminer.com, BMO Capital Markets aurait réduit ses prévisions pour le cuivre. [F15]",
+     "Selon northernminer.com, les plus grandes fonderies de cuivre chinoises envisageraient de réduire leur production de plus de 10 % de leur capacité conçue. [F23]",
+     "Selon northernminer.com, les dirigeants auraient demandé de limiter la construction de nouvelles capacités de fonderie utilisant du concentré minier. [F24]",
+     "Selon northernminer.com, les frais de traitement au comptant seraient passés à -189 $ la tonne, contre -200 $ la semaine précédente. [F25]",
+     "Selon northernminer.com, la production minière de cuivre au Chili aurait chuté de 7 % en glissement annuel en octobre, atteignant 422 400 t, et la production d'Escondida aurait reculé de 16 % pour atteindre 100 800 t. [F26] [F27]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - une puce du résumé n'est pas sourcée\n- Le texte indique que Escondida représente {C1}% de la production minière mondiale de cuivre et {C2}% de la production chilienne, mais aucun calcul ou donnée source n’est fourni pour ces pourcentages (aucune donnée C1 ou C2 dans les faits)\n- Le texte cite la part de 48,28 % du raffinage mondial assurée par les fonderies chinoises ([D18]), or la source D18 n’est pas présente parmi les faits fournis, ce qui constitue une affirmation non soutenue\n- C1 rejeté : opérande non sourcé : 100.8\n- C2 rejeté : opérande non sourcé : 100.8",
-   "computed": [],
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 23.9, 0.44\n- La part d'Escondida dans la production minière chilienne (0,24 ≈ 23.9 %) et mondiale (0 ≈ 0.44 %) est présentée sans source parmi les faits fournis (aucune référence D1)\n- L’estimation de la diminution de l’offre raffinée chinoise (~{C3} kt, ~4.8 % du volume mondial) repose sur des références D2 et D18 qui ne figurent pas parmi les faits cités\n- C3 rejeté : opérande non sourcé : 0.4828",
+   "computed": [
+    {
+     "id": "C1",
+     "label": "Share of Escondida in Chilean mine production",
+     "value": 0.24,
+     "unit": "fraction",
+     "source_url": "",
+     "source_label": "Calcul (code)",
+     "formula": "100800/422400"
+    },
+    {
+     "id": "C2",
+     "label": "Share of Escondida in global mine production",
+     "value": 0.0,
+     "unit": "fraction",
+     "source_url": "",
+     "source_label": "Calcul (code)",
+     "formula": "100800/(23000*1000)"
+    }
+   ],
    "facts": [
     {
-     "id": "F1",
-     "claim": "BMO a revu à la baisse son prévision de prix du cuivre pour 2027 de 9 % à 13 300 $ la tonne.",
-     "quote": "It lowered its 2027 copper forecast by 9% to $13,300 per tonne",
+     "id": "F15",
+     "claim": "BMO Capital Markets a réduit ses prévisions pour le cuivre",
+     "quote": "cut expectations for several major industrial metals",
      "article_id": "Af606b2adff",
      "entities": [
-      "copper",
-      "BMO Capital Markets"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "2027",
-      "9",
-      "13300"
-     ],
-     "evidence": [
-      {
-       "article_id": "Af606b2adff",
-       "url": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "It lowered its 2027 copper forecast by 9% to $13,300 per tonne",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F2",
-     "claim": "BMO préfère le cuivre à l’aluminium et au nickel malgré la réduction de ses hypothèses de prix.",
-     "quote": "Even after reducing its copper price assumptions, BMO prefers the red metal to aluminum and nickel.",
-     "article_id": "Af606b2adff",
-     "entities": [
-      "copper",
-      "aluminum",
-      "nickel",
       "BMO Capital Markets"
      ],
      "site_id": null,
@@ -470,7 +73,7 @@
        "url": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Even after reducing its copper price assumptions, BMO prefers the red metal to aluminum and nickel.",
+       "quote": "cut expectations for several major industrial metals",
        "match_score": 100.0
       }
      ],
@@ -478,58 +81,7 @@
      "reject_reason": null
     },
     {
-     "id": "F3",
-     "claim": "La volatilité récente des prix du cuivre pourrait ralentir les décisions d’investissement dans de nouvelles mines.",
-     "quote": "Recent copper price volatility could slow decisions on new mines.",
-     "article_id": "Af606b2adff",
-     "entities": [
-      "copper"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "Af606b2adff",
-       "url": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Recent copper price volatility could slow decisions on new mines.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F5",
-     "claim": "BMO anticipe une demande plus forte et une offre serrée soutenant les prix du cuivre au second semestre 2027 si le dollar s’affaiblit.",
-     "quote": "We see stronger metals demand and tight supply supporting prices in the second half of 2027 if the dollar weakens",
-     "article_id": "Af606b2adff",
-     "entities": [
-      "copper",
-      "BMO Capital Markets"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "2027"
-     ],
-     "evidence": [
-      {
-       "article_id": "Af606b2adff",
-       "url": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "We see stronger metals demand and tight supply supporting prices in the second half of 2027 if the dollar weakens",
-       "match_score": 98.23008849557522
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F16",
+     "id": "F23",
      "claim": "Les plus grands fonderies de cuivre chinoises envisagent de réduire leur production de plus de 10 % de leur capacité conçue.",
      "quote": "China’s biggest copper smelters are proposing to cut output by more than 10% of their designed capacity",
      "article_id": "A476dd5f8c9",
@@ -556,12 +108,12 @@
      "reject_reason": null
     },
     {
-     "id": "F17",
+     "id": "F24",
      "claim": "Les dirigeants ont demandé de limiter la construction de nouvelles capacités de fonderie utilisant du concentré minier.",
      "quote": "Executives have also called for limits on the construction of new smelting capacity that uses mined concentrate",
      "article_id": "A476dd5f8c9",
      "entities": [
-      "executives",
+      "Chinese executives",
       "smelting capacity"
      ],
      "site_id": null,
@@ -581,12 +133,11 @@
      "reject_reason": null
     },
     {
-     "id": "F18",
-     "claim": "Les frais de traitement au comptant se sont améliorés à moins 189 $ la tonne, contre moins 200 $ la semaine précédente.",
+     "id": "F25",
+     "claim": "Les frais de traitement au comptant sont passés à -189 $ la tonne, contre -200 $ la semaine précédente.",
      "quote": "Spot treatment charges improved to minus $189 (C$272) per tonne last week from minus $200 the previous week",
      "article_id": "A476dd5f8c9",
      "entities": [
-      "treatment charges",
       "BMO Capital Markets"
      ],
      "site_id": null,
@@ -610,16 +161,16 @@
      "reject_reason": null
     },
     {
-     "id": "F19",
-     "claim": "La production minière de cuivre du Chili a chuté de 7 % en glissement annuel en octobre, atteignant 422 400 tonnes.",
+     "id": "F26",
+     "claim": "La production minière de cuivre au Chili a chuté de 7 % en glissement annuel en octobre, atteignant 422 400 tonnes.",
      "quote": "Chilean copper mine production fell 7% year-on-year in October to 422,400 tonnes",
      "article_id": "A476dd5f8c9",
      "entities": [
       "Chile",
-      "copper mines"
+      "Cochilco"
      ],
      "site_id": null,
-     "country_iso": "152",
+     "country_iso": null,
      "numbers": [
       "7",
       "422400"
@@ -638,7 +189,7 @@
      "reject_reason": null
     },
     {
-     "id": "F20",
+     "id": "F27",
      "claim": "La production d'Escondida a reculé de 16 % pour atteindre 100 800 tonnes.",
      "quote": "production at Escondida sank 16% to 100,800 tonnes",
      "article_id": "A476dd5f8c9",
@@ -669,27 +220,212 @@
     "event_id": "E-escondida",
     "passed": false,
     "issues": [
-     "une puce du résumé n'est pas sourcée",
-     "Le texte indique que Escondida représente {C1}% de la production minière mondiale de cuivre et {C2}% de la production chilienne, mais aucun calcul ou donnée source n’est fourni pour ces pourcentages (aucune donnée C1 ou C2 dans les faits)",
-     "Le texte cite la part de 48,28 % du raffinage mondial assurée par les fonderies chinoises ([D18]), or la source D18 n’est pas présente parmi les faits fournis, ce qui constitue une affirmation non soutenue",
-     "C1 rejeté : opérande non sourcé : 100.8",
-     "C2 rejeté : opérande non sourcé : 100.8"
+     "La part d'Escondida dans la production minière chilienne (0,24 ≈ 23.9 %) et mondiale (0 ≈ 0.44 %) est présentée sans source parmi les faits fournis (aucune référence D1)",
+     "L’estimation de la diminution de l’offre raffinée chinoise (~{C3} kt, ~4.8 % du volume mondial) repose sur des références D2 et D18 qui ne figurent pas parmi les faits cités",
+     "C3 rejeté : opérande non sourcé : 0.4828"
     ],
-    "ungrounded_numbers": [],
+    "ungrounded_numbers": [
+     "23.9",
+     "0.44"
+    ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-16T01:21:33.460133Z"
+    "checked_at": "2026-12-16T16:06:25.727963Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-840-ivanhoe-electric",
+    "id": "E-180-customs",
     "commodity": "copper",
-    "title": "Ivanhoe Electric : découvertes et perspectives à Gleeson",
-    "date": "2026-12-15",
+    "title": "Suspension des exportations minières au Congo",
+    "date": "2026-12-16",
     "site_id": null,
-    "country_iso": "840",
+    "country_iso": "180",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-180-customs",
+    "title": "Suspension des exportations minières au Congo",
+    "bullets": [
+     "Selon northernminer.com, les douanes congolaises auraient ordonné la suspension des exportations de 45 sociétés minières. [F1]",
+     "Selon northernminer.com, les expéditions seraient tenues de rester dans les installations douanières jusqu'à la fourniture de documents justificatifs. [F2]",
+     "Selon northernminer.com, le Congo aurait exporté un record de 1,72 million de tonnes de cuivre au premier semestre de l'année. [F3]",
+     "Selon northernminer.com, une suspension nationale des exportations de cobalt, en vigueur depuis le 30 novembre, compliquerait les livraisons de cuivre, et le régulateur ARECOMS réexaminerait la suspension après quatre mois avant de décider d'une reprise. [F4] [F5]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Assertion about Congo's share of global mined and refined copper production (C1, C2) is not supported by the cited facts\n- Percentage impact on global mined (13.9%) and refined (≈10%) copper supply is presented without citation\n- Date of the suspension decree (10 December) is not referenced in the provided facts\n- Claim that alternative producers (Chile, Peru, Australia) could partially compensate but have limited rapid‑increase capacity lacks supporting source\n- Statement that physical copper stocks provide a short‑term cushion is made without citation\n- Price impact conclusion (≈14 % supply reduction will raise spot copper price, widen spreads and increase copper‑cobalt spread) is presented as certain without supporting evidence\n- C1 rejeté : expression non autorisée\n- C2 rejeté : expression non autorisée",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F1",
+     "claim": "Les douanes congolaises ont ordonné la suspension des exportations de 45 sociétés minières.",
+     "quote": "Customs officials in the Democratic Republic of Congo have ordered a hold on exports by 45 companies",
+     "article_id": "Afb690fd3a9",
+     "entities": [
+      "Congo",
+      "customs"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "45"
+     ],
+     "evidence": [
+      {
+       "article_id": "Afb690fd3a9",
+       "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Customs officials in the Democratic Republic of Congo have ordered a hold on exports by 45 companies",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F2",
+     "claim": "Les expéditions doivent rester dans les installations douanières jusqu'à fourniture de documents justificatifs.",
+     "quote": "Customs officers must keep shipments at customs facilities until the companies supply provincial authorities with supporting documents",
+     "article_id": "Afb690fd3a9",
+     "entities": [
+      "customs"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Afb690fd3a9",
+       "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Customs officers must keep shipments at customs facilities until the companies supply provincial authorities with supporting documents",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F3",
+     "claim": "Le Congo a exporté un record de 1,72 million de tonnes de cuivre au premier semestre de l'année.",
+     "quote": "It exported a record 1.72 million tonnes of copper in the first half of this year",
+     "article_id": "Afb690fd3a9",
+     "entities": [
+      "Congo",
+      "copper"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "1.72"
+     ],
+     "evidence": [
+      {
+       "article_id": "Afb690fd3a9",
+       "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "It exported a record 1.72 million tonnes of copper in the first half of this year",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F4",
+     "claim": "Une suspension nationale des exportations de cobalt, en vigueur depuis le 30 novembre, complique les livraisons de cuivre.",
+     "quote": "The Dec. 10 order adds a potential obstacle to copper deliveries after a separate nationwide suspension of cobalt exports took effect Nov. 30",
+     "article_id": "Afb690fd3a9",
+     "entities": [
+      "copper",
+      "cobalt"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "10",
+      "30"
+     ],
+     "evidence": [
+      {
+       "article_id": "Afb690fd3a9",
+       "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "The Dec. 10 order adds a potential obstacle to copper deliveries after a separate nationwide suspension of cobalt exports took effect Nov. 30",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F5",
+     "claim": "Le régulateur ARECOMS réexaminera la suspension après quatre mois avant de décider de la reprise des exportations.",
+     "quote": "ARECOMS plans to review the nationwide suspension after four months",
+     "article_id": "Afb690fd3a9",
+     "entities": [
+      "ARECOMS"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Afb690fd3a9",
+       "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "ARECOMS plans to review the nationwide suspension after four months",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-180-customs",
+    "passed": false,
+    "issues": [
+     "Assertion about Congo's share of global mined and refined copper production (C1, C2) is not supported by the cited facts",
+     "Percentage impact on global mined (13.9%) and refined (≈10%) copper supply is presented without citation",
+     "Date of the suspension decree (10 December) is not referenced in the provided facts",
+     "Claim that alternative producers (Chile, Peru, Australia) could partially compensate but have limited rapid‑increase capacity lacks supporting source",
+     "Statement that physical copper stocks provide a short‑term cushion is made without citation",
+     "Price impact conclusion (≈14 % supply reduction will raise spot copper price, widen spreads and increase copper‑cobalt spread) is presented as certain without supporting evidence",
+     "C1 rejeté : expression non autorisée",
+     "C2 rejeté : expression non autorisée"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-16T16:08:24.408427Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-032-los-azules",
+    "commodity": "copper",
+    "title": "Projet minier Los Azules en Argentine",
+    "date": "2026-12-16",
+    "site_id": null,
+    "country_iso": "032",
     "lat": null,
     "lon": null,
     "fact_ids": [
@@ -702,23 +438,202 @@
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-840-ivanhoe-electric",
-    "title": "Ivanhoe Electric : découvertes et perspectives à Gleeson",
+    "event_id": "E-032-los-azules",
+    "title": "Projet minier Los Azules en Argentine",
     "bullets": [
-     "Selon northernminer.com, Ivanhoe Electric aurait identifié une minéralisation cuivre et or à haute teneur à 400 m au sud de sa découverte initiale à Gleeson, Arizona. [F6]",
-     "Le forage CGD26‑TR‑008 aurait intersecté 61,3 m à 0,96 % de cuivre, selon northernminer.com. [F7]",
-     "Dans le même trou, 31,2 m à 1,33 % de cuivre auraient été relevés, d’après northernminer.com. [F8]",
-     "Selon northernminer.com, Gleeson pourrait compléter le projet Santa Cruz alors que les États‑Unis chercheraient à augmenter la production domestique de métaux. [F9]",
-     "Des résultats d’analyses supplémentaires en 2027 pourraient, selon northernminer.com, accélérer l’obtention des permis finaux pour le projet Santa Cruz. [F10]"
+     "Selon northernminer.com, les prix élevés du métal relancent les anciennes mines de cuivre [F6]",
+     "Selon northernminer.com, le projet Los Azules aurait besoin d’un financement total compris entre 4,2 et 4,5 milliards de dollars [F7]",
+     "Selon northernminer.com, Los Azules aurait obtenu des exonérations fiscales grâce au programme d’incitation du président argentin Javier Milei [F8]",
+     "Selon northernminer.com, la Commission européenne aurait désigné Los Azules comme projet stratégique [F9]",
+     "Selon northernminer.com, la croissance urbaine en Asie et la demande d’électricité devraient augmenter la consommation de cuivre [F10]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 50, 0.22\n- Les teneurs en or, argent et zinc indiquées pour le forage CGD26‑TR‑008 ne sont pas appuyées par les faits fournis ; les faits F7 et F8 ne mentionnent que les pourcentages de cuivre.\n- C1 rejeté : expression non autorisée",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 200, 200, 100, 0.87\n- Extrapolation non étayée : la désignation stratégique par la Commission européenne est présentée comme facilitant l'accès à des prêteurs et des acheteurs sans preuve (non marquée comme hypothèse).\n- Extrapolation non étayée : la durée de mise en production estimée à 3 à 5 ans n'est pas supportée par les faits et n'est pas indiquée comme hypothèse.",
    "computed": [],
    "facts": [
     {
      "id": "F6",
-     "claim": "Ivanhoe Electric a identifié une minéralisation cuivre et or à haute teneur à 400 mètres au sud de sa découverte initiale à Gleeson, Arizona.",
+     "claim": "Les prix élevés du métal relancent les anciennes mines de cuivre.",
+     "quote": "Higher metal prices and better recoveries are giving old mines a second life.",
+     "article_id": "A2ebaad4025",
+     "entities": [
+      "McEwen"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A2ebaad4025",
+       "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Higher metal prices and better recoveries are giving old mines a second life.",
+       "match_score": 98.7012987012987
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F7",
+     "claim": "Le projet Los Azules nécessite un financement total de 4,2 à 4,5 milliards de dollars.",
+     "quote": "Allowing for working capital and possible cost overruns brings total funding needs to $4.2 billion to $4.5 billion, McEwen said.",
+     "article_id": "A2ebaad4025",
+     "entities": [
+      "Los Azules",
+      "McEwen Copper"
+     ],
+     "site_id": null,
+     "country_iso": "032",
+     "numbers": [
+      "4.2",
+      "4.5"
+     ],
+     "evidence": [
+      {
+       "article_id": "A2ebaad4025",
+       "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Allowing for working capital and possible cost overruns brings total funding needs to $4.2 billion to $4.5 billion, McEwen said.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F8",
+     "claim": "Los Azules a obtenu des exonérations fiscales grâce au programme d’incitation du président argentin Javier Milei.",
+     "quote": "Los Azules last year became the first copper project to qualify for tax breaks under Argentine President Javier Milei’s large investment incentive program.",
+     "article_id": "A2ebaad4025",
+     "entities": [
+      "Los Azules",
+      "Javier Milei"
+     ],
+     "site_id": null,
+     "country_iso": "032",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A2ebaad4025",
+       "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Los Azules last year became the first copper project to qualify for tax breaks under Argentine President Javier Milei’s large investment incentive program.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F9",
+     "claim": "La Commission européenne a désigné Los Azules comme projet stratégique.",
+     "quote": "This month, the European Commission designated it a strategic project, which could help McEwen Copper find lenders and buyers for its copper.",
+     "article_id": "A2ebaad4025",
+     "entities": [
+      "European Commission",
+      "Los Azules"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A2ebaad4025",
+       "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "This month, the European Commission designated it a strategic project, which could help McEwen Copper find lenders and buyers for its copper.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F10",
+     "claim": "La croissance urbaine en Asie et la demande d’électricité devraient augmenter la consommation de cuivre.",
+     "quote": "McEwen sees urban growth in Asia and rising electricity demand driving copper consumption even if electric vehicle sales slow.",
+     "article_id": "A2ebaad4025",
+     "entities": [
+      "McEwen"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A2ebaad4025",
+       "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "McEwen sees urban growth in Asia and rising electricity demand driving copper consumption even if electric vehicle sales slow.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-032-los-azules",
+    "passed": false,
+    "issues": [
+     "Extrapolation non étayée : la désignation stratégique par la Commission européenne est présentée comme facilitant l'accès à des prêteurs et des acheteurs sans preuve (non marquée comme hypothèse).",
+     "Extrapolation non étayée : la durée de mise en production estimée à 3 à 5 ans n'est pas supportée par les faits et n'est pas indiquée comme hypothèse."
+    ],
+    "ungrounded_numbers": [
+     "200",
+     "200",
+     "100",
+     "0.87"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-16T16:10:44.551245Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-840-ivanhoe-electric",
+    "commodity": "copper",
+    "title": "Ivanhoe Electric : avancées à Gleeson",
+    "date": "2026-12-15",
+    "site_id": null,
+    "country_iso": "840",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F17",
+     "F18",
+     "F19",
+     "F20",
+     "F21"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-840-ivanhoe-electric",
+    "title": "Ivanhoe Electric : avancées à Gleeson",
+    "bullets": [
+     "Selon northernminer.com, Ivanhoe Electric aurait identifié une minéralisation de cuivre de haute teneur à 400 m au sud de sa découverte initiale à Gleeson, Arizona. [F17]",
+     "Selon northernminer.com, le forage CGD26‑TR‑008 aurait intersecté 61,3 m contenant 0,96 % de cuivre à une profondeur de 1 247,8 m. [F18]",
+     "Selon northernminer.com, la société envisagerait de forer 17 000 m d’exploration d’ici la fin de l’année, après avoir déjà réalisé 15 400 m. [F19]",
+     "Selon northernminer.com, Ivanhoe Electric travaillerait à obtenir tous les permis finaux nécessaires pour démarrer le développement en dépression à la mi‑2027, et le projet Gleeson pourrait soutenir les efforts des États‑Unis pour augmenter la production domestique de métaux. [F20] [F21]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 100, 0.43, 100, 100\n- The statement that the CGD26‑TR‑008 intersected 0.79 g/t Au is not supported by the cited fact [F18] which only mentions copper grade.\n- The claim that the Gleeson project could increase the U.S. share of copper production and reduce import dependence is presented as a definitive statement without being labeled as a hypothesis or supported by a source.\n- The assertion that short‑term global copper stocks and existing refining capacity provide sufficient substitution margin is made without any supporting source or hypothesis label.\n- The identification of “non‑American copper producers and U.S. consumers” as the parties exposed to price impacts is presented as fact without citation or hypothesis labeling.",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F17",
+     "claim": "Ivanhoe Electric a identifié une minéralisation cuivre de haute teneur à 400 mètres au sud de sa découverte initiale à Gleeson, Arizona.",
      "quote": "identified high-grade copper and gold mineralization 400 metres south of its initial discovery at Gleeson in Arizona",
      "article_id": "Aee0639bbf2",
      "entities": [
@@ -745,12 +660,13 @@
      "reject_reason": null
     },
     {
-     "id": "F7",
-     "claim": "Le forage CGD26-TR-008 a intersecté 61,3 mètres à 0,96 % de cuivre.",
-     "quote": "Drill hole CGD26-TR-008 cut 61.3 metres grading 0.96% copper, 0.79 gram gold per tonne, 20.61 grams silver and 0.79% zinc",
+     "id": "F18",
+     "claim": "Le forage CGD26-TR-008 a intersecté 61,3 mètres à 0,96 % de cuivre à une profondeur de 1 247,8 mètres.",
+     "quote": "Drill hole CGD26-TR-008 cut 61.3 metres grading 0.96% copper, 0.79 gram gold per tonne, 20.61 grams silver and 0.79% zinc from 1,247.8 metres depth",
      "article_id": "Aee0639bbf2",
      "entities": [
-      "Ivanhoe Electric"
+      "Ivanhoe Electric",
+      "CGD26-TR-008"
      ],
      "site_id": null,
      "country_iso": "840",
@@ -760,7 +676,8 @@
       "0.96",
       "0.79",
       "20.61",
-      "0.79"
+      "0.79",
+      "1247.8"
      ],
      "evidence": [
       {
@@ -768,7 +685,7 @@
        "url": "https://www.northernminer.com/news/ivanhoe-electric-extends-arizona-copper-discovery/1003903482/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Drill hole CGD26-TR-008 cut 61.3 metres grading 0.96% copper, 0.79 gram gold per tonne, 20.61 grams silver and 0.79% zinc",
+       "quote": "Drill hole CGD26-TR-008 cut 61.3 metres grading 0.96% copper, 0.79 gram gold per tonne, 20.61 grams silver and 0.79% zinc from 1,247.8 metres depth",
        "match_score": 100.0
       }
      ],
@@ -776,9 +693,9 @@
      "reject_reason": null
     },
     {
-     "id": "F8",
-     "claim": "Dans le même trou, 31,2 mètres à 1,33 % de cuivre ont été relevés.",
-     "quote": "The latest interval in hole 008 included 31.2 metres at 1.33% copper, 0.94 gram gold, 29.52 grams silver and 0.98% zinc",
+     "id": "F19",
+     "claim": "Ivanhoe Electric prévoit de forer 17 000 mètres d’exploration d’ici la fin de l’année, après avoir déjà réalisé 15 400 mètres.",
+     "quote": "the company has completed 12 holes totalling about 15,400 metres and is targeting 17,000 metres by year-end",
      "article_id": "Aee0639bbf2",
      "entities": [
       "Ivanhoe Electric"
@@ -786,12 +703,9 @@
      "site_id": null,
      "country_iso": "840",
      "numbers": [
-      "8",
-      "31.2",
-      "1.33",
-      "0.94",
-      "29.52",
-      "0.98"
+      "12",
+      "15400",
+      "17000"
      ],
      "evidence": [
       {
@@ -799,7 +713,7 @@
        "url": "https://www.northernminer.com/news/ivanhoe-electric-extends-arizona-copper-discovery/1003903482/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "The latest interval in hole 008 included 31.2 metres at 1.33% copper, 0.94 gram gold, 29.52 grams silver and 0.98% zinc",
+       "quote": "the company has completed 12 holes totalling about 15,400 metres and is targeting 17,000 metres by year-end",
        "match_score": 100.0
       }
      ],
@@ -807,13 +721,41 @@
      "reject_reason": null
     },
     {
-     "id": "F9",
-     "claim": "Gleeson pourrait compléter le projet Santa Cruz alors que les États‑Unis cherchent à augmenter la production domestique de métaux.",
+     "id": "F20",
+     "claim": "Ivanhoe Electric travaille à obtenir tous les permis finaux nécessaires pour démarrer le développement en dépression à mi‑2027.",
+     "quote": "Ivanhoe Electric advances Santa Cruz towards receiving all final permits required to commence decline development in mid-2027",
+     "article_id": "Aee0639bbf2",
+     "entities": [
+      "Ivanhoe Electric",
+      "Santa Cruz"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "Aee0639bbf2",
+       "url": "https://www.northernminer.com/news/ivanhoe-electric-extends-arizona-copper-discovery/1003903482/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Ivanhoe Electric advances Santa Cruz towards receiving all final permits required to commence decline development in mid-2027",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F21",
+     "claim": "Le projet Gleeson pourrait soutenir les efforts des États‑Unis pour augmenter la production domestique de métaux.",
      "quote": "Gleeson could complement Ivanhoe Electric’s more advanced Santa Cruz copper project near Casa Grande as the U.S. seeks to increase domestic metal production",
      "article_id": "Aee0639bbf2",
      "entities": [
-      "U.S.",
-      "Ivanhoe Electric"
+      "Gleeson",
+      "Ivanhoe Electric",
+      "U.S."
      ],
      "site_id": null,
      "country_iso": "840",
@@ -830,48 +772,26 @@
      ],
      "status": "source_unique",
      "reject_reason": null
-    },
-    {
-     "id": "F10",
-     "claim": "Des résultats d’analyses supplémentaires en 2027 pourraient accélérer l’obtention des permis finaux pour le projet Santa Cruz.",
-     "quote": "Additional assay results in early 2027 should act as a potential catalyst as Ivanhoe Electric advances Santa Cruz towards receiving all final permits",
-     "article_id": "Aee0639bbf2",
-     "entities": [
-      "Ivanhoe Electric"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [
-      "2027"
-     ],
-     "evidence": [
-      {
-       "article_id": "Aee0639bbf2",
-       "url": "https://www.northernminer.com/news/ivanhoe-electric-extends-arizona-copper-discovery/1003903482/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Additional assay results in early 2027 should act as a potential catalyst as Ivanhoe Electric advances Santa Cruz towards receiving all final permits",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
     }
    ],
    "control": {
     "event_id": "E-840-ivanhoe-electric",
     "passed": false,
     "issues": [
-     "Les teneurs en or, argent et zinc indiquées pour le forage CGD26‑TR‑008 ne sont pas appuyées par les faits fournis ; les faits F7 et F8 ne mentionnent que les pourcentages de cuivre.",
-     "C1 rejeté : expression non autorisée"
+     "The statement that the CGD26‑TR‑008 intersected 0.79 g/t Au is not supported by the cited fact [F18] which only mentions copper grade.",
+     "The claim that the Gleeson project could increase the U.S. share of copper production and reduce import dependence is presented as a definitive statement without being labeled as a hypothesis or supported by a source.",
+     "The assertion that short‑term global copper stocks and existing refining capacity provide sufficient substitution margin is made without any supporting source or hypothesis label.",
+     "The identification of “non‑American copper producers and U.S. consumers” as the parties exposed to price impacts is presented as fact without citation or hypothesis labeling."
     ],
     "ungrounded_numbers": [
-     "50",
-     "0.22"
+     "100",
+     "0.43",
+     "100",
+     "100"
     ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-16T01:23:53.193605Z"
+    "checked_at": "2026-12-16T16:13:06.650990Z"
    }
   },
   {
@@ -879,38 +799,38 @@
    "event": {
     "id": "E-xx-metso",
     "commodity": "copper",
-    "title": "Metso lance nouvelle machine APM",
+    "title": "Metso présente une nouvelle machine APM",
     "date": "2026-12-15",
     "site_id": null,
     "country_iso": null,
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F21",
-     "F22",
-     "F23",
-     "F24",
-     "F25"
+     "F28",
+     "F29",
+     "F30",
+     "F31",
+     "F32"
     ],
     "status": "source_unique"
    },
    "summary": {
     "event_id": "E-xx-metso",
-    "title": "Metso lance nouvelle machine APM",
+    "title": "Metso présente une nouvelle machine APM",
     "bullets": [
-     "Selon canadianminingjournal.com, environ 80 % du cuivre mondial est traité par voie pyrométallurgique. [F21]",
-     "Selon canadianminingjournal.com, Metso aurait fourni plus de 60 machines de génération précédente aux producteurs de cuivre dans le monde. [F22]",
-     "Selon canadianminingjournal.com, la nouvelle machine APM assurerait un débit continu de plus de 450 anodes par heure. [F23]",
-     "Selon canadianminingjournal.com, l’APM Outotec transformerait les anodes de cuivre coulées pour répondre aux exigences de qualité de l’électroraffinage. [F24]",
-     "Selon canadianminingjournal.com, l’APM de nouvelle génération intégrerait inspection intelligente, manutention robotique flexible et connectivité numérique. [F25]"
+     "Selon canadianminingjournal.com, environ 80 % du cuivre mondial serait traité par voie pyrométallurgique. [F28]",
+     "Selon canadianminingjournal.com, Metso aurait fourni plus de 60 machines de génération précédente aux producteurs de cuivre dans le monde. [F29]",
+     "Selon canadianminingjournal.com, la nouvelle machine APM assurerait un débit continu de plus de 450 anodes par heure. [F30]",
+     "Selon canadianminingjournal.com, l’APM Outotec traiterait les anodes de cuivre coulées pour répondre aux exigences de qualité de l’électroraffinage. [F31]",
+     "Selon canadianminingjournal.com, la machine de nouvelle génération intégrerait l’inspection intelligente, la manutention robotique flexible et la connectivité numérique. [F32]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 23200\n- Le texte cite une source D2 pour la production raffinée mondiale prévue en 2025 et le calcul de C1, mais aucune donnée ou référence à D2 n’est fournie dans les faits listés (fait non soutenu).\n- Le calcul de C1 (quantité de cuivre pyrométallurgique) est présenté sans montrer la méthode ni les données sous‑jacentes, constituant une extrapolation non justifiée.\n- L’affirmation que les 60 machines déjà déployées représentent « une fraction relativement petite du total de la capacité pyrométallurgique mondiale » n’est pas étayée par les faits fournis et est présentée comme un fait (hypothèse).\n- L’énoncé selon lequel le cycle de remplacement des équipements existants est typiquement de 3 à 5 ans n’est pas supporté par les faits cités (hypothèse présentée comme certitude).\n- L’affirmation qu’aucun procédé alternatif hydrométallurgique ne peut traiter les anodes de cuivre pour l’électroraffinage n’est pas corroborée par les faits (fait non soutenu).\n- La conclusion selon laquelle l’impact global sur le prix du cuivre raffiné reste limité n’est pas dérivée des données présentées et constitue une conclusion de prix non justifiée.\n- C1 rejeté : opérande non sourcé : 0.8",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 200, 200, 0.41, 20, 100\n- F28 is presented as a confirmed fact despite being based on a single source\n- F29 is presented as a confirmed fact despite being based on a single source\n- F30 is presented as a confirmed fact despite being based on a single source\n- F31 is presented as a confirmed fact despite being based on a single source\n- F32 is presented as a confirmed fact despite being based on a single source\n- The 80 % share of copper treated pyrometallurgically is used as a definitive figure despite originating from a single source\n- C1 rejeté : expression non autorisée",
    "computed": [],
    "facts": [
     {
-     "id": "F21",
+     "id": "F28",
      "claim": "Environ 80 % du cuivre mondial est traité par la voie pyrométallurgique.",
      "quote": "About 80% of the world’s copper is processed through the pyrometallurgical route",
      "article_id": "A62291675f0",
@@ -936,7 +856,7 @@
      "reject_reason": null
     },
     {
-     "id": "F22",
+     "id": "F29",
      "claim": "Metso a fourni plus de 60 machines de génération précédente aux producteurs de cuivre dans le monde.",
      "quote": "The company supplied more than 60 last-gen machines to copper producers across the world",
      "article_id": "A62291675f0",
@@ -963,7 +883,7 @@
      "reject_reason": null
     },
     {
-     "id": "F23",
+     "id": "F30",
      "claim": "La nouvelle machine APM assure un débit continu de plus de 450 anodes par heure.",
      "quote": "Metso says the fully automated APM will deliver a continuous throughput of over 450 anodes per hour",
      "article_id": "A62291675f0",
@@ -990,8 +910,8 @@
      "reject_reason": null
     },
     {
-     "id": "F24",
-     "claim": "L’APM Outotec transforme les anodes de cuivre coulées pour répondre aux exigences de qualité de l’électroraffinage.",
+     "id": "F31",
+     "claim": "L’APM Outotec traite les anodes de cuivre coulées pour répondre aux exigences de qualité de l’électroraffinage.",
      "quote": "The Outotec APM processes cast copper anodes to meet the physical quality requirements for electrorefining",
      "article_id": "A62291675f0",
      "entities": [
@@ -1015,8 +935,8 @@
      "reject_reason": null
     },
     {
-     "id": "F25",
-     "claim": "L’APM de nouvelle génération intègre inspection intelligente, manutention robotique flexible et connectivité numérique.",
+     "id": "F32",
+     "claim": "La machine de nouvelle génération intègre l’inspection intelligente, la manutention robotique flexible et la connectivité numérique.",
      "quote": "intelligent quality inspection, flexible robotic handling and digital connectivity",
      "article_id": "A62291675f0",
      "entities": [
@@ -1043,20 +963,584 @@
     "event_id": "E-xx-metso",
     "passed": false,
     "issues": [
-     "Le texte cite une source D2 pour la production raffinée mondiale prévue en 2025 et le calcul de C1, mais aucune donnée ou référence à D2 n’est fournie dans les faits listés (fait non soutenu).",
-     "Le calcul de C1 (quantité de cuivre pyrométallurgique) est présenté sans montrer la méthode ni les données sous‑jacentes, constituant une extrapolation non justifiée.",
-     "L’affirmation que les 60 machines déjà déployées représentent « une fraction relativement petite du total de la capacité pyrométallurgique mondiale » n’est pas étayée par les faits fournis et est présentée comme un fait (hypothèse).",
-     "L’énoncé selon lequel le cycle de remplacement des équipements existants est typiquement de 3 à 5 ans n’est pas supporté par les faits cités (hypothèse présentée comme certitude).",
-     "L’affirmation qu’aucun procédé alternatif hydrométallurgique ne peut traiter les anodes de cuivre pour l’électroraffinage n’est pas corroborée par les faits (fait non soutenu).",
-     "La conclusion selon laquelle l’impact global sur le prix du cuivre raffiné reste limité n’est pas dérivée des données présentées et constitue une conclusion de prix non justifiée.",
-     "C1 rejeté : opérande non sourcé : 0.8"
+     "F28 is presented as a confirmed fact despite being based on a single source",
+     "F29 is presented as a confirmed fact despite being based on a single source",
+     "F30 is presented as a confirmed fact despite being based on a single source",
+     "F31 is presented as a confirmed fact despite being based on a single source",
+     "F32 is presented as a confirmed fact despite being based on a single source",
+     "The 80 % share of copper treated pyrometallurgically is used as a definitive figure despite originating from a single source",
+     "C1 rejeté : expression non autorisée"
     ],
     "ungrounded_numbers": [
-     "23200"
+     "200",
+     "200",
+     "0.41",
+     "20",
+     "100"
     ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-16T01:26:14.135351Z"
+    "checked_at": "2026-12-16T16:15:07.364649Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-840-vizsla-copper",
+    "commodity": "copper",
+    "title": "Vizsla Copper carried out its largest annual exploration programme in 2026, drilling…",
+    "date": "2026-12-16",
+    "site_id": null,
+    "country_iso": "840",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F33",
+     "F34",
+     "F35",
+     "F36",
+     "F37"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-840-vizsla-copper",
+    "title": "Vizsla Copper carried out its largest annual exploration programme in 2026, drilling…",
+    "bullets": [
+     "Vizsla Copper carried out its largest annual exploration programme in 2026, drilling about 40,000 m in Alaska and British Columbia. [F33]",
+     "At the Palmer project, a drill hole intersected 49.2 m grading 4.7 % copper equivalent. [F34]",
+     "At the Woodjam project, a drill hole intersected 266 m grading 0.97 % copper, including higher‑grade intervals. [F35]",
+     "Vizsla Copper acquired 100 % of the Delta VMS project from Agnico Eagle, adding a second Alaskan VMS asset. [F36]",
+     "Initial permitting and exploration for the Delta project are scheduled for 2027, indicating regulatory progress. [F37]"
+    ]
+   },
+   "brief": true,
+   "analysis": null,
+   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F33",
+     "claim": "Vizsla Copper carried out its largest annual exploration programme in 2026, drilling about 40,000 m in Alaska and British Columbia.",
+     "quote": "Vizsla Copper completed approximately 40,000m of drilling across four projects in Alaska and British Columbia in 2026",
+     "article_id": "A764984dbff",
+     "entities": [
+      "Vizsla Copper"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "40000",
+      "2026"
+     ],
+     "evidence": [
+      {
+       "article_id": "A764984dbff",
+       "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Vizsla Copper completed approximately 40,000m of drilling across four projects in Alaska and British Columbia in 2026",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F34",
+     "claim": "At the Palmer project, a drill hole intersected 49.2 m grading 4.7 % copper equivalent.",
+     "quote": "Results included an intersection of 49.2m grading 4.7% copper equivalent (CuEq) at South Wall Zone 1, in hole CMR26-199",
+     "article_id": "A764984dbff",
+     "entities": [
+      "Palmer project"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "49.2",
+      "4.7",
+      "1",
+      "199"
+     ],
+     "evidence": [
+      {
+       "article_id": "A764984dbff",
+       "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Results included an intersection of 49.2m grading 4.7% copper equivalent (CuEq) at South Wall Zone 1, in hole CMR26-199",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F35",
+     "claim": "At the Woodjam project, a drill hole intersected 266 m grading 0.97 % copper, including higher‑grade intervals.",
+     "quote": "The strongest reported result came from hole DH26-136 at Deerhorn, which intersected 266m grading 0.97% copper",
+     "article_id": "A764984dbff",
+     "entities": [
+      "Woodjam project"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "136",
+      "266",
+      "0.97"
+     ],
+     "evidence": [
+      {
+       "article_id": "A764984dbff",
+       "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The strongest reported result came from hole DH26-136 at Deerhorn, which intersected 266m grading 0.97% copper",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F36",
+     "claim": "Vizsla Copper acquired 100 % of the Delta VMS project from Agnico Eagle, adding a second Alaskan VMS asset.",
+     "quote": "Vizsla Copper completed its acquisition of a 100% interest in the Delta project from Agnico Eagle’s US subsidiary in October",
+     "article_id": "A764984dbff",
+     "entities": [
+      "Vizsla Copper",
+      "Delta project",
+      "Agnico Eagle"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "100"
+     ],
+     "evidence": [
+      {
+       "article_id": "A764984dbff",
+       "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Vizsla Copper completed its acquisition of a 100% interest in the Delta project from Agnico Eagle’s US subsidiary in October",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F37",
+     "claim": "Initial permitting and exploration for the Delta project are scheduled for 2027, indicating regulatory progress.",
+     "quote": "Initial permitting and exploration work is planned for 2027, with the company expecting to draw on its existing technical and permitting teams in Alaska",
+     "article_id": "A764984dbff",
+     "entities": [
+      "Delta project"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "A764984dbff",
+       "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Initial permitting and exploration work is planned for 2027, with the company expecting to draw on its existing technical and permitting teams in Alaska",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "passed": true,
+    "issues": [],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true
+   }
+  },
+  {
+   "event": {
+    "id": "E-152-great-southern-copper",
+    "commodity": "copper",
+    "title": "Great Southern Copper a mandaté WSP Australia pour réaliser une première étude du…",
+    "date": "2026-12-16",
+    "site_id": null,
+    "country_iso": "152",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F38",
+     "F39",
+     "F40",
+     "F41",
+     "F42"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-152-great-southern-copper",
+    "title": "Great Southern Copper a mandaté WSP Australia pour réaliser une première étude du…",
+    "bullets": [
+     "Great Southern Copper a mandaté WSP Australia pour réaliser une première étude du gisement Mostaza au Chili. [F38]",
+     "L’évaluation doit inclure la modélisation des coûts et la planification de la durée de vie de la mine. [F39]",
+     "Le gisement Mostaza possède une minéralisation cuivre-argent à haute teneur proche de la surface et un accès facile aux infrastructures et aux usines de traitement. [F40]",
+     "L’étude prévoit un examen des exigences en matière d’obtention de permis. [F41]",
+     "L’évaluation doit identifier les risques, les opportunités et les priorités pour les travaux futurs. [F42]"
+    ]
+   },
+   "brief": true,
+   "analysis": null,
+   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F38",
+     "claim": "Great Southern Copper a mandaté WSP Australia pour réaliser une première étude du gisement Mostaza au Chili.",
+     "quote": "Great Southern Copper has appointed WSP Australia to carry out an initial review of the mineral deposit",
+     "article_id": "A735e019f81",
+     "entities": [
+      "Great Southern Copper",
+      "WSP Australia",
+      "Chile",
+      "Mostaza"
+     ],
+     "site_id": null,
+     "country_iso": "152",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A735e019f81",
+       "url": "https://www.mining-technology.com/news/wsp-great-southern-coppers-mostaza-deposit/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Great Southern Copper has appointed WSP Australia to carry out an initial review of the mineral deposit",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F39",
+     "claim": "L’évaluation doit inclure la modélisation des coûts et la planification de la durée de vie de la mine.",
+     "quote": "WSP’s assessment is expected to include geological modelling, open-pit optimisation, cost modelling and life-of-mine scheduling",
+     "article_id": "A735e019f81",
+     "entities": [
+      "WSP",
+      "Great Southern Copper"
+     ],
+     "site_id": null,
+     "country_iso": "152",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A735e019f81",
+       "url": "https://www.mining-technology.com/news/wsp-great-southern-coppers-mostaza-deposit/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "WSP’s assessment is expected to include geological modelling, open-pit optimisation, cost modelling and life-of-mine scheduling",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F40",
+     "claim": "Le gisement Mostaza possède une minéralisation cuivre-argent à haute teneur proche de la surface et un accès facile aux infrastructures et aux usines de traitement.",
+     "quote": "The Mostaza discovery is significant in that it combines near-surface high-grade copper-silver mineralisation with easy access to infrastructure and mining support services, including processing plants",
+     "article_id": "A735e019f81",
+     "entities": [
+      "Mostaza",
+      "Cerro Negro"
+     ],
+     "site_id": null,
+     "country_iso": "152",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A735e019f81",
+       "url": "https://www.mining-technology.com/news/wsp-great-southern-coppers-mostaza-deposit/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The Mostaza discovery is significant in that it combines near-surface high-grade copper-silver mineralisation with easy access to infrastructure and mining support services, including processing plant",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F41",
+     "claim": "L’étude prévoit un examen des exigences en matière d’obtention de permis.",
+     "quote": "including process engineering, metallurgy, open-pit design and a review of permitting requirements",
+     "article_id": "A735e019f81",
+     "entities": [
+      "Great Southern Copper",
+      "WSP"
+     ],
+     "site_id": null,
+     "country_iso": "152",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A735e019f81",
+       "url": "https://www.mining-technology.com/news/wsp-great-southern-coppers-mostaza-deposit/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "including process engineering, metallurgy, open-pit design and a review of permitting requirements",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F42",
+     "claim": "L’évaluation doit identifier les risques, les opportunités et les priorités pour les travaux futurs.",
+     "quote": "The company expects the assessment to identify risks, opportunities and priorities for further work",
+     "article_id": "A735e019f81",
+     "entities": [
+      "Great Southern Copper",
+      "WSP"
+     ],
+     "site_id": null,
+     "country_iso": "152",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A735e019f81",
+       "url": "https://www.mining-technology.com/news/wsp-great-southern-coppers-mostaza-deposit/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The company expects the assessment to identify risks, opportunities and priorities for further work",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "passed": true,
+    "issues": [],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true
+   }
+  },
+  {
+   "event": {
+    "id": "E-032-argentina",
+    "commodity": "copper",
+    "title": "Le projet Vicuña a reçu la décision finale d'investissement (FID).",
+    "date": "2026-12-16",
+    "site_id": null,
+    "country_iso": "032",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F11",
+     "F12",
+     "F13",
+     "F14"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-032-argentina",
+    "title": "Le projet Vicuña a reçu la décision finale d'investissement (FID).",
+    "bullets": [
+     "Le projet Vicuña a reçu la décision finale d'investissement (FID). [F11]",
+     "Vicuña est une coentreprise entre BHP et Lundin Mining. [F12]",
+     "Vicuña est considéré comme l'un des principaux projets de cuivre en Argentine. [F13]",
+     "Le président Javier Milei et les élections à venir influencent les mineurs et investisseurs en Argentine. [F14]"
+    ]
+   },
+   "brief": true,
+   "analysis": null,
+   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F11",
+     "claim": "Le projet Vicuña a reçu la décision finale d'investissement (FID).",
+     "quote": "the recently announced final investment decision (FID) for Vicuña",
+     "article_id": "A66a57ced00",
+     "entities": [
+      "Vicuña",
+      "Argentina"
+     ],
+     "site_id": null,
+     "country_iso": "032",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A66a57ced00",
+       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "the recently announced final investment decision (FID) for Vicuña",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F12",
+     "claim": "Vicuña est une coentreprise entre BHP et Lundin Mining.",
+     "quote": "a joint venture between BHP and Lundin Mining",
+     "article_id": "A66a57ced00",
+     "entities": [
+      "Vicuña",
+      "BHP",
+      "Lundin Mining",
+      "Argentina"
+     ],
+     "site_id": null,
+     "country_iso": "032",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A66a57ced00",
+       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "a joint venture between BHP and Lundin Mining",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F13",
+     "claim": "Vicuña est considéré comme l'un des principaux projets de cuivre en Argentine.",
+     "quote": "how the project stacks up against the country’s other major copper projects",
+     "article_id": "A66a57ced00",
+     "entities": [
+      "Vicuña",
+      "Argentina"
+     ],
+     "site_id": null,
+     "country_iso": "032",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A66a57ced00",
+       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "how the project stacks up against the country’s other major copper projects",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F14",
+     "claim": "Le président Javier Milei et les élections à venir influencent les mineurs et investisseurs en Argentine.",
+     "quote": "assesses President Javier Milei’s performance and discusses the upcoming election and its implications for miners and investors",
+     "article_id": "A66a57ced00",
+     "entities": [
+      "President Javier Milei",
+      "Argentina"
+     ],
+     "site_id": null,
+     "country_iso": "032",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A66a57ced00",
+       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "assesses President Javier Milei’s performance and discusses the upcoming election and its implications for miners and investors",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "passed": true,
+    "issues": [],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true
+   }
+  },
+  {
+   "event": {
+    "id": "E-xx-rio-tinto",
+    "commodity": "copper",
+    "title": "Rio Tinto prévoit d'investir 4 milliards de dollars supplémentaires pour accélérer la…",
+    "date": "2026-12-14",
+    "site_id": null,
+    "country_iso": null,
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F22"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-xx-rio-tinto",
+    "title": "Rio Tinto prévoit d'investir 4 milliards de dollars supplémentaires pour accélérer la…",
+    "bullets": [
+     "Rio Tinto prévoit d'investir 4 milliards de dollars supplémentaires pour accélérer la production de cuivre [F22]"
+    ]
+   },
+   "brief": true,
+   "analysis": null,
+   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F22",
+     "claim": "Rio Tinto prévoit d'investir 4 milliards de dollars supplémentaires pour accélérer la production de cuivre",
+     "quote": "plans to invest an additional $4 billion (C$5.7 billion) to accelerate copper production",
+     "article_id": "A0aec40b3ba",
+     "entities": [
+      "Rio Tinto"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "4",
+      "5.7"
+     ],
+     "evidence": [
+      {
+       "article_id": "A0aec40b3ba",
+       "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "plans to invest an additional $4 billion (C$5.7 billion) to accelerate copper production",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "passed": true,
+    "issues": [],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true
    }
   }
  ]

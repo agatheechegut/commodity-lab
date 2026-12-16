@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16T01:14:46+00:00",
+ "updated": "2026-12-16T16:00:18+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 7
+   "out": 10
   },
   {
    "agent": "extracteur",
-   "out": 30
+   "out": 42
   },
   {
    "agent": "verificateur",
-   "confirmes": 6,
-   "source_unique": 23,
+   "confirmes": 0,
+   "source_unique": 41,
    "rejetes": 1
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 4,
-   "analyses": 4,
-   "breves": 0
+   "evenements": 9,
+   "analyses": 5,
+   "breves": 4
   },
   {
    "agent": "controleur",
@@ -28,14 +28,14 @@
   }
  ],
  "llm_calls": {
-  "groq": 35
+  "groq": 44
  },
  "rejected": [
   {
-   "id": "F4",
+   "id": "F16",
    "url": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/",
-   "claim": "BMO a réduit ses prévisions de bénéfices de 17 % pour les producteurs de cuivre en 2027.",
-   "reason": "chiffres absents de la citation : [2027.0]"
+   "claim": "Des taux d'intérêt plus élevés et un dollar plus fort devraient prolonger le ralentissement du secteur minier, affectant le cuivre",
+   "reason": "citation introuvable dans la source (score 69)"
   }
  ]
 }
