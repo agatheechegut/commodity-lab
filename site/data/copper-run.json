@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T11:42:47+00:00",
+ "updated": "2026-12-18T11:22:05+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 10
+   "out": 11
   },
   {
    "agent": "extracteur",
-   "out": 37
+   "out": 31
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 34,
-   "rejetes": 3
+   "source_unique": 31,
+   "rejetes": 0
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 7,
+   "evenements": 8,
    "analyses": 5,
-   "breves": 2
+   "breves": 3
   },
   {
    "agent": "controleur",
@@ -30,24 +30,5 @@
  "llm_calls": {
   "groq": 44
  },
- "rejected": [
-  {
-   "id": "F16",
-   "url": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/",
-   "claim": "BMO Capital Markets a réduit ses prévisions de prix du cuivre pour 2027",
-   "reason": "chiffres absents de la citation : [2027.0]"
-  },
-  {
-   "id": "F30",
-   "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
-   "claim": "Le forage DH26‑136 au projet Woodjam a intersecté 266 m à 0,97 % Cu, dont 107,7 m à 2,01 % et 48,5 m à 3,32 % Cu.",
-   "reason": "chiffres absents de la citation : [136.0]"
-  },
-  {
-   "id": "F36",
-   "url": "https://www.mining-technology.com/news/wsp-great-southern-coppers-mostaza-deposit/",
-   "claim": "L’étude prendra en compte les dépenses d’exploitation et de traitement, les hypothèses de récupération ainsi que d’autres facteurs techniques.",
-   "reason": "citation introuvable dans la source (score 93)"
-  }
- ]
+ "rejected": []
 }
