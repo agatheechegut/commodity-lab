@@ -1,47 +1,72 @@
 {
- "updated": "2026-12-18T11:22:05+00:00",
+ "updated": "2026-12-19T10:47:54+00:00",
  "events": [
   {
    "brief": false,
    "event": {
     "id": "E-840-talon-metals",
     "commodity": "copper",
-    "title": "Découverte de cuivre par Talon Metals",
+    "title": "Découverte d'un nouveau conduit à Boulderdash",
     "date": "2026-12-17",
     "site_id": null,
     "country_iso": "840",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F3",
-     "F4",
-     "F5",
-     "F6",
-     "F7"
+     "F11",
+     "F12",
+     "F13",
+     "F14",
+     "F15"
     ],
     "status": "source_unique"
    },
    "summary": {
     "event_id": "E-840-talon-metals",
-    "title": "Découverte de cuivre par Talon Metals",
+    "title": "Découverte d'un nouveau conduit à Boulderdash",
     "bullets": [
-     "Selon northernminer.com, Talon Metals aurait découvert un conduit minéralisé contenant 0,90 % de cuivre à Boulderdash East. [F3]",
-     "Cette découverte permettrait à Talon d’accroître l’offre domestique de cuivre aux États‑Unis, d'après northernminer.com. [F4]",
-     "Le PDG de Talon envisagerait d’utiliser les infrastructures minières et de traitement existantes près de la mine Eagle, selon northernminer.com. [F5]",
-     "Talon aurait choisi le site de traitement de Humboldt pour son projet de mine Tamarack, d'après northernminer.com, et ses terrains au Michigan couvriraient plus de 1 600 km², offrant un potentiel d’exploitation à long terme. [F6] [F7]"
+     "Selon northernminer.com, Talon Metals a découvert un deuxième conduit minéralisé dans son prospect Boulderdash nickel‑cuivre au Michigan. [F11]",
+     "Selon northernminer.com, le forage 26BD0051 a intersecté 5,83 mètres avec 0,90 % de cuivre. [F12]",
+     "Selon northernminer.com, cette découverte vise à augmenter l'offre domestique de cuivre aux États‑Unis. [F13]",
+     "Selon northernminer.com, Talon a choisi le site de traitement Humboldt pour son projet de mine Tamarack. [F14]",
+     "Selon northernminer.com, Talon a obtenu des droits miniers supplémentaires de 0,16 km² à Boulderdash West. [F15]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Faits provenant d’une source unique (F3‑F7) sont présentés comme confirmés sans mise en garde\n- Extrapolation présentée comme certaine : prévision d’une mise en production à moyen terme (2‑5 ans) basée sur F5/F6 sans indication d’incertitude\n- Conclusion non étayée : affirmation que la majeure partie du cuivre supplémentaire serait exportée ou utilisée dans le circuit domestique existant n’est pas directement soutenue par les données fournies\n- Affirmation non marquée comme hypothèse : l’idée que le recours aux installations existantes réduira les délais de mise en service est présentée comme certaine alors qu’elle repose sur une supposition",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Le forage 26BD0051 a intersecté 5,83 m avec 2,74 % de nickel n’est pas soutenu par le fait F12 qui ne mentionne que 0,90 % de cuivre\n- L’estimation de la production minière américaine de cuivre à 1 000 kt en 2025 et sa part de 4,35 % de la production mondiale n’est pas appuyée par les faits ou données fournis\n- L’affirmation que l’impact potentiel reste limité à une fraction de la part américaine déjà modeste est présentée comme certaine alors qu’elle repose sur des données non fournies\n- L’assertion selon laquelle le développement du nouveau conduit s’étale typiquement sur plusieurs années et aura un effet à moyen terme est une extrapolation non étayée par les faits cités\n- L’énoncé selon lequel les besoins en cuivre aux États‑Unis peuvent être comblés à court terme par les stocks, les importations et une capacité de raffinage de 2,93 % de la production mondiale n’est pas soutenu par les données présentées\n- L’affirmation que le site de traitement Humboldt n’a pas encore de capacité confirmée, limitant la substitution immédiate, n’est pas appuyée par les faits fournis\n- C1 rejeté : expression non autorisée",
    "computed": [],
    "facts": [
     {
-     "id": "F3",
-     "claim": "Talon Metals a découvert un conduit minéralisé contenant 0,90 % de cuivre à Boulderdash East.",
-     "quote": "Hole 26BD0051 at Boulderdash East cut 5.83 metres grading 2.74% nickel and 0.90% copper from 237.4 metres depth",
+     "id": "F11",
+     "claim": "Talon Metals a découvert un deuxième conduit minéralisé dans son prospect Boulderdash nickel‑cuivre au Michigan.",
+     "quote": "discovered a second mineralized conduit at its Boulderdash nickel-copper prospect in Michigan",
      "article_id": "Ae65eb4f9d1",
      "entities": [
       "Talon Metals",
+      "Boulderdash"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Ae65eb4f9d1",
+       "url": "https://www.northernminer.com/news/talon-makes-second-boulderdash-nickel-copper-discovery/1003903635/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "discovered a second mineralized conduit at its Boulderdash nickel-copper prospect in Michigan",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F12",
+     "claim": "Le forage 26BD0051 a intersecté 5,83 mètres avec 0,90 % de cuivre.",
+     "quote": "Hole 26BD0051 at Boulderdash East cut 5.83 metres grading 2.74% nickel and 0.90% copper",
+     "article_id": "Ae65eb4f9d1",
+     "entities": [
       "Boulderdash East"
      ],
      "site_id": null,
@@ -50,8 +75,7 @@
       "26",
       "5.83",
       "2.74",
-      "0.9",
-      "237.4"
+      "0.9"
      ],
      "evidence": [
       {
@@ -59,7 +83,7 @@
        "url": "https://www.northernminer.com/news/talon-makes-second-boulderdash-nickel-copper-discovery/1003903635/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Hole 26BD0051 at Boulderdash East cut 5.83 metres grading 2.74% nickel and 0.90% copper from 237.4 metres depth",
+       "quote": "Hole 26BD0051 at Boulderdash East cut 5.83 metres grading 2.74% nickel and 0.90% copper",
        "match_score": 100.0
       }
      ],
@@ -67,13 +91,12 @@
      "reject_reason": null
     },
     {
-     "id": "F4",
-     "claim": "Cette découverte permet à Talon d’accroître l’offre domestique de cuivre aux États‑Unis.",
-     "quote": "The discovery advances Talon’s efforts to expand domestic supplies of nickel and copper as the United States seeks to reduce its reliance on imported",
+     "id": "F13",
+     "claim": "Cette découverte vise à augmenter l'offre domestique de cuivre aux États‑Unis.",
+     "quote": "The discovery advances Talon’s efforts to expand domestic supplies of nickel and copper",
      "article_id": "Ae65eb4f9d1",
      "entities": [
-      "Talon Metals",
-      "United States"
+      "Talon Metals"
      ],
      "site_id": null,
      "country_iso": "840",
@@ -84,7 +107,7 @@
        "url": "https://www.northernminer.com/news/talon-makes-second-boulderdash-nickel-copper-discovery/1003903635/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "The discovery advances Talon’s efforts to expand domestic supplies of nickel and copper as the United States seeks to reduce its reliance on imported",
+       "quote": "The discovery advances Talon’s efforts to expand domestic supplies of nickel and copper",
        "match_score": 100.0
       }
      ],
@@ -92,38 +115,13 @@
      "reject_reason": null
     },
     {
-     "id": "F5",
-     "claim": "Le PDG prévoit d’utiliser les infrastructures minières et de traitement existantes près de la mine Eagle.",
-     "quote": "where CEO Darby Stacey is seeking to use existing mining and processing infrastructure",
-     "article_id": "Ae65eb4f9d1",
-     "entities": [
-      "Darby Stacey",
-      "Eagle mine"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "Ae65eb4f9d1",
-       "url": "https://www.northernminer.com/news/talon-makes-second-boulderdash-nickel-copper-discovery/1003903635/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "where CEO Darby Stacey is seeking to use existing mining and processing infrastructure",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F6",
-     "claim": "Talon a choisi le site de traitement de Humboldt pour son projet de mine Tamarack.",
+     "id": "F14",
+     "claim": "Talon a choisi le site de traitement Humboldt pour son projet de mine Tamarack.",
      "quote": "In September, Talon selected Humboldt as the processing site for its proposed Tamarack mine",
      "article_id": "Ae65eb4f9d1",
      "entities": [
-      "Talon Metals",
-      "Humboldt"
+      "Humboldt",
+      "Tamarack"
      ],
      "site_id": null,
      "country_iso": "840",
@@ -142,18 +140,17 @@
      "reject_reason": null
     },
     {
-     "id": "F7",
-     "claim": "Les terrains de Talon au Michigan couvrent plus de 1 600 km², offrant un potentiel d’exploitation à long terme.",
-     "quote": "Talon’s land holdings in Michigan, which cover more than 1,600 sq. km, also include the Roland target",
+     "id": "F15",
+     "claim": "Talon a obtenu des droits miniers supplémentaires de 0,16 km² à Boulderdash West.",
+     "quote": "Talon has secured mineral rights covering another 0.16 sq. km at Boulderdash West",
      "article_id": "Ae65eb4f9d1",
      "entities": [
-      "Talon Metals",
-      "Michigan"
+      "Boulderdash West"
      ],
      "site_id": null,
      "country_iso": "840",
      "numbers": [
-      "1600"
+      "0.16"
      ],
      "evidence": [
       {
@@ -161,7 +158,7 @@
        "url": "https://www.northernminer.com/news/talon-makes-second-boulderdash-nickel-copper-discovery/1003903635/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Talon’s land holdings in Michigan, which cover more than 1,600 sq. km, also include the Roland target",
+       "quote": "Talon has secured mineral rights covering another 0.16 sq. km at Boulderdash West",
        "match_score": 100.0
       }
      ],
@@ -173,67 +170,70 @@
     "event_id": "E-840-talon-metals",
     "passed": false,
     "issues": [
-     "Faits provenant d’une source unique (F3‑F7) sont présentés comme confirmés sans mise en garde",
-     "Extrapolation présentée comme certaine : prévision d’une mise en production à moyen terme (2‑5 ans) basée sur F5/F6 sans indication d’incertitude",
-     "Conclusion non étayée : affirmation que la majeure partie du cuivre supplémentaire serait exportée ou utilisée dans le circuit domestique existant n’est pas directement soutenue par les données fournies",
-     "Affirmation non marquée comme hypothèse : l’idée que le recours aux installations existantes réduira les délais de mise en service est présentée comme certaine alors qu’elle repose sur une supposition"
+     "Le forage 26BD0051 a intersecté 5,83 m avec 2,74 % de nickel n’est pas soutenu par le fait F12 qui ne mentionne que 0,90 % de cuivre",
+     "L’estimation de la production minière américaine de cuivre à 1 000 kt en 2025 et sa part de 4,35 % de la production mondiale n’est pas appuyée par les faits ou données fournis",
+     "L’affirmation que l’impact potentiel reste limité à une fraction de la part américaine déjà modeste est présentée comme certaine alors qu’elle repose sur des données non fournies",
+     "L’assertion selon laquelle le développement du nouveau conduit s’étale typiquement sur plusieurs années et aura un effet à moyen terme est une extrapolation non étayée par les faits cités",
+     "L’énoncé selon lequel les besoins en cuivre aux États‑Unis peuvent être comblés à court terme par les stocks, les importations et une capacité de raffinage de 2,93 % de la production mondiale n’est pas soutenu par les données présentées",
+     "L’affirmation que le site de traitement Humboldt n’a pas encore de capacité confirmée, limitant la substitution immédiate, n’est pas appuyée par les faits fournis",
+     "C1 rejeté : expression non autorisée"
     ],
     "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-18T11:28:33.636325Z"
+    "checked_at": "2026-12-19T10:52:58.801074Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-152-antofabasta",
+    "id": "E-152-centinela",
     "commodity": "copper",
-    "title": "Nouvelles capacités de production à Antofagasta",
+    "title": "Expansion de la mine Centinela",
     "date": "2026-12-17",
     "site_id": null,
     "country_iso": "152",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F8",
-     "F9",
-     "F10",
-     "F11",
-     "F12"
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-152-antofabasta",
-    "title": "Nouvelles capacités de production à Antofagasta",
+    "event_id": "E-152-centinela",
+    "title": "Expansion de la mine Centinela",
     "bullets": [
-     "Le nouveau concentrateur de Centinela pourrait traiter 95 000 tonnes de minerai par jour, selon northernminer.com [F8]",
-     "L’extension envisagée pourrait ajouter 144 000 tonnes de cuivre par an, soit 170 000 tonnes d’équivalent cuivre, selon northernminer.com [F9]",
-     "Le président chilien aurait souligné une hausse de la demande de cuivre liée aux véhicules électriques, à la transition énergétique et aux data‑centers, selon northernminer.com [F10]",
-     "Le gouvernement chilien viserait à porter la production annuelle de cuivre à 6 millions de tonnes à court terme, objectif jugé difficile, selon northernminer.com [F11]",
-     "Le convoyeur de 6 km destiné à transporter le minerai vers l’usine serait achevé, selon northernminer.com [F12]"
+     "Antofagasta teste le deuxième concentrateur de l'expansion de la mine de cuivre Centinela, selon northernminer.com. [F16]",
+     "La construction de l'expansion était achevée à 91 % à la fin novembre, selon northernminer.com. [F17]",
+     "Le démarrage de la nouvelle capacité est prévu pour 2027, selon northernminer.com. [F18]",
+     "L'expansion représente un investissement de 4,4 milliards de dollars (6,4 milliards CAD), selon northernminer.com. [F19]",
+     "La mine Centinela se situe dans le nord du Chili, selon northernminer.com. [F20]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 144, 170, 0.6, 0.7\n- Fait en source unique présenté comme confirmé pour les affirmations tirées de [F8]‑[F12]\n- Placeholders {C1} et {C2} utilisés sans calcul ni donnée de support\n- Extrapolation présentée comme certaine : le nouveau concentrateur est déjà construit et entrera en service dans les prochains mois, alors que seul le convoyeur est confirmé ([F12])\n- Extrapolation présentée comme certaine : l’augmentation de l’offre chilienne pourra être absorbée par les capacités de raffinage existantes aux États‑Unis et en Chine, sans preuve directe\n- C1 rejeté : opérande non sourcé : 144\n- C2 rejeté : opérande non sourcé : 170",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Les chiffres de production chilienne (5 300 kt en 2025) et mondiale (23 000 kt) ainsi que le calcul de part ({Ccalc1}) et le pourcentage de 23,04 % du total mondial sont présentés comme confirmés alors qu’ils reposent sur des sources D13, D1, D14 non fournies dans les faits cités\n- Les données sur la production et les parts de marché des États‑Unis (1 000 kt, 4,35 %), de l'Australie (730 kt, 3,17 %) et du Pérou (2 700 kt, 11,74 %) sont avancées sans source vérifiable (D4, D5, D7, D8, D37, D38)\n- L'affirmation qu'aucun goulot d'étranglement logistique majeur n'est identifié pour le transport du cuivre chilien vers les marchés n'est appuyée par aucune source citée\n- L'assertion selon laquelle l'ajout de capacité en 2027 exercera une pression à la baisse sur les prix spot du cuivre et que les spreads pourraient se resserrer de 5 à 10 % est présentée comme certaine alors qu'il s'agit d'une hypothèse non étayée par les faits\n- Ccalc1 rejeté : expression non autorisée",
    "computed": [],
    "facts": [
     {
-     "id": "F8",
-     "claim": "Le nouveau concentrateur de Centinela pourra traiter 95 000 tonnes de minerai par jour, doublant ainsi la capacité de traitement.",
-     "quote": "The new plant is designed to process 95,000 tonnes of ore a day, doubling Centinela’s processing capacity and extending the mine’s life to 2051.",
+     "id": "F16",
+     "claim": "Antofagasta teste le deuxième concentrateur de l'expansion de la mine de cuivre Centinela.",
+     "quote": "Antofagasta (LSE: ANTO) has begun testing the second concentrator at its $4.4-billion (C$6.4-billion) expansion of its Centinela copper mine",
      "article_id": "A678116bb7d",
      "entities": [
-      "Antofabasta",
+      "Antofagasta",
       "Centinela",
-      "Chile"
+      "copper"
      ],
      "site_id": null,
      "country_iso": "152",
      "numbers": [
-      "95000",
-      "2051"
+      "4.4",
+      "6.4"
      ],
      "evidence": [
       {
@@ -241,7 +241,7 @@
        "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "The new plant is designed to process 95,000 tonnes of ore a day, doubling Centinela’s processing capacity and extending the mine’s life to 2051.",
+       "quote": "Antofagasta (LSE: ANTO) has begun testing the second concentrator at its $4.4-billion (C$6.4-billion) expansion of its Centinela copper mine",
        "match_score": 100.0
       }
      ],
@@ -249,20 +249,17 @@
      "reject_reason": null
     },
     {
-     "id": "F9",
-     "claim": "L’extension devrait ajouter 144 000 tonnes de cuivre par an, soit 170 000 tonnes d’équivalent cuivre.",
-     "quote": "The expansion is expected to add 144,000 tonnes of copper a year plus gold and molybdenum, for a total of 170,000 tonnes of copper‑equivalent output.",
+     "id": "F17",
+     "claim": "La construction de l'expansion était à 91 % à la fin novembre.",
+     "quote": "construction was about 91% complete at the end of November",
      "article_id": "A678116bb7d",
      "entities": [
-      "Antofabasta",
-      "Centinela",
-      "Chile"
+      "Centinela"
      ],
      "site_id": null,
      "country_iso": "152",
      "numbers": [
-      "144000",
-      "170000"
+      "91"
      ],
      "evidence": [
       {
@@ -270,7 +267,7 @@
        "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "The expansion is expected to add 144,000 tonnes of copper a year plus gold and molybdenum, for a total of 170,000 tonnes of copper‑equivalent output.",
+       "quote": "construction was about 91% complete at the end of November",
        "match_score": 100.0
       }
      ],
@@ -278,171 +275,52 @@
      "reject_reason": null
     },
     {
-     "id": "F10",
-     "claim": "Le président chilien a souligné une hausse de la demande de cuivre due aux véhicules électriques, à la transition énergétique et aux data‑centers.",
-     "quote": "Kast pointed to rising demand for copper from electric vehicles, the energy transition and data centres.",
+     "id": "F18",
+     "claim": "Le démarrage de la nouvelle capacité est prévu pour 2027.",
+     "quote": "with start-up planned for 2027",
      "article_id": "A678116bb7d",
      "entities": [
-      "José Antonio Kast",
-      "Chile"
+      "Centinela"
      ],
      "site_id": null,
      "country_iso": "152",
-     "numbers": [],
+     "numbers": [
+      "2027"
+     ],
      "evidence": [
       {
        "article_id": "A678116bb7d",
        "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Kast pointed to rising demand for copper from electric vehicles, the energy transition and data centres.",
+       "quote": "with start-up planned for 2027",
        "match_score": 100.0
       }
      ],
      "status": "source_unique",
      "reject_reason": null
     },
-    {
-     "id": "F11",
-     "claim": "Le gouvernement chilien vise à porter la production annuelle de cuivre à 6 millions de tonnes à court terme, objectif jugé difficile.",
-     "quote": "His government aims to lift annual copper output to 6 million tonnes in the short term, a target Mas has called difficult.",
-     "article_id": "A678116bb7d",
-     "entities": [
-      "Daniel Mas",
-      "Chile"
-     ],
-     "site_id": null,
-     "country_iso": "152",
-     "numbers": [
-      "6"
-     ],
-     "evidence": [
-      {
-       "article_id": "A678116bb7d",
-       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "His government aims to lift annual copper output to 6 million tonnes in the short term, a target Mas has called difficult.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F12",
-     "claim": "Le convoyeur de 6 km destiné à transporter le minerai vers l’usine est achevé.",
-     "quote": "The 6‑km conveyor that will carry ore to the plant is complete.",
-     "article_id": "A678116bb7d",
-     "entities": [
-      "Antofabasta",
-      "Centinela",
-      "Chile"
-     ],
-     "site_id": null,
-     "country_iso": "152",
-     "numbers": [
-      "6"
-     ],
-     "evidence": [
-      {
-       "article_id": "A678116bb7d",
-       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The 6‑km conveyor that will carry ore to the plant is complete.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-152-antofabasta",
-    "passed": false,
-    "issues": [
-     "Fait en source unique présenté comme confirmé pour les affirmations tirées de [F8]‑[F12]",
-     "Placeholders {C1} et {C2} utilisés sans calcul ni donnée de support",
-     "Extrapolation présentée comme certaine : le nouveau concentrateur est déjà construit et entrera en service dans les prochains mois, alors que seul le convoyeur est confirmé ([F12])",
-     "Extrapolation présentée comme certaine : l’augmentation de l’offre chilienne pourra être absorbée par les capacités de raffinage existantes aux États‑Unis et en Chine, sans preuve directe",
-     "C1 rejeté : opérande non sourcé : 144",
-     "C2 rejeté : opérande non sourcé : 170"
-    ],
-    "ungrounded_numbers": [
-     "144",
-     "170",
-     "0.6",
-     "0.7"
-    ],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-18T11:30:32.938702Z"
-   }
-  },
-  {
-   "brief": false,
-   "event": {
-    "id": "E-032-vicuna",
-    "commodity": "copper",
-    "title": "Décision d'investissement du projet Vicuña",
-    "date": "2026-12-16",
-    "site_id": null,
-    "country_iso": "032",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F19",
-     "F20",
-     "F21",
-     "F22",
-     "F23"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-032-vicuna",
-    "title": "Décision d'investissement du projet Vicuña",
-    "bullets": [
-     "Le projet Vicuña a reçu la décision finale d'investissement (FID) [F19]",
-     "Vicuña est une coentreprise entre BHP et Lundin Mining [F20]",
-     "Le projet Vicuña est comparé aux autres grands projets de cuivre argentins [F21]",
-     "Juan Biset évalue la performance du président Javier Milei concernant le secteur minier [F22]",
-     "L'élection à venir en Argentine aura des implications pour les mineurs et les investisseurs [F23]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - F19 is presented as a confirmed fact but is based on a single source (source_unique)\n- F20 is presented as a confirmed fact but is based on a single source (source_unique)\n- F21 is presented as a confirmed fact but is based on a single source (source_unique)\n- F22 is presented as a confirmed fact but is based on a single source (source_unique)\n- F23 is presented as a confirmed fact but is based on a single source (source_unique)\n- The statement that construction of a project of this size typically takes 3‑4 years and would lead to production around 2028‑2029 is not supported by any cited fact or data\n- Data on global copper stocks (D3) and refining capacity (D2) are used without citation in the provided facts, making the related conclusions unsupported\n- The conclusion that Vicuña’s addition of 500 kt/yr will be absorbed by existing stocks and refining capacity is not substantiated by the cited information\n- The price impact assessment (light weakening of spot copper price and tightening of LME‑CME spread) is presented as probable without being marked as a hypothesis or supported by the cited data",
-   "computed": [
-    {
-     "id": "C1",
-     "label": "Part du projet Vicuña dans la production mondiale de cuivre 2025",
-     "value": 2.17,
-     "unit": "%",
-     "source_url": "",
-     "source_label": "Calcul (code)",
-     "formula": "(500 / 23000) * 100"
-    }
-   ],
-   "facts": [
     {
      "id": "F19",
-     "claim": "Le projet Vicuña a reçu la décision finale d'investissement (FID).",
-     "quote": "significance of the recently announced final investment decision (FID) for Vicuña",
-     "article_id": "A66a57ced00",
+     "claim": "L'expansion représente un investissement de 4,4 milliards de dollars (6,4 milliards CAD).",
+     "quote": "its $4.4-billion (C$6.4-billion) expansion",
+     "article_id": "A678116bb7d",
      "entities": [
-      "Vicuña"
+      "Antofagasta"
      ],
      "site_id": null,
-     "country_iso": "032",
-     "numbers": [],
+     "country_iso": "152",
+     "numbers": [
+      "4.4",
+      "6.4"
+     ],
      "evidence": [
       {
-       "article_id": "A66a57ced00",
-       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
+       "article_id": "A678116bb7d",
+       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "significance of the recently announced final investment decision (FID) for Vicuña",
+       "quote": "its $4.4-billion (C$6.4-billion) expansion",
        "match_score": 100.0
       }
      ],
@@ -451,100 +329,22 @@
     },
     {
      "id": "F20",
-     "claim": "Vicuña est une coentreprise entre BHP et Lundin Mining.",
-     "quote": "Vicuña, a joint venture between BHP and Lundin Mining",
-     "article_id": "A66a57ced00",
+     "claim": "La mine Centinela est située dans le nord du Chili.",
+     "quote": "Centinela copper mine in northern Chile",
+     "article_id": "A678116bb7d",
      "entities": [
-      "Vicuña",
-      "BHP",
-      "Lundin Mining"
+      "Centinela"
      ],
      "site_id": null,
-     "country_iso": "032",
+     "country_iso": "152",
      "numbers": [],
      "evidence": [
       {
-       "article_id": "A66a57ced00",
-       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
+       "article_id": "A678116bb7d",
+       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Vicuña, a joint venture between BHP and Lundin Mining",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F21",
-     "claim": "Le projet Vicuña est comparé aux autres grands projets de cuivre argentins.",
-     "quote": "how the project stacks up against the country’s other major copper projects",
-     "article_id": "A66a57ced00",
-     "entities": [
-      "Vicuña",
-      "copper"
-     ],
-     "site_id": null,
-     "country_iso": "032",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A66a57ced00",
-       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "how the project stacks up against the country’s other major copper projects",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F22",
-     "claim": "Juan Biset évalue la performance du président Javier Milei concernant le secteur minier.",
-     "quote": "He also assesses President Javier Milei’s performance",
-     "article_id": "A66a57ced00",
-     "entities": [
-      "Juan Biset",
-      "President Javier Milei"
-     ],
-     "site_id": null,
-     "country_iso": "032",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A66a57ced00",
-       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "He also assesses President Javier Milei’s performance",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F23",
-     "claim": "L'élection à venir en Argentine aura des implications pour les mineurs et les investisseurs.",
-     "quote": "upcoming election and its implications for miners and investors",
-     "article_id": "A66a57ced00",
-     "entities": [
-      "Argentina",
-      "miners",
-      "investors"
-     ],
-     "site_id": null,
-     "country_iso": "032",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A66a57ced00",
-       "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "upcoming election and its implications for miners and investors",
+       "quote": "Centinela copper mine in northern Chile",
        "match_score": 100.0
       }
      ],
@@ -553,64 +353,209 @@
     }
    ],
    "control": {
-    "event_id": "E-032-vicuna",
+    "event_id": "E-152-centinela",
     "passed": false,
     "issues": [
-     "F19 is presented as a confirmed fact but is based on a single source (source_unique)",
-     "F20 is presented as a confirmed fact but is based on a single source (source_unique)",
-     "F21 is presented as a confirmed fact but is based on a single source (source_unique)",
-     "F22 is presented as a confirmed fact but is based on a single source (source_unique)",
-     "F23 is presented as a confirmed fact but is based on a single source (source_unique)",
-     "The statement that construction of a project of this size typically takes 3‑4 years and would lead to production around 2028‑2029 is not supported by any cited fact or data",
-     "Data on global copper stocks (D3) and refining capacity (D2) are used without citation in the provided facts, making the related conclusions unsupported",
-     "The conclusion that Vicuña’s addition of 500 kt/yr will be absorbed by existing stocks and refining capacity is not substantiated by the cited information",
-     "The price impact assessment (light weakening of spot copper price and tightening of LME‑CME spread) is presented as probable without being marked as a hypothesis or supported by the cited data"
+     "Les chiffres de production chilienne (5 300 kt en 2025) et mondiale (23 000 kt) ainsi que le calcul de part ({Ccalc1}) et le pourcentage de 23,04 % du total mondial sont présentés comme confirmés alors qu’ils reposent sur des sources D13, D1, D14 non fournies dans les faits cités",
+     "Les données sur la production et les parts de marché des États‑Unis (1 000 kt, 4,35 %), de l'Australie (730 kt, 3,17 %) et du Pérou (2 700 kt, 11,74 %) sont avancées sans source vérifiable (D4, D5, D7, D8, D37, D38)",
+     "L'affirmation qu'aucun goulot d'étranglement logistique majeur n'est identifié pour le transport du cuivre chilien vers les marchés n'est appuyée par aucune source citée",
+     "L'assertion selon laquelle l'ajout de capacité en 2027 exercera une pression à la baisse sur les prix spot du cuivre et que les spreads pourraient se resserrer de 5 à 10 % est présentée comme certaine alors qu'il s'agit d'une hypothèse non étayée par les faits",
+     "Ccalc1 rejeté : expression non autorisée"
     ],
     "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-18T11:32:53.072848Z"
+    "checked_at": "2026-12-19T10:54:59.671317Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-xx-delta",
+    "id": "E-840-van-dyke",
     "commodity": "copper",
-    "title": "Acquisition et exploration du projet Delta",
-    "date": "2026-12-16",
+    "title": "Projet Van Dyke : production et coûts",
+    "date": "2026-12-18",
     "site_id": null,
-    "country_iso": null,
+    "country_iso": "840",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F27",
-     "F28",
-     "F29",
-     "F30",
-     "F31"
+     "F2",
+     "F3",
+     "F4",
+     "F5"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-xx-delta",
-    "title": "Acquisition et exploration du projet Delta",
+    "event_id": "E-840-van-dyke",
+    "title": "Projet Van Dyke : production et coûts",
     "bullets": [
-     "Selon mining-technology.com, Vizsla Copper aurait acquis 100 % du projet Delta auprès d’Agnico Eagle, le plaçant comme priorité en Alaska. [F30]",
-     "Selon mining-technology.com, la société aurait mené environ 40 000 m de forage sur quatre projets en Alaska et en Colombie‑Britannique en 2026. [F27]",
-     "Selon mining-technology.com, un intervalle de 49,2 m contenant 4,7 % d’équivalent cuivre aurait été intersecté au projet Palmer. [F28]",
-     "Selon mining-technology.com, au projet Woodjam, un forage aurait intersecté 266 m à 0,97 % Cu, dont 107,7 m à 2,01 % et 48,5 m à 3,32 % Cu. [F29]",
-     "Selon mining-technology.com, les travaux de permis initiaux et d’exploration du projet Delta seraient prévus pour 2027. [F31]"
+     "Le projet Van Dyke prévoit, selon northernminer.com, produire 964 Mlb de cuivre sur 17 ans, avec un pic annuel d’environ 85 Mlb. [F2]",
+     "Le coût de production soutenu serait, d’après northernminer.com, d’environ 1,60 $ par livre de cuivre. [F3]",
+     "L’évaluation du projet repose, selon northernminer.com, sur une hypothèse de prix du cuivre de 5 $ la livre. [F4]",
+     "Le projet pourrait générer, d’après northernminer.com, un flux de trésorerie libre après impôt cumulé de 2,11 Mds $ sur sa durée de vie. [F5]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.5\n- Fait en source unique présenté comme confirmé : acquisition à 100 % du projet Delta (F30).\n- Fait en source unique présenté comme confirmé : 40 000 m de forage sur quatre projets en 2026 (F27).\n- Fait en source unique présenté comme confirmé : intervalle de 49,2 m à 4,7 % d’équivalent cuivre au projet Palmer (F28).\n- Fait en source unique présenté comme confirmé : forage de 266 m à 0,97 % Cu au projet Woodjam (F29).\n- Fait en source unique présenté comme confirmé : travaux de permis initiaux et d’exploration prévus pour 2027 (F31).\n- Affirmation non soutenue : le fait que les États‑Unis représentent 4,35 % de la production minière mondiale de cuivre en 2025 (D4, D5) n’est pas appuyé par les faits fournis.",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Le pourcentage de la production du projet par rapport à la production minière mondiale (23 000 kt pour 2025) est présenté comme confirmé alors qu’aucune source n’est fournie pour le chiffre mondial ni pour le calcul du pourcentage (source manquante).\n- C1 rejeté : opérande non sourcé : 0.453592\n- C2 rejeté : opérande non sourcé : 0.453592\n- C3 rejeté : expression non autorisée",
    "computed": [],
    "facts": [
     {
-     "id": "F27",
-     "claim": "Vizsla Copper a mené environ 40 000 m de forage sur quatre projets en Alaska et en Colombie‑Britannique en 2026.",
-     "quote": "completed approximately 40,000m of drilling across four projects in Alaska and British Columbia in 2026",
+     "id": "F2",
+     "claim": "Le projet prévoit de produire 964 Mlb de cuivre sur 17 ans, avec un pic annuel d’environ 85 Mlb.",
+     "quote": "projects production of 964 million lb. of copper over 17 years, with annual output peaking at about 85 million lb.",
+     "article_id": "Af5760051ca",
+     "entities": [
+      "Van Dyke",
+      "Arizona"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "964",
+      "17",
+      "85"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "projects production of 964 million lb. of copper over 17 years, with annual output peaking at about 85 million lb.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F3",
+     "claim": "Le coût de production soutenu est estimé à 1,60 $ par livre de cuivre.",
+     "quote": "All-in sustaining costs are estimated at $1.60 per lb.",
+     "article_id": "Af5760051ca",
+     "entities": [],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "1.6"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "All-in sustaining costs are estimated at $1.60 per lb.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F4",
+     "claim": "L’évaluation repose sur une hypothèse de prix du cuivre de 5 $ la livre.",
+     "quote": "higher copper price assumption of $5 versus $3.15 per lb.",
+     "article_id": "Af5760051ca",
+     "entities": [],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "5",
+      "3.15"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "higher copper price assumption of $5 versus $3.15 per lb.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F5",
+     "claim": "Le projet pourrait générer un flux de trésorerie libre après impôt cumulé de 2,11 Mds $ sur sa durée de vie.",
+     "quote": "could generate cumulative after-tax free cash flow of $2.11 billion over its lifetime",
+     "article_id": "Af5760051ca",
+     "entities": [],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "2.11"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "could generate cumulative after-tax free cash flow of $2.11 billion over its lifetime",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-840-van-dyke",
+    "passed": false,
+    "issues": [
+     "Le pourcentage de la production du projet par rapport à la production minière mondiale (23 000 kt pour 2025) est présenté comme confirmé alors qu’aucune source n’est fournie pour le chiffre mondial ni pour le calcul du pourcentage (source manquante).",
+     "C1 rejeté : opérande non sourcé : 0.453592",
+     "C2 rejeté : opérande non sourcé : 0.453592",
+     "C3 rejeté : expression non autorisée"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-19T10:56:59.009754Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-840-vizsla-copper",
+    "commodity": "copper",
+    "title": "Programme de forage et acquisitions de Vizsla Copper",
+    "date": "2026-12-16",
+    "site_id": null,
+    "country_iso": "840",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F23",
+     "F24",
+     "F26",
+     "F27"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-840-vizsla-copper",
+    "title": "Programme de forage et acquisitions de Vizsla Copper",
+    "bullets": [
+     "Selon mining-technology.com, Vizsla Copper aurait réalisé un programme de forage de 40 000 m en Alaska et en Colombie‑Britannique en 2026, son plus important à ce jour. [F23]",
+     "Selon mining-technology.com, au projet Palmer un puits de forage a intersecté 49,2 m avec une teneur de 4,7 % d’équivalent cuivre, indiquant une ressource de cuivre significative. [F24]",
+     "Selon mining-technology.com, Vizsla Copper aurait acquis 100 % du projet Delta VMS auprès d’Agnico Eagle, ajoutant un deuxième projet VMS en Alaska à son portefeuille. [F26]",
+     "Selon mining-technology.com, les travaux initiaux de permis et d’exploration pour le projet Delta sont prévus pour 2027, montrant une avancée réglementaire. [F27]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 6.5\n- Pourcentages de production minière mondiale des États‑Unis (4,35 %) et du Canada (2,17 %) ne sont pas appuyés par les faits fournis\n- Affirmation que les projets de Vizsla touchent environ 6,5 % de la production mondiale repose sur une extrapolation non justifiée\n- Conclusion sur l’impact potentiel sur le marché du cuivre (2029‑2032) est présentée comme certaine sans être marquée hypothèse\n- Utilisation de références D4, D5, D10, D11, D3 qui ne figurent pas parmi les faits fournis",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F23",
+     "claim": "Vizsla Copper carried out a 40,000 m drilling programme in Alaska and British Columbia in 2026, its largest to date",
+     "quote": "Vizsla Copper completed approximately 40,000m of drilling across four projects in Alaska and British Columbia in 2026",
      "article_id": "A764984dbff",
      "entities": [
       "Vizsla Copper"
@@ -627,7 +572,7 @@
        "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
        "domain": "mining-technology.com",
        "origin": "mining-technology.com",
-       "quote": "completed approximately 40,000m of drilling across four projects in Alaska and British Columbia in 2026",
+       "quote": "Vizsla Copper completed approximately 40,000m of drilling across four projects in Alaska and British Columbia in 2026",
        "match_score": 100.0
       }
      ],
@@ -635,19 +580,20 @@
      "reject_reason": null
     },
     {
-     "id": "F28",
-     "claim": "Un intervalle de 49,2 m avec 4,7 % d’équivalent cuivre a été intersecté au projet Palmer.",
-     "quote": "intersection of 49.2m grading 4.7% copper equivalent (CuEq) at South Wall Zone 1",
+     "id": "F24",
+     "claim": "At the Palmer project a drill hole intersected 49.2 m grading 4.7 % copper equivalent, indicating a significant copper resource",
+     "quote": "Results included an intersection of 49.2m grading 4.7% copper equivalent (CuEq) at South Wall Zone 1, in hole CMR26-199",
      "article_id": "A764984dbff",
      "entities": [
-      "Palmer"
+      "Palmer project"
      ],
      "site_id": null,
-     "country_iso": null,
+     "country_iso": "840",
      "numbers": [
       "49.2",
       "4.7",
-      "1"
+      "1",
+      "199"
      ],
      "evidence": [
       {
@@ -655,7 +601,7 @@
        "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
        "domain": "mining-technology.com",
        "origin": "mining-technology.com",
-       "quote": "intersection of 49.2m grading 4.7% copper equivalent (CuEq) at South Wall Zone 1",
+       "quote": "Results included an intersection of 49.2m grading 4.7% copper equivalent (CuEq) at South Wall Zone 1, in hole CMR26-199",
        "match_score": 100.0
       }
      ],
@@ -663,47 +609,17 @@
      "reject_reason": null
     },
     {
-     "id": "F29",
-     "claim": "Au projet Woodjam, un forage a intersecté 266 m à 0,97 % Cu, dont 107,7 m à 2,01 % et 48,5 m à 3,32 % Cu.",
-     "quote": "intersected 266m grading 0.97% copper. This included 107.7m grading 2.01% copper and a higher-grade interval of 48.5m grading 3.32% copper",
+     "id": "F26",
+     "claim": "Vizsla Copper acquired 100 % of the Delta VMS project from Agnico Eagle, adding a second Alaskan VMS project to its portfolio",
+     "quote": "Vizsla Copper completed its acquisition of a 100% interest in the Delta project from Agnico Eagle’s US subsidiary in October",
      "article_id": "A764984dbff",
      "entities": [
-      "Woodjam"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "266",
-      "0.97",
-      "107.7",
-      "2.01",
-      "48.5",
-      "3.32"
-     ],
-     "evidence": [
-      {
-       "article_id": "A764984dbff",
-       "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "intersected 266m grading 0.97% copper. This included 107.7m grading 2.01% copper and a higher-grade interval of 48.5m grading 3.32% copper",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F30",
-     "claim": "Vizsla Copper a acquis 100 % du projet Delta auprès d’Agnico Eagle, le plaçant comme priorité en Alaska.",
-     "quote": "completed its acquisition of a 100% interest in the Delta project from Agnico Eagle’s US subsidiary",
-     "article_id": "A764984dbff",
-     "entities": [
-      "Delta",
+      "Vizsla Copper",
+      "Delta project",
       "Agnico Eagle"
      ],
      "site_id": null,
-     "country_iso": null,
+     "country_iso": "840",
      "numbers": [
       "100"
      ],
@@ -713,7 +629,7 @@
        "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
        "domain": "mining-technology.com",
        "origin": "mining-technology.com",
-       "quote": "completed its acquisition of a 100% interest in the Delta project from Agnico Eagle’s US subsidiary",
+       "quote": "Vizsla Copper completed its acquisition of a 100% interest in the Delta project from Agnico Eagle’s US subsidiary in October",
        "match_score": 100.0
       }
      ],
@@ -721,15 +637,15 @@
      "reject_reason": null
     },
     {
-     "id": "F31",
-     "claim": "Les travaux de permis initiaux et d’exploration du projet Delta sont prévus pour 2027.",
-     "quote": "Initial permitting and exploration work is planned for 2027",
+     "id": "F27",
+     "claim": "Initial permitting and exploration work for the Delta project is planned for 2027, showing regulatory progress",
+     "quote": "Initial permitting and exploration work is planned for 2027, with the company expecting to draw on its existing technical and permitting teams in Alaska",
      "article_id": "A764984dbff",
      "entities": [
-      "Delta"
+      "Delta project"
      ],
      "site_id": null,
-     "country_iso": null,
+     "country_iso": "840",
      "numbers": [
       "2027"
      ],
@@ -739,7 +655,7 @@
        "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
        "domain": "mining-technology.com",
        "origin": "mining-technology.com",
-       "quote": "Initial permitting and exploration work is planned for 2027",
+       "quote": "Initial permitting and exploration work is planned for 2027, with the company expecting to draw on its existing technical and permitting teams in Alaska",
        "match_score": 100.0
       }
      ],
@@ -748,415 +664,57 @@
     }
    ],
    "control": {
-    "event_id": "E-xx-delta",
+    "event_id": "E-840-vizsla-copper",
     "passed": false,
     "issues": [
-     "Fait en source unique présenté comme confirmé : acquisition à 100 % du projet Delta (F30).",
-     "Fait en source unique présenté comme confirmé : 40 000 m de forage sur quatre projets en 2026 (F27).",
-     "Fait en source unique présenté comme confirmé : intervalle de 49,2 m à 4,7 % d’équivalent cuivre au projet Palmer (F28).",
-     "Fait en source unique présenté comme confirmé : forage de 266 m à 0,97 % Cu au projet Woodjam (F29).",
-     "Fait en source unique présenté comme confirmé : travaux de permis initiaux et d’exploration prévus pour 2027 (F31).",
-     "Affirmation non soutenue : le fait que les États‑Unis représentent 4,35 % de la production minière mondiale de cuivre en 2025 (D4, D5) n’est pas appuyé par les faits fournis."
+     "Pourcentages de production minière mondiale des États‑Unis (4,35 %) et du Canada (2,17 %) ne sont pas appuyés par les faits fournis",
+     "Affirmation que les projets de Vizsla touchent environ 6,5 % de la production mondiale repose sur une extrapolation non justifiée",
+     "Conclusion sur l’impact potentiel sur le marché du cuivre (2029‑2032) est présentée comme certaine sans être marquée hypothèse",
+     "Utilisation de références D4, D5, D10, D11, D3 qui ne figurent pas parmi les faits fournis"
     ],
     "ungrounded_numbers": [
-     "0.5"
+     "6.5"
     ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-18T11:34:52.406122Z"
+    "checked_at": "2026-12-19T10:59:20.571598Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-180-cobalt",
+    "id": "E-152-chuquicamata",
     "commodity": "copper",
-    "title": "Suspension d'exportations de cobalt en RDC",
-    "date": "2026-12-16",
-    "site_id": null,
-    "country_iso": "180",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F13",
-     "F14",
-     "F15"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-180-cobalt",
-    "title": "Suspension d'exportations de cobalt en RDC",
-    "bullets": [
-     "Selon northernminer.com, les douanes de la République démocratique du Congo auraient suspendu les exportations pour 45 sociétés minières [F13]",
-     "Cette suspension concernerait la ceinture sud du pays, zone riche en cuivre et en cobalt, d'après northernminer.com [F14]",
-     "La mesure serait motivée par des questions relatives à l’utilisation du carburant par les entreprises, selon northernminer.com [F15]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - L'affirmation que la RD Congo représente 13,91 % de la production minière mondiale de cuivre en 2025 [D20] n'est pas soutenue par les faits/données fournis (seuls F13‑F15 sont cités).",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F13",
-     "claim": "Les douanes de la République démocratique du Congo ont imposé une suspension des exportations pour 45 sociétés minières.",
-     "quote": "Customs officials in the Democratic Republic of Congo have ordered a hold on exports by 45 companies",
-     "article_id": "Afb690fd3a9",
-     "entities": [
-      "Congo",
-      "copper",
-      "cobalt"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "45"
-     ],
-     "evidence": [
-      {
-       "article_id": "Afb690fd3a9",
-       "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Customs officials in the Democratic Republic of Congo have ordered a hold on exports by 45 companies",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F14",
-     "claim": "Cette suspension concerne la ceinture sud du pays, riche en cuivre et cobalt.",
-     "quote": "in the country’s southern copper and cobalt belt",
-     "article_id": "Afb690fd3a9",
-     "entities": [
-      "Congo",
-      "copper",
-      "cobalt"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "Afb690fd3a9",
-       "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "in the country’s southern copper and cobalt belt",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F15",
-     "claim": "La mesure a été prise en raison de questions relatives à l’utilisation du carburant par les entreprises.",
-     "quote": "over questions about their fuel use",
-     "article_id": "Afb690fd3a9",
-     "entities": [
-      "Congo",
-      "copper",
-      "cobalt"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "Afb690fd3a9",
-       "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "over questions about their fuel use",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-180-cobalt",
-    "passed": false,
-    "issues": [
-     "L'affirmation que la RD Congo représente 13,91 % de la production minière mondiale de cuivre en 2025 [D20] n'est pas soutenue par les faits/données fournis (seuls F13‑F15 sont cités)."
-    ],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-18T11:36:51.597995Z"
-   }
-  },
-  {
-   "event": {
-    "id": "E-032-los-azules",
-    "commodity": "copper",
-    "title": "Rob McEwen needs up to 4.5 billion USD to bring the Los Azules copper project in…",
-    "date": "2026-12-16",
-    "site_id": null,
-    "country_iso": "032",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F16",
-     "F17",
-     "F18"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-032-los-azules",
-    "title": "Rob McEwen needs up to 4.5 billion USD to bring the Los Azules copper project in…",
-    "bullets": [
-     "Rob McEwen needs up to 4.5 billion USD to bring the Los Azules copper project in Argentina into production [F16]",
-     "Higher metal prices and better recoveries are supporting older copper mines [F17]",
-     "The mining boom is currently being felt on familiar ground [F18]"
-    ]
-   },
-   "brief": true,
-   "analysis": null,
-   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F16",
-     "claim": "Rob McEwen needs up to 4.5 billion USD to bring the Los Azules copper project in Argentina into production",
-     "quote": "Rob McEwen requires up to $4.5 billion (C$6.5 billion) to bring Argentina’s Los Azules copper project into production",
-     "article_id": "A2ebaad4025",
-     "entities": [
-      "Los Azules"
-     ],
-     "site_id": null,
-     "country_iso": "032",
-     "numbers": [
-      "4.5",
-      "6.5"
-     ],
-     "evidence": [
-      {
-       "article_id": "A2ebaad4025",
-       "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Rob McEwen requires up to $4.5 billion (C$6.5 billion) to bring Argentina’s Los Azules copper project into production",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F17",
-     "claim": "Higher metal prices and better recoveries are supporting older copper mines",
-     "quote": "Higher metal prices and better recoveries are giving old mines",
-     "article_id": "A2ebaad4025",
-     "entities": [],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A2ebaad4025",
-       "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Higher metal prices and better recoveries are giving old mines",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F18",
-     "claim": "The mining boom is currently being felt on familiar ground",
-     "quote": "For now, he sees the mining boom taking hold on familiar ground",
-     "article_id": "A2ebaad4025",
-     "entities": [],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A2ebaad4025",
-       "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "For now, he sees the mining boom taking hold on familiar ground",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "passed": true,
-    "issues": [],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true
-   }
-  },
-  {
-   "event": {
-    "id": "E-124-copper-quest-exploration",
-    "commodity": "copper",
-    "title": "Copper Quest Exploration a acquis 100 % d'intérêt sur 375,72 ha de revendications…",
-    "date": "2026-12-17",
-    "site_id": null,
-    "country_iso": "124",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F24",
-     "F25",
-     "F26"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-124-copper-quest-exploration",
-    "title": "Copper Quest Exploration a acquis 100 % d'intérêt sur 375,72 ha de revendications…",
-    "bullets": [
-     "Copper Quest Exploration a acquis 100 % d'intérêt sur 375,72 ha de revendications minières adjacentes à son projet Alpine Gold en Colombie‑Britannique, Canada. [F24]",
-     "La mine Alexandria a produit de petites quantités de cuivre à partir de 6 t de minerai exploité à la fin des années 1970. [F25]",
-     "Copper Quest a démarré le forage du projet Rip Copper‑Molybdenum en mai 2026, poursuivant l’exploration du cuivre en Colombie‑Britannique. [F26]"
-    ]
-   },
-   "brief": true,
-   "analysis": null,
-   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F24",
-     "claim": "Copper Quest Exploration a acquis 100 % d'intérêt sur 375,72 ha de revendications minières adjacentes à son projet Alpine Gold en Colombie‑Britannique, Canada.",
-     "quote": "Copper Quest Exploration has acquired a 100% interest in 375.72ha of mineral claims adjoining its Alpine Gold Project in British Columbia’s West Kootenay region, Canada.",
-     "article_id": "A7b508682d7",
-     "entities": [
-      "Copper Quest Exploration",
-      "Alpine Gold Project"
-     ],
-     "site_id": null,
-     "country_iso": "124",
-     "numbers": [
-      "100",
-      "375.72"
-     ],
-     "evidence": [
-      {
-       "article_id": "A7b508682d7",
-       "url": "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Copper Quest Exploration has acquired a 100% interest in 375.72ha of mineral claims adjoining its Alpine Gold Project in British Columbia’s West Kootenay region, Canada.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F25",
-     "claim": "La mine Alexandria a produit de petites quantités de cuivre à partir de 6 t de minerai exploité à la fin des années 1970.",
-     "quote": "the Alexandria Mine recorded production of 27 grams of gold and 23,940 grams of silver, along with smaller quantities of lead, zinc, copper, and bismuth from 6t mined in the late 1970s.",
-     "article_id": "A7b508682d7",
-     "entities": [
-      "Alexandria Mine"
-     ],
-     "site_id": null,
-     "country_iso": "124",
-     "numbers": [
-      "27",
-      "23940",
-      "6",
-      "1970"
-     ],
-     "evidence": [
-      {
-       "article_id": "A7b508682d7",
-       "url": "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "the Alexandria Mine recorded production of 27 grams of gold and 23,940 grams of silver, along with smaller quantities of lead, zinc, copper, and bismuth from 6t mined in the late 1970s.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F26",
-     "claim": "Copper Quest a démarré le forage du projet Rip Copper‑Molybdenum en mai 2026, poursuivant l’exploration du cuivre en Colombie‑Britannique.",
-     "quote": "In May 2026, Copper Quest commenced drilling at the Rip Copper-Molybdenum Project in the Stikine region of British Columbia.",
-     "article_id": "A7b508682d7",
-     "entities": [
-      "Rip Copper-Molybdenum Project"
-     ],
-     "site_id": null,
-     "country_iso": "124",
-     "numbers": [
-      "2026"
-     ],
-     "evidence": [
-      {
-       "article_id": "A7b508682d7",
-       "url": "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "In May 2026, Copper Quest commenced drilling at the Rip Copper-Molybdenum Project in the Stikine region of British Columbia.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "passed": true,
-    "issues": [],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true
-   }
-  },
-  {
-   "event": {
-    "id": "E-152-codelco",
-    "commodity": "copper",
-    "title": "Codelco envisage de prolonger l’exploitation à ciel ouvert de la mine de Chuquicamata…",
+    "title": "Évolution de l'exploitation de Chuquicamata",
     "date": "2026-12-17",
     "site_id": null,
     "country_iso": "152",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F1",
-     "F2"
+     "F6",
+     "F8",
+     "F9"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-152-codelco",
-    "title": "Codelco envisage de prolonger l’exploitation à ciel ouvert de la mine de Chuquicamata…",
+    "event_id": "E-152-chuquicamata",
+    "title": "Évolution de l'exploitation de Chuquicamata",
     "bullets": [
-     "Codelco envisage de prolonger l’exploitation à ciel ouvert de la mine de Chuquicamata jusqu’en 2038. [F1]",
-     "Le démarrage plus lent que prévu de la mine souterraine de cuivre de Codelco réduit l’alimentation du concentrateur en minerai. [F2]"
+     "Codelco envisage de prolonger l'exploitation à ciel ouvert de Chuquicamata jusqu'en 2038, selon northernminer.com. [F6]",
+     "La production de cuivre de Chuquicamata a atteint 148 600 tonnes sur les neuf premiers mois de 2026, soit une baisse de 12,4 % par rapport à l'année précédente, selon northernminer.com. [F8]",
+     "Le site de Radomiro Tomic fournit plus de 45 % du minerai traité au concentrateur de Chuquicamata, selon northernminer.com. [F9]"
     ]
    },
-   "brief": true,
    "analysis": null,
-   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.86, 3.7\n- F6 is based on a single source presented as confirmed fact.\n- F8 is based on a single source presented as confirmed fact.\n- F9 is based on a single source presented as confirmed fact.\n- C1 rejeté : opérande non sourcé : 12\n- C2 rejeté : opérande non sourcé : 12",
    "computed": [],
    "facts": [
     {
-     "id": "F1",
-     "claim": "Codelco envisage de prolonger l’exploitation à ciel ouvert de la mine de Chuquicamata jusqu’en 2038.",
-     "quote": "Chile’s state-owned Codelco is considering extending open-pit mining at Chuquicamata by nine years to 2038",
+     "id": "F6",
+     "claim": "Codelco envisage de prolonger l’exploitation à ciel ouvert de Chuquicamata jusqu’en 2038.",
+     "quote": "Codelco is considering extending open-pit mining at Chuquicamata by nine years to 2038",
      "article_id": "A93bdfd2a9b",
      "entities": [
       "Codelco",
@@ -1173,7 +731,7 @@
        "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Chile’s state-owned Codelco is considering extending open-pit mining at Chuquicamata by nine years to 2038",
+       "quote": "Codelco is considering extending open-pit mining at Chuquicamata by nine years to 2038",
        "match_score": 100.0
       }
      ],
@@ -1181,23 +739,156 @@
      "reject_reason": null
     },
     {
-     "id": "F2",
-     "claim": "Le démarrage plus lent que prévu de la mine souterraine de cuivre de Codelco réduit l’alimentation du concentrateur en minerai.",
-     "quote": "a slower-than-expected ramp-up of its underground copper mine leaves the concentrator short of ore",
+     "id": "F8",
+     "claim": "La production de cuivre de Chuquicamata a atteint 148 600 tonnes sur les neuf premiers mois de 2026, soit une baisse de 12,4 % par rapport à l’année précédente.",
+     "quote": "Chuquicamata produced 148,600 tonnes of copper in the first nine months of 2026, down 12.4% from a year earlier",
      "article_id": "A93bdfd2a9b",
      "entities": [
-      "Codelco"
+      "Chuquicamata"
      ],
      "site_id": null,
      "country_iso": "152",
-     "numbers": [],
+     "numbers": [
+      "148600",
+      "2026",
+      "12.4"
+     ],
      "evidence": [
       {
        "article_id": "A93bdfd2a9b",
        "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "a slower-than-expected ramp-up of its underground copper mine leaves the concentrator short of ore",
+       "quote": "Chuquicamata produced 148,600 tonnes of copper in the first nine months of 2026, down 12.4% from a year earlier",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F9",
+     "claim": "Le site de Radomiro Tomic fournit plus de 45 % du minerai traité au concentrateur de Chuquicamata.",
+     "quote": "Radomiro Tomic already supplies more than 45% of the ore processed at Chuquicamata’s concentrator",
+     "article_id": "A93bdfd2a9b",
+     "entities": [
+      "Radomiro Tomic",
+      "Chuquicamata"
+     ],
+     "site_id": null,
+     "country_iso": "152",
+     "numbers": [
+      "45"
+     ],
+     "evidence": [
+      {
+       "article_id": "A93bdfd2a9b",
+       "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Radomiro Tomic already supplies more than 45% of the ore processed at Chuquicamata’s concentrator",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-152-chuquicamata",
+    "passed": false,
+    "issues": [
+     "F6 is based on a single source presented as confirmed fact.",
+     "F8 is based on a single source presented as confirmed fact.",
+     "F9 is based on a single source presented as confirmed fact.",
+     "C1 rejeté : opérande non sourcé : 12",
+     "C2 rejeté : opérande non sourcé : 12"
+    ],
+    "ungrounded_numbers": [
+     "0.86",
+     "3.7"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-19T11:01:19.464080Z"
+   }
+  },
+  {
+   "event": {
+    "id": "E-124-alexandria-mine",
+    "commodity": "copper",
+    "title": "Le site historique d'Alexandria a produit de petites quantités de cuivre.",
+    "date": "2026-12-17",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F21",
+     "F22"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-124-alexandria-mine",
+    "title": "Le site historique d'Alexandria a produit de petites quantités de cuivre.",
+    "bullets": [
+     "Le site historique d'Alexandria a produit de petites quantités de cuivre. [F21]",
+     "Copper Quest a commencé le forage du projet Rip Cuivre-Molybdène en mai 2026. [F22]"
+    ]
+   },
+   "brief": true,
+   "analysis": null,
+   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F21",
+     "claim": "Le site historique d'Alexandria a produit de petites quantités de cuivre.",
+     "quote": "along with smaller quantities of lead, zinc, copper, and bismuth from 6t mined in the late 1970s",
+     "article_id": "A7b508682d7",
+     "entities": [
+      "Alexandria Mine"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "6",
+      "1970"
+     ],
+     "evidence": [
+      {
+       "article_id": "A7b508682d7",
+       "url": "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "along with smaller quantities of lead, zinc, copper, and bismuth from 6t mined in the late 1970s",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F22",
+     "claim": "Copper Quest a commencé le forage du projet Rip Cuivre-Molybdène en mai 2026.",
+     "quote": "In May 2026, Copper Quest commenced drilling at the Rip Copper-Molybdenum Project in the Stikine region of British Columbia",
+     "article_id": "A7b508682d7",
+     "entities": [
+      "Rip Copper-Molybdenum Project"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "2026"
+     ],
+     "evidence": [
+      {
+       "article_id": "A7b508682d7",
+       "url": "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "In May 2026, Copper Quest commenced drilling at the Rip Copper-Molybdenum Project in the Stikine region of British Columbia",
        "match_score": 100.0
       }
      ],
