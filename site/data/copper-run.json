@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-19T10:47:54+00:00",
+ "updated": "2026-12-20T10:52:08+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 7
+   "out": 6
   },
   {
    "agent": "extracteur",
-   "out": 27
+   "out": 22
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 23,
-   "rejetes": 4
+   "source_unique": 21,
+   "rejetes": 1
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 6,
+   "evenements": 5,
    "analyses": 5,
-   "breves": 1
+   "breves": 0
   },
   {
    "agent": "controleur",
@@ -28,32 +28,14 @@
   }
  ],
  "llm_calls": {
-  "groq": 40
+  "groq": 37
  },
  "rejected": [
   {
-   "id": "F1",
-   "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
-   "claim": "Copper Fox a présenté un plan de développement de 478 M$ pour le projet de cuivre Van Dyke en Arizona.",
-   "reason": "citation introuvable dans la source (score 87)"
-  },
-  {
-   "id": "F7",
-   "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
-   "claim": "La mine souterraine de Chuquicamata fournit actuellement 70 000 tonnes de minerai par jour, bien en dessous de l’objectif de 140 000 tonnes d’ici 2026.",
-   "reason": "chiffres absents de la citation : [140000.0]"
-  },
-  {
    "id": "F10",
    "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
-   "claim": "Codelco prévoit une production de cuivre d’environ 1,2 million de tonnes en 2026 et 2027, avec pour objectif d’atteindre près de 1,3 million de tonnes d’ici quatre ans.",
+   "claim": "Codelco prévoit une production de cuivre d'environ 1,2 million de tonnes en 2026 et 2027, avec un objectif de 1,3 million de tonnes sur quatre ans.",
    "reason": "chiffres absents de la citation : [1.3]"
-  },
-  {
-   "id": "F25",
-   "url": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
-   "claim": "At the Woodjam project a drill hole intersected 266 m grading 0.97 % copper, including higher‑grade intervals up to 3.32 % copper",
-   "reason": "chiffres absents de la citation : [3.32]"
   }
  ]
 }
