@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:52:08+00:00",
+ "updated": "2026-12-21T13:00:45+00:00",
  "offline": false,
  "trace": [
   {
@@ -8,34 +8,34 @@
   },
   {
    "agent": "extracteur",
-   "out": 22
+   "out": 17
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 21,
+   "source_unique": 16,
    "rejetes": 1
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 5,
-   "analyses": 5,
+   "evenements": 4,
+   "analyses": 4,
    "breves": 0
   },
   {
    "agent": "controleur",
-   "analyses_validees": 0
+   "analyses_validees": 1
   }
  ],
  "llm_calls": {
-  "groq": 37
+  "groq": 30
  },
  "rejected": [
   {
-   "id": "F10",
-   "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
-   "claim": "Codelco prévoit une production de cuivre d'environ 1,2 million de tonnes en 2026 et 2027, avec un objectif de 1,3 million de tonnes sur quatre ans.",
-   "reason": "chiffres absents de la citation : [1.3]"
+   "id": "F4",
+   "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+   "claim": "Le projet devrait produire 964 Mlb de cuivre sur 17 ans, avec un pic annuel d'environ 85 Mlb.",
+   "reason": "citation introuvable dans la source (score 94)"
   }
  ]
 }
