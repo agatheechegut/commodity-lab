@@ -1,95 +1,62 @@
 {
- "updated": "2026-12-21T13:00:45+00:00",
+ "updated": "2026-12-22T12:43:27+00:00",
  "events": [
   {
    "brief": false,
    "event": {
-    "id": "E-152-centinela",
+    "id": "E-076-ero-copper",
     "commodity": "copper",
-    "title": "Expansion du dépôt de cuivre Centinela",
-    "date": "2026-12-17",
+    "title": "Arrêt de la mine Tucumã",
+    "date": "2026-12-21",
     "site_id": null,
-    "country_iso": "152",
+    "country_iso": "076",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F8",
-     "F9",
-     "F10",
-     "F11",
-     "F12"
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-152-centinela",
-    "title": "Expansion du dépôt de cuivre Centinela",
+    "event_id": "E-076-ero-copper",
+    "title": "Arrêt de la mine Tucumã",
     "bullets": [
-     "Selon northernminer.com, Antofagasta aurait commencé les essais du deuxième concentrateur de son expansion du dépôt de cuivre Centinela [F8]",
-     "Selon northernminer.com, l'expansion du dépôt Centinela représenterait un investissement de 4,4 milliards de dollars [F9]",
-     "Selon northernminer.com, les travaux de construction seraient achevés à 91 % fin novembre [F10]",
-     "Selon northernminer.com, le démarrage du nouveau concentrateur serait prévu pour 2027 [F11]",
-     "Selon northernminer.com, le dépôt de cuivre Centinela se situerait dans le nord du Chili [F12]"
+     "La mine Tucumã a été arrêtée après que des inspecteurs ont relevé un pH anormalement bas dans un ruisseau. [F1]",
+     "Avant l’arrêt, la mine avait produit environ 31 500 tonnes de cuivre en concentré. [F2]",
+     "TD Securities estime que chaque semaine d’arrêt coûte à l’entreprise environ 6 millions de dollars d’EBITDA. [F3]",
+     "Les analystes craignent que la suspension du site puisse se prolonger jusqu’en 2027. [F4]",
+     "Un arrêt jusqu’à la fin de l’année ferait baisser l’EBITDA ajusté du quatrième trimestre à environ 129 millions de dollars. [F5]"
     ]
    },
-   "analysis": {
-    "event_id": "E-152-centinela",
-    "sections": [
-     {
-      "key": "quoi",
-      "title": "Quoi",
-      "text": "Antofagasta a commencé les essais du deuxième concentrateur dans le cadre de son expansion de 4,4 milliards de dollars du dépôt de cuivre Centinela, situé dans le nord du Chili [F8][F9][F12]."
-     },
-     {
-      "key": "ampleur",
-      "title": "Ampleur",
-      "text": "Le Chili représente 23,04 % de la production minière mondiale de cuivre en 2025 (5 300 kt) [D14][D13] et 5,86 % de la production raffinée mondiale [D15]. Le dépôt Centinela fait donc partie d’un pays qui contribue à près d’un quart de l’offre minière globale."
-     },
-     {
-      "key": "duree",
-      "title": "Durée",
-      "text": "Les travaux de construction étaient achevés à 91 % fin novembre 2023 [F10] et le démarrage du nouveau concentrateur est prévu pour 2027 [F11], ce qui place l’impact sur le moyen terme (3‑4 ans)."
-     },
-     {
-      "key": "substitution",
-      "title": "Substitution",
-      "text": "Hypothèse : les stocks mondiaux de cuivre (réserves de 980 000 kt) [D3] et la production des autres mines chiliennes pourraient absorber partiellement l’offre supplémentaire du concentrateur, mais aucune donnée ne confirme que les besoins seront entièrement couverts sans recours à d’autres sources ou routes logistiques."
-     },
-     {
-      "key": "prix_risque",
-      "title": "Prix / Risque",
-      "text": "Hypothèse : l’ajout de capacité de concentration pourrait exercer une pression baissière modérée sur les cours du cuivre, en particulier sur le spread concentrateur‑cuivre raffiné, mais l’effet dépendra de la demande réelle en 2027. Les acteurs exposés sont les producteurs de concentré, les fondeurs et les traders. Il convient de surveiller le prix LME du cuivre, les spreads entre concentré et métal raffiné, ainsi que les niveaux d’inventaire LME, qui reflètent l’équilibre offre‑demande global (production minière 23 000 kt en 2025 [D1]; production raffinée 29 000 kt en 2025 [D2])."
-     }
-    ],
-    "impact_direction": "neutre",
-    "horizon": "moyen terme",
-    "confidence": 0.6
-   },
-   "analysis_withheld_reason": null,
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 31.5, 31.5, 31.5\n- Utilisation de sources non fournies (D1, D11, D3, D13, D19) et du placeholder {C1} sans justification dans le texte\n- Calcul de la part de la production mondiale et de la contribution canadienne de la mine Tucumã non étayé par les faits cités\n- Affirmation que le coût hebdomadaire de 6 M$ d’EBITDA crée une pression financière et incite les investisseurs à réévaluer le prix du cuivre présentée comme un fait alors qu’il s’agit d’une extrapolation non marquée comme hypothèse\n- C1 rejeté : opérande non sourcé : 31.5",
    "computed": [],
    "facts": [
     {
-     "id": "F8",
-     "claim": "Antofagasta a commencé les essais du deuxième concentrateur de son expansion du dépôt de cuivre Centinela",
-     "quote": "has begun testing the second concentrator at its $4.4-billion (C$6.4-billion) expansion of its Centinela copper mine",
-     "article_id": "A678116bb7d",
+     "id": "F1",
+     "claim": "Le mine Tucumã a été arrêtée après que des inspecteurs ont relevé un pH anormalement bas dans un ruisseau.",
+     "quote": "recorded an unusually low pH reading in a creek north of the property",
+     "article_id": "A76c974f668",
      "entities": [
-      "Antofagasta",
-      "Centinela"
+      "Ero Copper",
+      "Tucumã mine",
+      "Pará",
+      "Brésil"
      ],
      "site_id": null,
-     "country_iso": "152",
-     "numbers": [
-      "4.4",
-      "6.4"
-     ],
+     "country_iso": "076",
+     "numbers": [],
      "evidence": [
       {
-       "article_id": "A678116bb7d",
-       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
+       "article_id": "A76c974f668",
+       "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "has begun testing the second concentrator at its $4.4-billion (C$6.4-billion) expansion of its Centinela copper mine",
+       "quote": "recorded an unusually low pH reading in a creek north of the property",
        "match_score": 100.0
       }
      ],
@@ -97,26 +64,27 @@
      "reject_reason": null
     },
     {
-     "id": "F9",
-     "claim": "L'expansion du dépôt Centinela représente un investissement de 4,4 milliards de dollars",
-     "quote": "its $4.4-billion (C$6.4-billion) expansion of its Centinela copper mine",
-     "article_id": "A678116bb7d",
+     "id": "F2",
+     "claim": "Avant l’arrêt, la mine Tucumã avait produit environ 31 500 tonnes de cuivre en concentré.",
+     "quote": "produced about 31,500 tonnes of copper in concentrate this year",
+     "article_id": "A76c974f668",
      "entities": [
-      "Centinela"
+      "Ero Copper",
+      "Tucumã mine",
+      "Brésil"
      ],
      "site_id": null,
-     "country_iso": "152",
+     "country_iso": "076",
      "numbers": [
-      "4.4",
-      "6.4"
+      "31500"
      ],
      "evidence": [
       {
-       "article_id": "A678116bb7d",
-       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
+       "article_id": "A76c974f668",
+       "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "its $4.4-billion (C$6.4-billion) expansion of its Centinela copper mine",
+       "quote": "produced about 31,500 tonnes of copper in concentrate this year",
        "match_score": 100.0
       }
      ],
@@ -124,23 +92,27 @@
      "reject_reason": null
     },
     {
-     "id": "F10",
-     "claim": "Les travaux de construction étaient achevés à 91 % fin novembre",
-     "quote": "construction was about 91% complete at the end of November",
-     "article_id": "A678116bb7d",
-     "entities": [],
+     "id": "F3",
+     "claim": "TD Securities estime que chaque semaine d’arrêt coûte à l’entreprise environ 6 millions de dollars d’EBITDA.",
+     "quote": "TD Securities estimates each week of downtime costs the company about $6 million (C$8.7 million) in earnings before interest, taxes, depreciation and amortization (EBITDA)",
+     "article_id": "A76c974f668",
+     "entities": [
+      "Ero Copper",
+      "TD Securities"
+     ],
      "site_id": null,
-     "country_iso": "152",
+     "country_iso": "076",
      "numbers": [
-      "91"
+      "6",
+      "8.7"
      ],
      "evidence": [
       {
-       "article_id": "A678116bb7d",
-       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
+       "article_id": "A76c974f668",
+       "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "construction was about 91% complete at the end of November",
+       "quote": "TD Securities estimates each week of downtime costs the company about $6 million (C$8.7 million) in earnings before interest, taxes, depreciation and amortization (EBITDA)",
        "match_score": 100.0
       }
      ],
@@ -148,23 +120,26 @@
      "reject_reason": null
     },
     {
-     "id": "F11",
-     "claim": "Le démarrage du nouveau concentrateur est prévu pour 2027",
-     "quote": "with start-up planned for 2027",
-     "article_id": "A678116bb7d",
-     "entities": [],
+     "id": "F4",
+     "claim": "Les analystes craignent que la suspension du site puisse se prolonger jusqu’en 2027.",
+     "quote": "potential for the suspension to extend into 2027",
+     "article_id": "A76c974f668",
+     "entities": [
+      "Ero Copper",
+      "Tucumã mine"
+     ],
      "site_id": null,
-     "country_iso": "152",
+     "country_iso": "076",
      "numbers": [
       "2027"
      ],
      "evidence": [
       {
-       "article_id": "A678116bb7d",
-       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
+       "article_id": "A76c974f668",
+       "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "with start-up planned for 2027",
+       "quote": "potential for the suspension to extend into 2027",
        "match_score": 100.0
       }
      ],
@@ -172,23 +147,25 @@
      "reject_reason": null
     },
     {
-     "id": "F12",
-     "claim": "Le dépôt de cuivre Centinela se situe dans le nord du Chili",
-     "quote": "Centinela copper mine in northern Chile",
-     "article_id": "A678116bb7d",
+     "id": "F5",
+     "claim": "Un arrêt jusqu’à la fin de l’année ferait baisser l’EBITDA ajusté du quatrième trimestre à environ 129 millions de dollars.",
+     "quote": "reduce Ero’s fourth-quarter adjusted EBITDA to about $129 million",
+     "article_id": "A76c974f668",
      "entities": [
-      "Centinela"
+      "Ero Copper"
      ],
      "site_id": null,
-     "country_iso": "152",
-     "numbers": [],
+     "country_iso": "076",
+     "numbers": [
+      "129"
+     ],
      "evidence": [
       {
-       "article_id": "A678116bb7d",
-       "url": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
+       "article_id": "A76c974f668",
+       "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Centinela copper mine in northern Chile",
+       "quote": "reduce Ero’s fourth-quarter adjusted EBITDA to about $129 million",
        "match_score": 100.0
       }
      ],
@@ -197,57 +174,270 @@
     }
    ],
    "control": {
-    "event_id": "E-152-centinela",
-    "passed": true,
-    "issues": [],
-    "ungrounded_numbers": [],
+    "event_id": "E-076-ero-copper",
+    "passed": false,
+    "issues": [
+     "Utilisation de sources non fournies (D1, D11, D3, D13, D19) et du placeholder {C1} sans justification dans le texte",
+     "Calcul de la part de la production mondiale et de la contribution canadienne de la mine Tucumã non étayé par les faits cités",
+     "Affirmation que le coût hebdomadaire de 6 M$ d’EBITDA crée une pression financière et incite les investisseurs à réévaluer le prix du cuivre présentée comme un fait alors qu’il s’agit d’une extrapolation non marquée comme hypothèse",
+     "C1 rejeté : opérande non sourcé : 31.5"
+    ],
+    "ungrounded_numbers": [
+     "31.5",
+     "31.5",
+     "31.5"
+    ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-21T13:04:09.966708Z"
+    "checked_at": "2026-12-22T12:46:51.316815Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-152-los-bronces",
+    "id": "E-840-copper-fox-metals",
     "commodity": "copper",
-    "title": "Suspension temporaire de la mine Los Bronces",
+    "title": "Plan de développement du projet Van Dyke",
+    "date": "2026-12-18",
+    "site_id": null,
+    "country_iso": "840",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F11",
+     "F12",
+     "F13",
+     "F14",
+     "F15"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-840-copper-fox-metals",
+    "title": "Plan de développement du projet Van Dyke",
+    "bullets": [
+     "Copper Fox Metals a présenté un plan de développement de 478 M$ (689 M$ C$) pour le projet Van Dyke en Arizona. [F11]",
+     "L’évaluation économique préliminaire indique une valeur actuelle nette après impôt de 912,6 M$ avec un taux d’actualisation de 7,5 %. [F12]",
+     "Le taux de rendement interne après impôt est estimé à 33 %, en baisse par rapport à environ 43 % précédemment, sous une hypothèse de prix du cuivre de 5 $ / lb. [F13]",
+     "Le coût de production soutenu tout compris est estimé à 1,60 $ par livre de cuivre. [F14]",
+     "Le projet prévoit de produire 964 Mlb de cuivre sur 17 ans, avec un pic annuel d’environ 85 Mlb. [F15]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 3.9, 38.6, 3.9\n- F11 is presented as a confirmed fact despite being sourced from a single source only\n- F12 is presented as a confirmed fact despite being sourced from a single source only\n- F13 is presented as a confirmed fact despite being sourced from a single source only\n- F14 is presented as a confirmed fact despite being sourced from a single source only\n- F15 is presented as a confirmed fact despite being sourced from a single source only\n- The calculations for {C1}, {C2}, and {C3} are not provided, so the corresponding quantitative assertions are unsupported\n- The claim that the project’s annual peak (≈ 38.6 kt) could be absorbed by existing U.S. mining capacity is an unsupported extrapolation\n- C1 rejeté : opérande non sourcé : 8.5e+07\n- C2 rejeté : expression non autorisée\n- C3 rejeté : opérande non sourcé : 9.64e+08",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F11",
+     "claim": "Copper Fox Metals a présenté un plan de développement de 478 M$ (689 M$ C$) pour le projet Van Dyke en Arizona.",
+     "quote": "$478-million (C$689-million) development plan for its Van Dyke copper project in Arizona",
+     "article_id": "Af5760051ca",
+     "entities": [
+      "Copper Fox Metals",
+      "Van Dyke",
+      "Arizona"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "478",
+      "689"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "$478-million (C$689-million) development plan for its Van Dyke copper project in Arizona",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F12",
+     "claim": "L’évaluation économique préliminaire indique une valeur actuelle nette après impôt de 912,6 M$ avec un taux d’actualisation de 7,5 %.",
+     "quote": "after-tax net present value at $912.6 million using a 7.5% discount rate",
+     "article_id": "Af5760051ca",
+     "entities": [
+      "Copper Fox Metals",
+      "Van Dyke"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "912.6",
+      "7.5"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "after-tax net present value at $912.6 million using a 7.5% discount rate",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F13",
+     "claim": "Le taux de rendement interne après impôt est passé à 33 % contre environ 43 % précédemment, malgré une hypothèse de prix du cuivre de 5 $ / lb.",
+     "quote": "after-tax internal rate of return has declined to 33% from about 43% despite a higher copper price assumption of $5 versus $3.15 per lb",
+     "article_id": "Af5760051ca",
+     "entities": [
+      "Copper Fox Metals"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "33",
+      "43",
+      "5",
+      "3.15"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "after-tax internal rate of return has declined to 33% from about 43% despite a higher copper price assumption of $5 versus $3.15 per lb",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F14",
+     "claim": "Le coût de production soutenu tout compris est estimé à 1,60 $ par livre de cuivre.",
+     "quote": "All-in sustaining costs are estimated at $1.60 per lb",
+     "article_id": "Af5760051ca",
+     "entities": [
+      "Copper Fox Metals"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "1.6"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "All-in sustaining costs are estimated at $1.60 per lb",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F15",
+     "claim": "Le projet prévoit de produire 964 Mlb de cuivre sur 17 ans, avec un pic annuel d’environ 85 Mlb.",
+     "quote": "projects production of 964 million lb. of copper over 17 years, with annual output peaking at about 85 million lb",
+     "article_id": "Af5760051ca",
+     "entities": [
+      "Copper Fox Metals",
+      "Van Dyke"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [
+      "964",
+      "17",
+      "85"
+     ],
+     "evidence": [
+      {
+       "article_id": "Af5760051ca",
+       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "projects production of 964 million lb. of copper over 17 years, with annual output peaking at about 85 million lb",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-840-copper-fox-metals",
+    "passed": false,
+    "issues": [
+     "F11 is presented as a confirmed fact despite being sourced from a single source only",
+     "F12 is presented as a confirmed fact despite being sourced from a single source only",
+     "F13 is presented as a confirmed fact despite being sourced from a single source only",
+     "F14 is presented as a confirmed fact despite being sourced from a single source only",
+     "F15 is presented as a confirmed fact despite being sourced from a single source only",
+     "The calculations for {C1}, {C2}, and {C3} are not provided, so the corresponding quantitative assertions are unsupported",
+     "The claim that the project’s annual peak (≈ 38.6 kt) could be absorbed by existing U.S. mining capacity is an unsupported extrapolation",
+     "C1 rejeté : opérande non sourcé : 8.5e+07",
+     "C2 rejeté : expression non autorisée",
+     "C3 rejeté : opérande non sourcé : 9.64e+08"
+    ],
+    "ungrounded_numbers": [
+     "3.9",
+     "38.6",
+     "3.9"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-22T12:49:12.047936Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-152-anglo-american",
+    "commodity": "copper",
+    "title": "Suspension de la mine Los Bronces au Chili",
     "date": "2026-12-21",
     "site_id": null,
     "country_iso": "152",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F13",
-     "F14",
-     "F15",
      "F16",
-     "F17"
+     "F17",
+     "F18",
+     "F19",
+     "F20"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-152-los-bronces",
-    "title": "Suspension temporaire de la mine Los Bronces",
+    "event_id": "E-152-anglo-american",
+    "title": "Suspension de la mine Los Bronces au Chili",
     "bullets": [
-     "Selon mining-technology.com, Anglo American aurait suspendu les opérations de la mine de cuivre Los Bronces au Chili pour une durée de dix jours. [F13]",
-     "Le régulateur aurait ordonné l’arrêt après le signalement d’une nouvelle fuite de matière du plant de cathode dans une rivière voisine. [F14]",
-     "Le site aurait rencontré des difficultés opérationnelles en raison d’une chute de neige record et d’un accroissement des volumes d’eau provenant de la fonte des neiges. [F15]",
-     "La fermeture imposée de la mine aurait pris effet immédiatement, l’entreprise se conformant pleinement à l’ordre du régulateur. [F16]",
-     "Le groupe aurait indiqué qu’il évaluera l’impact de la suspension temporaire sur la production de cuivre et les coûts d’exploitation. [F17]"
+     "Selon mining-technology.com, Anglo American aurait suspendu les opérations de la mine de cuivre Los Bronces au Chili pendant 10 jours. [F16]",
+     "Le régulateur aurait ordonné l’arrêt après le signalement d’une nouvelle fuite de matière du plant de cathode dans une rivière voisine, selon mining-technology.com. [F17]",
+     "Le site aurait rencontré des difficultés opérationnelles en raison d’une chute de neige record et d’un volume d’eau accru provenant de la fonte des neiges, selon mining-technology.com. [F18]",
+     "La fermeture imposée de la mine aurait pris effet immédiatement et Anglo American se conformerait pleinement à l’ordre du régulateur, selon mining-technology.com. [F19]",
+     "Anglo American envisagerait d’évaluer l’impact de la suspension temporaire sur la production de cuivre et les coûts d’exploitation, selon mining-technology.com. [F20]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Affirmation sur la part du Chili dans la production mondiale de cuivre (23,04 % en 2025) et le volume de 5 300 kt repose sur les sources D13/D14 qui ne figurent pas parmi les faits fournis, donc non soutenue par les données citées\n- Affirmation sur les réserves mondiales de cuivre (980 000 kt) et les capacités de production des autres grands producteurs repose sur la source D3 qui n’est pas fournie, donc non soutenue\n- La phrase « Aucun goulot d’étranglement logistique majeur n’est identifié pour une interruption de 10 jours » n’est appuyée par aucun fait ou donnée présentée\n- L’assertion que les raffineries disposent de stocks physiques et que les flux logistiques peuvent être réorientés pour compenser la perte temporaire n’est pas soutenue par les faits cités\n- Référence au calcul maximal théorique « {C1}% » sans fournir le calcul ni la donnée C1, ce qui constitue une affirmation non étayée\n- C1 rejeté : expression non autorisée",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Extrapolation présentée comme certaine sur l’impact haussier du prix du cuivre ; devrait être marquée « hypothèse\".\n- Fait provenant d’une source unique présenté comme confirmé sans attribution explicite (ex. «Anglo American a suspendu les opérations…»).",
    "computed": [],
    "facts": [
     {
-     "id": "F13",
+     "id": "F16",
      "claim": "Anglo American a suspendu les opérations de la mine de cuivre Los Bronces au Chili pendant 10 jours.",
      "quote": "Anglo American has suspended operations at Chile’s Los Bronces copper mine for 10 days",
      "article_id": "Ad8942c098e",
      "entities": [
-      "Los Bronces"
+      "Anglo American",
+      "Los Bronces",
+      "Chile"
      ],
      "site_id": null,
      "country_iso": "152",
@@ -268,11 +458,13 @@
      "reject_reason": null
     },
     {
-     "id": "F14",
+     "id": "F17",
      "claim": "Le régulateur a ordonné l’arrêt après le signalement d’une nouvelle fuite de matière du plant de cathode dans une rivière voisine.",
      "quote": "the regulator’s decision follows the company’s report of a further release of material from the operation’s cathode plant into a nearby river",
      "article_id": "Ad8942c098e",
      "entities": [
+      "SMA",
+      "Anglo American",
       "Los Bronces"
      ],
      "site_id": null,
@@ -292,11 +484,12 @@
      "reject_reason": null
     },
     {
-     "id": "F15",
-     "claim": "Le site a rencontré des difficultés opérationnelles à cause d’une chute de neige record et de volumes d’eau accrus provenant de la fonte des neiges.",
+     "id": "F18",
+     "claim": "Le site a rencontré des difficultés opérationnelles à cause d’une chute de neige record et d’un volume d’eau accru provenant de la fonte des neiges.",
      "quote": "According to the mining group, the site has experienced operational difficulties due to record snowfall and increased water volumes from melting snow",
      "article_id": "Ad8942c098e",
      "entities": [
+      "Anglo American",
       "Los Bronces"
      ],
      "site_id": null,
@@ -316,12 +509,13 @@
      "reject_reason": null
     },
     {
-     "id": "F16",
-     "claim": "La fermeture imposée de la mine prend effet immédiatement et l’entreprise se conforme pleinement à l’ordre du régulateur.",
+     "id": "F19",
+     "claim": "La fermeture imposée de la mine prend effet immédiatement et Anglo American se conforme pleinement à l’ordre du régulateur.",
      "quote": "Anglo American said the enforced mine closure takes effect immediately and that it is fully complying with the regulator’s order",
      "article_id": "Ad8942c098e",
      "entities": [
-      "Los Bronces"
+      "Anglo American",
+      "SMA"
      ],
      "site_id": null,
      "country_iso": "152",
@@ -340,12 +534,12 @@
      "reject_reason": null
     },
     {
-     "id": "F17",
-     "claim": "Le groupe évaluera l’impact de la suspension temporaire sur la production de cuivre et les coûts d’exploitation.",
+     "id": "F20",
+     "claim": "Anglo American évaluera l’impact de la suspension temporaire sur la production de cuivre et les coûts d’exploitation.",
      "quote": "The group indicated it will assess the impact of the temporary suspension on copper production and operating costs in due course",
      "article_id": "Ad8942c098e",
      "entities": [
-      "Los Bronces"
+      "Anglo American"
      ],
      "site_id": null,
      "country_iso": "152",
@@ -365,257 +559,153 @@
     }
    ],
    "control": {
-    "event_id": "E-152-los-bronces",
+    "event_id": "E-152-anglo-american",
     "passed": false,
     "issues": [
-     "Affirmation sur la part du Chili dans la production mondiale de cuivre (23,04 % en 2025) et le volume de 5 300 kt repose sur les sources D13/D14 qui ne figurent pas parmi les faits fournis, donc non soutenue par les données citées",
-     "Affirmation sur les réserves mondiales de cuivre (980 000 kt) et les capacités de production des autres grands producteurs repose sur la source D3 qui n’est pas fournie, donc non soutenue",
-     "La phrase « Aucun goulot d’étranglement logistique majeur n’est identifié pour une interruption de 10 jours » n’est appuyée par aucun fait ou donnée présentée",
-     "L’assertion que les raffineries disposent de stocks physiques et que les flux logistiques peuvent être réorientés pour compenser la perte temporaire n’est pas soutenue par les faits cités",
-     "Référence au calcul maximal théorique « {C1}% » sans fournir le calcul ni la donnée C1, ce qui constitue une affirmation non étayée",
-     "C1 rejeté : expression non autorisée"
+     "Extrapolation présentée comme certaine sur l’impact haussier du prix du cuivre ; devrait être marquée « hypothèse\".",
+     "Fait provenant d’une source unique présenté comme confirmé sans attribution explicite (ex. «Anglo American a suspendu les opérations…»)."
     ],
     "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-21T13:06:11.344113Z"
+    "checked_at": "2026-12-22T12:51:11.885383Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-840-copper-fox-metals",
+    "id": "E-reko-diq",
     "commodity": "copper",
-    "title": "Projet Van Dyke de Copper Fox Metals",
-    "date": "2026-12-18",
-    "site_id": null,
-    "country_iso": "840",
-    "lat": null,
-    "lon": null,
+    "title": "Suspension et coûts du projet Reko Diq",
+    "date": "2026-12-21",
+    "site_id": "reko-diq",
+    "country_iso": "586",
+    "lat": 29.08,
+    "lon": 62.05,
     "fact_ids": [
-     "F1",
-     "F2",
-     "F3",
-     "F5"
+     "F7",
+     "F8",
+     "F9",
+     "F10"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-840-copper-fox-metals",
-    "title": "Projet Van Dyke de Copper Fox Metals",
+    "event_id": "E-reko-diq",
+    "title": "Suspension et coûts du projet Reko Diq",
     "bullets": [
-     "Copper Fox Metals prévoit, selon northernminer.com, un plan de développement de 478 M$ pour le projet Van Dyke en Arizona [F1]",
-     "La valeur actuelle nette après impôt du projet est estimée, selon northernminer.com, à 912,6 M$ avec un taux d'actualisation de 7,5 % [F2]",
-     "Les coûts de production soutenus sont évalués, selon northernminer.com, à 1,60 $ par livre de cuivre [F3]",
-     "Le taux de rendement interne après impôt a baissé, selon northernminer.com, à 33 % contre 43 % malgré une hypothèse de prix du cuivre de 5 $ par livre [F5]"
+     "Selon northernminer.com, toutes les opérations du projet Reko Diq sont suspendues suite à l'attaque. [F7]",
+     "Le coût estimé des deux phases de développement du projet était compris entre 8,9 et 9,6 milliards de dollars, hors frais financiers, selon northernminer.com. [F8]",
+     "Le gouvernement du Baloutchistan détient 25 % du projet Reko Diq, dont 10 % d'intérêt gratuit, d'après northernminer.com. [F9]",
+     "Barrick a prolongé son examen du projet jusqu'à mi‑2027 et signale d’éventuelles augmentations de coûts et retards, selon northernminer.com. [F10]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Assertion that the United States represents 4.35 % of global copper mine production in 2025 is not supported by any provided fact (no source D5 is given).\n- Reference to calculation {C1} showing the current US share is unsupported; the calculation and its source are not provided.\n- C1 rejeté : expression non autorisée",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - F7 is based on a single source but presented as a confirmed fact\n- F8 is based on a single source but presented as a confirmed fact\n- F9 is based on a single source but presented as a confirmed fact\n- F10 is based on a single source but presented as a confirmed fact\n- The claim that the suspension could last about two years is an extrapolation presented as certain; it should be marked as a hypothesis",
    "computed": [],
    "facts": [
-    {
-     "id": "F1",
-     "claim": "Copper Fox Metals prévoit un plan de développement de 478 M$ pour le projet Van Dyke en Arizona.",
-     "quote": "Copper Fox Metals (TSXV: CUU; US-OTC: CPFXF) has outlined a $478-million (C$689-million) development plan for its Van Dyke copper project in Arizona",
-     "article_id": "Af5760051ca",
-     "entities": [
-      "Copper Fox Metals",
-      "Van Dyke",
-      "Arizona"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [
-      "478",
-      "689"
-     ],
-     "evidence": [
-      {
-       "article_id": "Af5760051ca",
-       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Copper Fox Metals (TSXV: CUU; US-OTC: CPFXF) has outlined a $478-million (C$689-million) development plan for its Van Dyke copper project in Arizona",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F2",
-     "claim": "La valeur actuelle nette après impôt du projet est estimée à 912,6 M$ avec un taux d'actualisation de 7,5 %.",
-     "quote": "The project’s after-tax net present value at $912.6 million using a 7.5% discount rate.",
-     "article_id": "Af5760051ca",
-     "entities": [
-      "Copper Fox Metals",
-      "Van Dyke"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [
-      "912.6",
-      "7.5"
-     ],
-     "evidence": [
-      {
-       "article_id": "Af5760051ca",
-       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The project’s after-tax net present value at $912.6 million using a 7.5% discount rate.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F3",
-     "claim": "Les coûts de production soutenus sont évalués à 1,60 $ par livre de cuivre.",
-     "quote": "All-in sustaining costs are estimated at $1.60 per lb.",
-     "article_id": "Af5760051ca",
-     "entities": [
-      "Copper Fox Metals"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [
-      "1.6"
-     ],
-     "evidence": [
-      {
-       "article_id": "Af5760051ca",
-       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "All-in sustaining costs are estimated at $1.60 per lb.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F5",
-     "claim": "Le taux de rendement interne après impôt a baissé à 33 % contre 43 % malgré une hypothèse de prix du cuivre de 5 $ par livre.",
-     "quote": "The internal rate of return has declined to 33% from about 43% despite a higher copper price assumption of $5 versus $3.15 per lb.",
-     "article_id": "Af5760051ca",
-     "entities": [
-      "Copper Fox Metals"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [
-      "33",
-      "43",
-      "5",
-      "3.15"
-     ],
-     "evidence": [
-      {
-       "article_id": "Af5760051ca",
-       "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The internal rate of return has declined to 33% from about 43% despite a higher copper price assumption of $5 versus $3.15 per lb.",
-       "match_score": 98.46153846153847
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-840-copper-fox-metals",
-    "passed": false,
-    "issues": [
-     "Assertion that the United States represents 4.35 % of global copper mine production in 2025 is not supported by any provided fact (no source D5 is given).",
-     "Reference to calculation {C1} showing the current US share is unsupported; the calculation and its source are not provided.",
-     "C1 rejeté : expression non autorisée"
-    ],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-21T13:08:30.365222Z"
-   }
-  },
-  {
-   "brief": false,
-   "event": {
-    "id": "E-152-codelco",
-    "commodity": "copper",
-    "title": "Codelco prévoit extension et retard souterrain",
-    "date": "2026-12-17",
-    "site_id": null,
-    "country_iso": "152",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F6",
-     "F7"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-152-codelco",
-    "title": "Codelco prévoit extension et retard souterrain",
-    "bullets": [
-     "Selon northernminer.com, Codelco envisagerait d'étendre l'exploitation à ciel ouvert du puits de Chuquicamata jusqu'en 2038, soit neuf années supplémentaires. [F6]",
-     "Selon northernminer.com, le démarrage plus lent que prévu de la mine souterraine de cuivre de Codelco laisserait le concentrateur en manque de minerai. [F7]",
-     "Selon northernminer.com, ces informations proviennent de sources uniques. [F6] [F7]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - L'extension de Chuquicamata affecte la période 2029‑2038, soit un horizon moyen de neuf ans [F6] – la période 2029‑2038 n’est pas mentionnée dans les faits et constitue une extrapolation non justifiée.\n- Le retard de la mine souterraine a un impact à court terme, limité à la phase de ramp‑up actuelle – l’étendue temporelle de l’impact n’est pas soutenue par les faits et est présentée comme certaine.\n- C1 rejeté : expression non autorisée",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F6",
-     "claim": "Codelco envisage d'étendre l'exploitation à ciel ouvert du puits de Chuquicamata jusqu'en 2038, soit neuf années supplémentaires.",
-     "quote": "Chile’s state-owned Codelco is considering extending open-pit mining at Chuquicamata by nine years to 2038",
-     "article_id": "A93bdfd2a9b",
-     "entities": [
-      "Codelco",
-      "Chuquicamata"
-     ],
-     "site_id": null,
-     "country_iso": "152",
-     "numbers": [
-      "2038"
-     ],
-     "evidence": [
-      {
-       "article_id": "A93bdfd2a9b",
-       "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Chile’s state-owned Codelco is considering extending open-pit mining at Chuquicamata by nine years to 2038",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
     {
      "id": "F7",
-     "claim": "Le démarrage plus lent que prévu de la mine souterraine de cuivre de Codelco laisse le concentrateur en manque de minerai.",
-     "quote": "a slower-than-expected ramp-up of its underground copper mine leaves the concentrator short of ore",
-     "article_id": "A93bdfd2a9b",
+     "claim": "Toutes les opérations du projet Reko Diq sont suspendues suite à l'attaque.",
+     "quote": "All operations at the project remain suspended following the attack",
+     "article_id": "A72dcd28a9a",
      "entities": [
-      "Codelco"
+      "Reko Diq"
      ],
-     "site_id": null,
-     "country_iso": "152",
+     "site_id": "reko-diq",
+     "country_iso": "586",
      "numbers": [],
      "evidence": [
       {
-       "article_id": "A93bdfd2a9b",
-       "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
+       "article_id": "A72dcd28a9a",
+       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "a slower-than-expected ramp-up of its underground copper mine leaves the concentrator short of ore",
+       "quote": "All operations at the project remain suspended following the attack",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F8",
+     "claim": "Le coût estimé des deux phases de développement du projet était de 8,9 à 9,6 milliards de dollars, hors frais financiers.",
+     "quote": "two development stages were previously estimated to cost $8.9 billion to $9.6 billion (C$12.8 billion to C$13.8 billion), excluding financing costs.",
+     "article_id": "A72dcd28a9a",
+     "entities": [
+      "Reko Diq"
+     ],
+     "site_id": "reko-diq",
+     "country_iso": "586",
+     "numbers": [
+      "8.9",
+      "9.6",
+      "12.8",
+      "13.8"
+     ],
+     "evidence": [
+      {
+       "article_id": "A72dcd28a9a",
+       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "two development stages were previously estimated to cost $8.9 billion to $9.6 billion (C$12.8 billion to C$13.8 billion), excluding financing costs.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F9",
+     "claim": "Le gouvernement du Baloutchistan détient 25 % du projet Reko Diq, dont 10 % d'intérêt gratuit.",
+     "quote": "The Balochistan government holds 25%, including a 10% free-carried interest",
+     "article_id": "A72dcd28a9a",
+     "entities": [
+      "Balochistan government",
+      "Reko Diq"
+     ],
+     "site_id": "reko-diq",
+     "country_iso": "586",
+     "numbers": [
+      "25",
+      "10"
+     ],
+     "evidence": [
+      {
+       "article_id": "A72dcd28a9a",
+       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "The Balochistan government holds 25%, including a 10% free-carried interest",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F10",
+     "claim": "Barrick a prolongé son examen du projet jusqu'à mi‑2027 et signale d’éventuelles augmentations de coûts et retards.",
+     "quote": "Barrick said it would extend its review until mid-2027 and warned of potentially significant cost increases and delays",
+     "article_id": "A72dcd28a9a",
+     "entities": [
+      "Barrick Mining",
+      "Reko Diq"
+     ],
+     "site_id": "reko-diq",
+     "country_iso": "586",
+     "numbers": [
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "A72dcd28a9a",
+       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Barrick said it would extend its review until mid-2027 and warned of potentially significant cost increases and delays",
        "match_score": 100.0
       }
      ],
@@ -624,17 +714,19 @@
     }
    ],
    "control": {
-    "event_id": "E-152-codelco",
+    "event_id": "E-reko-diq",
     "passed": false,
     "issues": [
-     "L'extension de Chuquicamata affecte la période 2029‑2038, soit un horizon moyen de neuf ans [F6] – la période 2029‑2038 n’est pas mentionnée dans les faits et constitue une extrapolation non justifiée.",
-     "Le retard de la mine souterraine a un impact à court terme, limité à la phase de ramp‑up actuelle – l’étendue temporelle de l’impact n’est pas soutenue par les faits et est présentée comme certaine.",
-     "C1 rejeté : expression non autorisée"
+     "F7 is based on a single source but presented as a confirmed fact",
+     "F8 is based on a single source but presented as a confirmed fact",
+     "F9 is based on a single source but presented as a confirmed fact",
+     "F10 is based on a single source but presented as a confirmed fact",
+     "The claim that the suspension could last about two years is an extrapolation presented as certain; it should be marked as a hypothesis"
     ],
     "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-21T13:10:30.229852Z"
+    "checked_at": "2026-12-22T12:53:11.573545Z"
    }
   }
  ]

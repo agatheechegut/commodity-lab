@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-21T13:00:45+00:00",
+ "updated": "2026-12-22T12:43:27+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 6
+   "out": 5
   },
   {
    "agent": "extracteur",
-   "out": 17
+   "out": 20
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 16,
+   "source_unique": 19,
    "rejetes": 1
   },
   {
@@ -24,7 +24,7 @@
   },
   {
    "agent": "controleur",
-   "analyses_validees": 1
+   "analyses_validees": 0
   }
  ],
  "llm_calls": {
@@ -32,10 +32,10 @@
  },
  "rejected": [
   {
-   "id": "F4",
-   "url": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
-   "claim": "Le projet devrait produire 964 Mlb de cuivre sur 17 ans, avec un pic annuel d'environ 85 Mlb.",
-   "reason": "citation introuvable dans la source (score 94)"
+   "id": "F6",
+   "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
+   "claim": "Barrick Mining a invoqué la clause de force majeure pour le projet Reko Diq au Pakistan.",
+   "reason": "citation introuvable dans la source (score 91)"
   }
  ]
 }
