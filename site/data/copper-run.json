@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T12:43:27+00:00",
+ "updated": "2026-12-23T12:21:04+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 5
+   "out": 4
   },
   {
    "agent": "extracteur",
@@ -13,8 +13,8 @@
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 19,
-   "rejetes": 1
+   "source_unique": 15,
+   "rejetes": 5
   },
   {
    "agent": "resumeur+analyste",
@@ -28,14 +28,38 @@
   }
  ],
  "llm_calls": {
-  "groq": 30
+  "groq": 28
  },
  "rejected": [
   {
-   "id": "F6",
-   "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
-   "claim": "Barrick Mining a invoqué la clause de force majeure pour le projet Reko Diq au Pakistan.",
-   "reason": "citation introuvable dans la source (score 91)"
+   "id": "F5",
+   "url": "https://www.northernminer.com/news/rio-tinto-doubles-mcewen-copper-stake-for-228m/1003903798/",
+   "claim": "Los Azules a obtenu l’approbation environnementale en décembre 2024 et le statut de projet stratégique de l’Union européenne ce mois‑ci",
+   "reason": "citation introuvable dans la source (score 75)"
+  },
+  {
+   "id": "F7",
+   "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
+   "claim": "Environmental inspectors recorded an unusually low pH reading in a creek north of the property",
+   "reason": "citation introuvable dans la source (score 83)"
+  },
+  {
+   "id": "F9",
+   "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
+   "claim": "A shutdown through year‑end would reduce Ero’s fourth‑quarter adjusted EBITDA to about $129 million, about 10 % less than forecast",
+   "reason": "citation introuvable dans la source (score 75)"
+  },
+  {
+   "id": "F18",
+   "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
+   "claim": "Le term sheet autorise Lloyds à développer, exploiter le projet et à vendre ses produits pendant plus de 25 ans.",
+   "reason": "chiffres absents de la citation : [25.0]"
+  },
+  {
+   "id": "F19",
+   "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
+   "claim": "La mine de Panguna a été fermée il y a environ 40 ans suite à des protestations locales contre les dommages environnementaux et la répartition des revenus.",
+   "reason": "chiffres absents de la citation : [40.0]"
   }
  ]
 }
