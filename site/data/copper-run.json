@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-23T12:21:04+00:00",
+ "updated": "2026-12-24T12:30:29+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 4
+   "out": 7
   },
   {
    "agent": "extracteur",
-   "out": 20
+   "out": 30
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 15,
-   "rejetes": 5
+   "source_unique": 28,
+   "rejetes": 2
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 4,
-   "analyses": 4,
-   "breves": 0
+   "evenements": 6,
+   "analyses": 5,
+   "breves": 1
   },
   {
    "agent": "controleur",
@@ -28,38 +28,20 @@
   }
  ],
  "llm_calls": {
-  "groq": 28
+  "groq": 38
  },
  "rejected": [
   {
-   "id": "F5",
-   "url": "https://www.northernminer.com/news/rio-tinto-doubles-mcewen-copper-stake-for-228m/1003903798/",
-   "claim": "Los Azules a obtenu l’approbation environnementale en décembre 2024 et le statut de projet stratégique de l’Union européenne ce mois‑ci",
-   "reason": "citation introuvable dans la source (score 75)"
-  },
-  {
-   "id": "F7",
-   "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
-   "claim": "Environmental inspectors recorded an unusually low pH reading in a creek north of the property",
-   "reason": "citation introuvable dans la source (score 83)"
-  },
-  {
-   "id": "F9",
-   "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
-   "claim": "A shutdown through year‑end would reduce Ero’s fourth‑quarter adjusted EBITDA to about $129 million, about 10 % less than forecast",
-   "reason": "citation introuvable dans la source (score 75)"
-  },
-  {
-   "id": "F18",
+   "id": "F22",
    "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
-   "claim": "Le term sheet autorise Lloyds à développer, exploiter le projet et à vendre ses produits pendant plus de 25 ans.",
+   "claim": "Lloyds has the right to develop, operate and sell the mine’s products for over 25 years",
    "reason": "chiffres absents de la citation : [25.0]"
   },
   {
-   "id": "F19",
-   "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
-   "claim": "La mine de Panguna a été fermée il y a environ 40 ans suite à des protestations locales contre les dommages environnementaux et la répartition des revenus.",
-   "reason": "chiffres absents de la citation : [40.0]"
+   "id": "F27",
+   "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/",
+   "claim": "Talisman has the option to repurchase the entire NSR for $5 million in cash within the first 12 months after commercial production starts.",
+   "reason": "chiffres absents de la citation : [12.0]"
   }
  ]
 }

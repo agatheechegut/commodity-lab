@@ -1,236 +1,47 @@
 {
- "updated": "2026-12-23T12:21:04+00:00",
+ "updated": "2026-12-24T12:30:29+00:00",
  "events": [
-  {
-   "brief": false,
-   "event": {
-    "id": "E-reko-diq",
-    "commodity": "copper",
-    "title": "Suspension du projet Reko Diq au Pakistan",
-    "date": "2026-12-21",
-    "site_id": "reko-diq",
-    "country_iso": "586",
-    "lat": 29.08,
-    "lon": 62.05,
-    "fact_ids": [
-     "F11",
-     "F12",
-     "F13",
-     "F14",
-     "F15"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-reko-diq",
-    "title": "Suspension du projet Reko Diq au Pakistan",
-    "bullets": [
-     "Barrick a invoqué la force majeure pour le projet cuivre‑or Reko Diq au Pakistan [F11]",
-     "Toutes les opérations du projet Reko Diq sont suspendues à la suite de l’attaque [F12]",
-     "Le Pakistan compte sur le projet Reko Diq pour accroître ses recettes d’exportation de cuivre [F13]",
-     "Le gouvernement provincial du Baloutchistan mène un audit de sécurité et attend une délégation de Barrick au Pakistan [F14]",
-     "L’action de Barrick a chuté de 6,4 % depuis le jour de l’attaque [F15]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Le texte cite des données provenant de sources [D1] et [D2] qui ne figurent pas parmi les faits ou données fournis (seuls F11‑F15 sont listés). Ces références sont donc non soutenues par les faits/données cités.",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F11",
-     "claim": "Barrick a déclaré le recours à la force majeure pour le projet cuivre-or Reko Diq au Pakistan.",
-     "quote": "Barrick Mining (TSX: ABX; NYSE: B) has invoked force majeure at its Reko Diq copper-gold project in southwestern Pakistan following a deadly militant attack this month.",
-     "article_id": "A72dcd28a9a",
-     "entities": [
-      "Barrick",
-      "Reko Diq",
-      "Pakistan"
-     ],
-     "site_id": "reko-diq",
-     "country_iso": "586",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A72dcd28a9a",
-       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Barrick Mining (TSX: ABX; NYSE: B) has invoked force majeure at its Reko Diq copper-gold project in southwestern Pakistan following a deadly militant attack this month.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F12",
-     "claim": "Toutes les opérations du projet Reko Diq sont suspendues après l’attaque.",
-     "quote": "All operations at the project remain suspended following the attack, and Barrick continues to engage with its joint venture partners and the relevant government authorities,",
-     "article_id": "A72dcd28a9a",
-     "entities": [
-      "Reko Diq",
-      "Barrick"
-     ],
-     "site_id": "reko-diq",
-     "country_iso": "586",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A72dcd28a9a",
-       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "All operations at the project remain suspended following the attack, and Barrick continues to engage with its joint venture partners and the relevant government authorities,",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F13",
-     "claim": "Le Pakistan compte sur le projet Reko Diq pour augmenter ses recettes d’exportation de cuivre.",
-     "quote": "Pakistan is counting on Reko Diq, one of the world’s largest undeveloped copper-gold deposits, to boost export earnings and attract foreign investment.",
-     "article_id": "A72dcd28a9a",
-     "entities": [
-      "Pakistan",
-      "Reko Diq"
-     ],
-     "site_id": "reko-diq",
-     "country_iso": "586",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A72dcd28a9a",
-       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Pakistan is counting on Reko Diq, one of the world’s largest undeveloped copper-gold deposits, to boost export earnings and attract foreign investment.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F14",
-     "claim": "Le gouvernement provincial du Baloutchistan mène un audit de sécurité et attend une délégation de Barrick au Pakistan.",
-     "quote": "the provincial government was conducting a security audit and expected a Barrick delegation to visit Pakistan within days",
-     "article_id": "A72dcd28a9a",
-     "entities": [
-      "Baloutchistan",
-      "Barrick",
-      "Pakistan"
-     ],
-     "site_id": "reko-diq",
-     "country_iso": "586",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A72dcd28a9a",
-       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "the provincial government was conducting a security audit and expected a Barrick delegation to visit Pakistan within days",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F15",
-     "claim": "L’action de Barrick a chuté de 6,4 % depuis le jour de l’attaque.",
-     "quote": "The stock is down 6.4% since the day of the attack.",
-     "article_id": "A72dcd28a9a",
-     "entities": [
-      "Barrick"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "6.4"
-     ],
-     "evidence": [
-      {
-       "article_id": "A72dcd28a9a",
-       "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The stock is down 6.4% since the day of the attack.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-reko-diq",
-    "passed": false,
-    "issues": [
-     "Le texte cite des données provenant de sources [D1] et [D2] qui ne figurent pas parmi les faits ou données fournis (seuls F11‑F15 sont listés). Ces références sont donc non soutenues par les faits/données cités."
-    ],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-23T12:24:09.063630Z"
-   }
-  },
   {
    "brief": false,
    "event": {
     "id": "E-032-rio-tinto",
     "commodity": "copper",
-    "title": "Rio Tinto augmente participation à McEwen Copper",
+    "title": "Rio Tinto renforce sa participation et projets miniers",
     "date": "2026-12-22",
     "site_id": null,
     "country_iso": "032",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F1",
-     "F2",
-     "F3",
-     "F4"
+     "F8",
+     "F9",
+     "F10",
+     "F11",
+     "F12",
+     "F21",
+     "F23",
+     "F24",
+     "F25"
     ],
     "status": "source_unique"
    },
    "summary": {
     "event_id": "E-032-rio-tinto",
-    "title": "Rio Tinto augmente participation à McEwen Copper",
+    "title": "Rio Tinto renforce sa participation et projets miniers",
     "bullets": [
-     "Selon northernminer.com, Rio Tinto détiendrait environ 35 % du capital de McEwen Copper, contre 17 % auparavant [F1]",
-     "Selon northernminer.com, le prix payé par Rio Tinto serait de 38 $ par action, soit une prime de 27 % par rapport au financement d’octobre 2024 [F2]",
-     "Selon northernminer.com, le projet Los Azules prévoirait une production moyenne de 204 800 tonnes de cuivre par an pendant les cinq premières années [F3]",
-     "Selon northernminer.com, Los Azules utiliserait de l’électricité renouvelable et consommerait 74 % moins d’eau que le concassage conventionnel [F4]"
+     "Selon northernminer.com, Rio Tinto détient désormais environ 35 % du capital de McEwen Copper, contre 17 % auparavant. [F8]",
+     "Selon northernminer.com, le prix payé était de 38 $ par action, soit une prime de 27 % par rapport au financement d’octobre 2024. [F9]",
+     "Selon northernminer.com, le projet Los Azules prévoit une production moyenne de 204 800 tonnes de cuivre par an pendant les cinq premières années. [F10]",
+     "Selon northernminer.com, Los Azules utilisera de l’électricité renouvelable et consommera 74 % moins d’eau que le concassage conventionnel, et le projet a obtenu l’approbation environnementale en décembre 2024. [F11] [F12]",
+     "Selon canadianminingjournal.com, les ressources indiquées et inférées de Panguna contiennent 5,3 million de tonnes de cuivre, les accords définitifs sont attendus en 2027, la mine a été fermée il y a environ 40 ans après des protestations, et elle se situe à Bougainville, région autonome de Papouasie‑Nouvelle‑Guinée cherchant l’indépendance. [F21] [F23] [F24] [F25]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.5\n- Les parts de production de Los Azules (0,89 % de la production minière mondiale prévue pour 2025 et 0,71 % de la production raffinée mondiale prévue pour 2025) ne sont pas étayées par les faits fournis ; les sources D1 et D2 ne sont pas présentées parmi les faits cités\n- L’affirmation selon laquelle l’ajout d’une production équivalente à moins de 1 % de l’offre mondiale exercerait une pression baissière modérée de 0,5‑1 % sur le LME à moyen terme constitue une extrapolation présentée comme certaine et devrait être marquée comme hypothèse\n- Les faits provenant d’une source unique (F1, F2, F3, F4) sont présentés comme des faits confirmés sans mention de leur caractère mono‑source",
-   "computed": [
-    {
-     "id": "C1",
-     "label": "Part de la production de Los Azules dans la production minière mondiale 2025",
-     "value": 0.89,
-     "unit": "%",
-     "source_url": "",
-     "source_label": "Calcul (code)",
-     "formula": "(204800)/(23000*1000)*100"
-    },
-    {
-     "id": "C2",
-     "label": "Part de la production de Los Azules dans la production raffinée mondiale 2025",
-     "value": 0.71,
-     "unit": "%",
-     "source_url": "",
-     "source_label": "Calcul (code)",
-     "formula": "(204800)/(29000*1000)*100"
-    }
-   ],
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Assertion about Los Azules production share of global copper ({C1}%) is unsupported by the cited facts (no source D1 provided)\n- Assertion about Panguna resources share of global copper reserves ({C2}%) is unsupported by the cited facts (no source D3 provided)\n- Statement that Los Azules deliveries can be partially compensated by existing stocks and other mines, and that no direct replacement is needed as long as production stays below 1 % of total, is presented as certain but is an extrapolation not marked as hypothesis\n- C1 rejeté : opérande non sourcé : 2.3e+07\n- C2 rejeté : opérande non sourcé : 5.3e+06",
+   "computed": [],
    "facts": [
     {
-     "id": "F1",
+     "id": "F8",
      "claim": "Rio Tinto détient désormais environ 35 % du capital de McEwen Copper, contre 17 % auparavant",
      "quote": "The purchase lifts Rio’s interest to about 35% from about 17%",
      "article_id": "A2686e32d08",
@@ -258,8 +69,8 @@
      "reject_reason": null
     },
     {
-     "id": "F2",
-     "claim": "Le prix payé par Rio Tinto était de 38 $ par action, soit une prime de 27 % par rapport au financement d’octobre 2024",
+     "id": "F9",
+     "claim": "Le prix payé était de 38 $ par action, soit une prime de 27 % par rapport au financement d’octobre 2024",
      "quote": "The $38-a-share price represents a 27% premium to McEwen Copper’s October 2024 financing",
      "article_id": "A2686e32d08",
      "entities": [
@@ -287,8 +98,8 @@
      "reject_reason": null
     },
     {
-     "id": "F3",
-     "claim": "Le projet Los Azules prévoit une production moyenne de 204 800 tonnes de cuivre par an pendant les cinq premières années",
+     "id": "F10",
+     "claim": "Le projet Los Azules prévoit une production moyenne de 204 800 tonnes de cuivre par an pendant les cinq premières années",
      "quote": "average annual output of 204,800 tonnes during the first five years",
      "article_id": "A2686e32d08",
      "entities": [
@@ -313,8 +124,8 @@
      "reject_reason": null
     },
     {
-     "id": "F4",
-     "claim": "Los Azules utilisera de l’électricité renouvelable et consommera 74 % moins d’eau que le concassage conventionnel",
+     "id": "F11",
+     "claim": "Los Azules utilisera de l’électricité renouvelable et consommera 74 % moins d’eau que le concassage conventionnel",
      "quote": "The processing plan uses renewable electricity and, according to McEwen, would consume 74% less water than conventional milling",
      "article_id": "A2686e32d08",
      "entities": [
@@ -337,22 +148,709 @@
      ],
      "status": "source_unique",
      "reject_reason": null
+    },
+    {
+     "id": "F12",
+     "claim": "Le projet a obtenu l’approbation environnementale en décembre 2024",
+     "quote": "The project received environmental approval in December 2024",
+     "article_id": "A2686e32d08",
+     "entities": [
+      "Los Azules"
+     ],
+     "site_id": null,
+     "country_iso": "032",
+     "numbers": [
+      "2024"
+     ],
+     "evidence": [
+      {
+       "article_id": "A2686e32d08",
+       "url": "https://www.northernminer.com/news/rio-tinto-doubles-mcewen-copper-stake-for-228m/1003903798/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "The project received environmental approval in December 2024",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F21",
+     "claim": "Panguna’s indicated and inferred resources contain 5.3 million tonnes of copper",
+     "quote": "Former operator Bougainville Copper estimates that Panguna’s indicated and inferred resources contain 5.3 million tonnes of copper and 19.3 million ounces of gold.",
+     "article_id": "Ab807720054",
+     "entities": [
+      "Panguna copper-gold mine",
+      "Bougainville Copper"
+     ],
+     "site_id": null,
+     "country_iso": "598",
+     "numbers": [
+      "5.3",
+      "19.3"
+     ],
+     "evidence": [
+      {
+       "article_id": "Ab807720054",
+       "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "Former operator Bougainville Copper estimates that Panguna’s indicated and inferred resources contain 5.3 million tonnes of copper and 19.3 million ounces of gold.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F23",
+     "claim": "The definitive agreements for the project are expected to be completed in 2027",
+     "quote": "While the term sheet is non-binding, the definitive agreements are set to be completed in 2027.",
+     "article_id": "Ab807720054",
+     "entities": [
+      "Lloyds Panguna Metals",
+      "Panguna copper-gold mine"
+     ],
+     "site_id": null,
+     "country_iso": "598",
+     "numbers": [
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "Ab807720054",
+       "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "While the term sheet is non-binding, the definitive agreements are set to be completed in 2027.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F24",
+     "claim": "The mine was shut down about 40 years ago after protests over environmental damage and revenue distribution",
+     "quote": "almost 40 years after it was shut down due to local protests over environmental damage and revenue distribution",
+     "article_id": "Ab807720054",
+     "entities": [
+      "Panguna copper-gold mine",
+      "Rio Tinto"
+     ],
+     "site_id": null,
+     "country_iso": "598",
+     "numbers": [
+      "40"
+     ],
+     "evidence": [
+      {
+       "article_id": "Ab807720054",
+       "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "almost 40 years after it was shut down due to local protests over environmental damage and revenue distribution",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F25",
+     "claim": "The mine is located in Bougainville, an autonomous region of Papua New Guinea seeking independence",
+     "quote": "The mine is in Bougainville, a current autonomous region within Papua New-Guinea that is seeking independence.",
+     "article_id": "Ab807720054",
+     "entities": [
+      "Bougainville",
+      "Papua New Guinea"
+     ],
+     "site_id": null,
+     "country_iso": "598",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "Ab807720054",
+       "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "The mine is in Bougainville, a current autonomous region within Papua New-Guinea that is seeking independence.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
     }
    ],
    "control": {
     "event_id": "E-032-rio-tinto",
     "passed": false,
     "issues": [
-     "Les parts de production de Los Azules (0,89 % de la production minière mondiale prévue pour 2025 et 0,71 % de la production raffinée mondiale prévue pour 2025) ne sont pas étayées par les faits fournis ; les sources D1 et D2 ne sont pas présentées parmi les faits cités",
-     "L’affirmation selon laquelle l’ajout d’une production équivalente à moins de 1 % de l’offre mondiale exercerait une pression baissière modérée de 0,5‑1 % sur le LME à moyen terme constitue une extrapolation présentée comme certaine et devrait être marquée comme hypothèse",
-     "Les faits provenant d’une source unique (F1, F2, F3, F4) sont présentés comme des faits confirmés sans mention de leur caractère mono‑source"
+     "Assertion about Los Azules production share of global copper ({C1}%) is unsupported by the cited facts (no source D1 provided)",
+     "Assertion about Panguna resources share of global copper reserves ({C2}%) is unsupported by the cited facts (no source D3 provided)",
+     "Statement that Los Azules deliveries can be partially compensated by existing stocks and other mines, and that no direct replacement is needed as long as production stays below 1 % of total, is presented as certain but is an extrapolation not marked as hypothesis",
+     "C1 rejeté : opérande non sourcé : 2.3e+07",
+     "C2 rejeté : opérande non sourcé : 5.3e+06"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-24T12:34:56.504051Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-124-seabridge-gold",
+    "commodity": "copper",
+    "title": "Projet KSM de Seabridge Gold",
+    "date": "2026-12-23",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-124-seabridge-gold",
+    "title": "Projet KSM de Seabridge Gold",
+    "bullets": [
+     "Selon northernminer.com, le projet KSM disposerait d'environ 7,3 milliards de livres de cuivre en réserves probables. [F1]",
+     "Selon northernminer.com, l'EAO aurait indiqué que la construction du KSM aurait substantiellement démarré, réduisant le risque d'expiration du certificat d'évaluation environnementale. [F2]",
+     "Selon northernminer.com, la Colombie‑Britannique aurait accordé au KSM le statut de projet prioritaire, facilitant l'accès à la coordination des permis. [F3]",
+     "Selon northernminer.com, les dépenses de construction du KSM auraient dépassé 700 millions de dollars au 29 juillet. [F4]",
+     "Selon northernminer.com, le certificat autoriserait le traitement de jusqu’à 130 000 tonnes de minerai par jour pendant jusqu’à 52 ans de vie du projet. [F5]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - F1‑F5 are presented as confirmed facts but each relies on a single source (source_unique)\n- Placeholders {C1}, {C2}, {C3} are used without supporting data\n- References to data sources D1 and D10 are not provided\n- The claim that added capacity will exert downward pressure on copper prices is presented as certain but is an extrapolation and should be qualified as a hypothesis\n- The price‑impact conclusion does not follow directly from the cited facts and calculations\n- C1 rejeté : opérande non sourcé : 365\n- C2 rejeté : expression non autorisée\n- C3 rejeté : expression non autorisée",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F1",
+     "claim": "Le projet KSM possède des réserves probables de 7,3 milliards de livres de cuivre",
+     "quote": "7.3 billion lb. of copper and 160 million oz. of silver",
+     "article_id": "A1dbcb65ddf",
+     "entities": [
+      "Seabridge Gold",
+      "KSM",
+      "British Columbia"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "7.3",
+      "160"
+     ],
+     "evidence": [
+      {
+       "article_id": "A1dbcb65ddf",
+       "url": "https://www.northernminer.com/precious-metals/seabridge-regains-ksm-approval-faces-new-challenge/1003903857/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "7.3 billion lb. of copper and 160 million oz. of silver",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F2",
+     "claim": "L’EAO a confirmé que la construction du KSM a substantiellement démarré, retirant le risque d’expiration du certificat d’évaluation environnementale",
+     "quote": "construction of KSM has substantially started, ensuring that the project’s provincial environmental assessment certificate is no longer subject to expiry",
+     "article_id": "A1dbcb65ddf",
+     "entities": [
+      "Environmental Assessment Office",
+      "KSM",
+      "British Columbia"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A1dbcb65ddf",
+       "url": "https://www.northernminer.com/precious-metals/seabridge-regains-ksm-approval-faces-new-challenge/1003903857/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "construction of KSM has substantially started, ensuring that the project’s provincial environmental assessment certificate is no longer subject to expiry",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F3",
+     "claim": "La Colombie‑Britannique a accordé au KSM le statut de projet prioritaire, offrant un meilleur accès à la coordination des permis",
+     "quote": "B.C. has granted KSM priority project status, giving the company access to greater permitting coordination and support",
+     "article_id": "A1dbcb65ddf",
+     "entities": [
+      "British Columbia",
+      "KSM"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A1dbcb65ddf",
+       "url": "https://www.northernminer.com/precious-metals/seabridge-regains-ksm-approval-faces-new-challenge/1003903857/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "B.C. has granted KSM priority project status, giving the company access to greater permitting coordination and support",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F4",
+     "claim": "Les dépenses de construction du KSM ont dépassé 700 millions de dollars au 29 juillet",
+     "quote": "Construction spending at KSM exceeded $700 million as of July 29, the deadline for substantially starting the project",
+     "article_id": "A1dbcb65ddf",
+     "entities": [
+      "Seabridge Gold",
+      "KSM"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "700",
+      "29"
+     ],
+     "evidence": [
+      {
+       "article_id": "A1dbcb65ddf",
+       "url": "https://www.northernminer.com/precious-metals/seabridge-regains-ksm-approval-faces-new-challenge/1003903857/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Construction spending at KSM exceeded $700 million as of July 29, the deadline for substantially starting the project",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F5",
+     "claim": "Le certificat autorise le traitement de jusqu’à 130 000 tonnes de minerai par jour pendant jusqu’à 52 ans de vie du projet",
+     "quote": "allows for processing of up to 130,000 tonnes of ore per day over a mine life of as many as 52 years",
+     "article_id": "A1dbcb65ddf",
+     "entities": [
+      "KSM",
+      "Seabridge Gold"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "130000",
+      "52"
+     ],
+     "evidence": [
+      {
+       "article_id": "A1dbcb65ddf",
+       "url": "https://www.northernminer.com/precious-metals/seabridge-regains-ksm-approval-faces-new-challenge/1003903857/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "allows for processing of up to 130,000 tonnes of ore per day over a mine life of as many as 52 years",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-124-seabridge-gold",
+    "passed": false,
+    "issues": [
+     "F1‑F5 are presented as confirmed facts but each relies on a single source (source_unique)",
+     "Placeholders {C1}, {C2}, {C3} are used without supporting data",
+     "References to data sources D1 and D10 are not provided",
+     "The claim that added capacity will exert downward pressure on copper prices is presented as certain but is an extrapolation and should be qualified as a hypothesis",
+     "The price‑impact conclusion does not follow directly from the cited facts and calculations",
+     "C1 rejeté : opérande non sourcé : 365",
+     "C2 rejeté : expression non autorisée",
+     "C3 rejeté : expression non autorisée"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-24T12:36:57.459524Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-056-copper-price",
+    "commodity": "copper",
+    "title": "Impacts climatiques sur la valeur d'une mine chilienne",
+    "date": "2026-12-23",
+    "site_id": null,
+    "country_iso": "056",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-056-copper-price",
+    "title": "Impacts climatiques sur la valeur d'une mine chilienne",
+    "bullets": [
+     "Selon canadianminingjournal.com, les politiques climatiques pourraient réduire la valeur actuelle nette d'une mine de cuivre chilienne de 24 % à 58 % [F16].",
+     "Selon canadianminingjournal.com, l'étude a utilisé un prix du cuivre à long terme de 4,70 $ la livre [F17].",
+     "Selon canadianminingjournal.com, la rareté de l'eau et la concurrence pour les ressources en eau ont limité le traitement du minerai dans tous les scénarios étudiés [F18].",
+     "Selon canadianminingjournal.com, la Commission du marché financier du Chili a imposé l'adoption du reporting climatique dans les rapports annuels à partir de 2027 [F19].",
+     "Selon canadianminingjournal.com, l'expansion de la désalinisation a ajouté entre 101 millions $ et 122 millions $ à la valeur attendue du projet [F20]."
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - une puce du résumé n'est pas sourcée\n- La part de 23,04 % du Chili dans la production mondiale de cuivre en 2025 n’est pas soutenue par les faits fournis (aucune source D13, D1 ou D14 n’est présentée dans les faits cités).",
+   "computed": [
+    {
+     "id": "C1",
+     "label": "Part du Chili dans la production minière mondiale de cuivre",
+     "value": 23.04,
+     "unit": "%",
+     "source_url": "",
+     "source_label": "Calcul (code)",
+     "formula": "5300/23000*100"
+    },
+    {
+     "id": "C2",
+     "label": "Impact hypothétique d’une réduction de 10 % de la production chilienne sur l’offre mondiale",
+     "value": 2.3,
+     "unit": "%",
+     "source_url": "",
+     "source_label": "Calcul (code)",
+     "formula": "(5300*0.10)/23000*100"
+    }
+   ],
+   "facts": [
+    {
+     "id": "F16",
+     "claim": "Climate policies could reduce the net present value of a Chilean copper mine by 24% to 58%.",
+     "quote": "could reduce the expected net present value of a hypothetical copper mine in northern Chile by 24% to 58%",
+     "article_id": "A637341a13e",
+     "entities": [
+      "Chile",
+      "copper"
+     ],
+     "site_id": null,
+     "country_iso": "056",
+     "numbers": [
+      "24",
+      "58"
+     ],
+     "evidence": [
+      {
+       "article_id": "A637341a13e",
+       "url": "https://www.canadianminingjournal.com/news/climate-risks-could-cut-chile-copper-projects-value-by-58/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "could reduce the expected net present value of a hypothetical copper mine in northern Chile by 24% to 58%",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F17",
+     "claim": "The study used a long‑term copper price of $4.70 per pound.",
+     "quote": "using a long‑term copper price of $4.70 per pound",
+     "article_id": "A637341a13e",
+     "entities": [
+      "copper price"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "4.7"
+     ],
+     "evidence": [
+      {
+       "article_id": "A637341a13e",
+       "url": "https://www.canadianminingjournal.com/news/climate-risks-could-cut-chile-copper-projects-value-by-58/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "using a long‑term copper price of $4.70 per pound",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F18",
+     "claim": "Water scarcity and competition for freshwater constrained ore processing in all scenarios.",
+     "quote": "Water scarcity and competition for freshwater constrained ore processing across all three scenarios",
+     "article_id": "A637341a13e",
+     "entities": [
+      "water scarcity",
+      "ore processing"
+     ],
+     "site_id": null,
+     "country_iso": "056",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A637341a13e",
+       "url": "https://www.canadianminingjournal.com/news/climate-risks-could-cut-chile-copper-projects-value-by-58/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "Water scarcity and competition for freshwater constrained ore processing across all three scenarios",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F19",
+     "claim": "Chile’s Financial Market Commission mandated climate reporting adoption for annual reports starting in 2027.",
+     "quote": "Chile’s Financial Market Commission moved mandatory adoption for companies covered by its rule to annual reports for 2027",
+     "article_id": "A637341a13e",
+     "entities": [
+      "Chile",
+      "Financial Market Commission",
+      "regulation"
+     ],
+     "site_id": null,
+     "country_iso": "056",
+     "numbers": [
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "A637341a13e",
+       "url": "https://www.canadianminingjournal.com/news/climate-risks-could-cut-chile-copper-projects-value-by-58/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "Chile’s Financial Market Commission moved mandatory adoption for companies covered by its rule to annual reports for 2027",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F20",
+     "claim": "Expanding desalination added between $101 million and $122 million to the project's expected value.",
+     "quote": "Expanding desalination added $101 million to $122 million to expected project value",
+     "article_id": "A637341a13e",
+     "entities": [
+      "desalination",
+      "project value"
+     ],
+     "site_id": null,
+     "country_iso": "056",
+     "numbers": [
+      "101",
+      "122"
+     ],
+     "evidence": [
+      {
+       "article_id": "A637341a13e",
+       "url": "https://www.canadianminingjournal.com/news/climate-risks-could-cut-chile-copper-projects-value-by-58/",
+       "domain": "canadianminingjournal.com",
+       "origin": "northern-miner-group",
+       "quote": "Expanding desalination added $101 million to $122 million to expected project value",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-056-copper-price",
+    "passed": false,
+    "issues": [
+     "une puce du résumé n'est pas sourcée",
+     "La part de 23,04 % du Chili dans la production mondiale de cuivre en 2025 n’est pas soutenue par les faits fournis (aucune source D13, D1 ou D14 n’est présentée dans les faits cités)."
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-24T12:38:56.792759Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-504-tichka-project",
+    "commodity": "copper",
+    "title": "Projet minier Tichka au Maroc",
+    "date": "2026-12-24",
+    "site_id": null,
+    "country_iso": "504",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F26",
+     "F28",
+     "F29",
+     "F30"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-504-tichka-project",
+    "title": "Projet minier Tichka au Maroc",
+    "bullets": [
+     "Selon mining-technology.com, Royal Road Minerals pourrait recevoir une redevance perpétuelle de 1 % net smelter return sur le projet Tichka. [F26]",
+     "Selon mining-technology.com, des échantillons de reconnaissance prélevés en 2025 auraient montré des teneurs en cuivre allant jusqu’à 2,28 %. [F28]",
+     "Selon mining-technology.com, le projet Tichka comprendrait trois licences d’exploration adjacentes couvrant 36,6 km² dans la province d’Al Haouz, au Maroc. [F29]",
+     "Selon mining-technology.com, la lettre d’intention resterait valable jusqu’au 28 février 2027, sauf prolongation conjointe des parties. [F30]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.01, 1.5, 24\n- Affirmation que la redevance de 1 % du NSR représenterait une part négligeable (< 0,01 %) du volume mondial de cuivre est présentée comme certaine alors qu’aucune donnée de capacité de production du projet n’est fournie (extrapolation non étayée).\n- Les assertions selon lesquelles la redevance de 1 % du NSR peut être absorbée par les marges des producteurs, que les capacités de production existantes offrent une marge de substitution suffisante et que les stocks physiques de cuivre constituent un coussin supplémentaire ne sont pas soutenues par les faits ou données cités (affirmations non étayées).",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F26",
+     "claim": "Royal Road Minerals will receive a perpetual 1% net smelter return royalty on the Tichka project.",
+     "quote": "Royal Road Minerals would receive a perpetual 1% net smelter return royalty (NSR) on the Tichka project.",
+     "article_id": "Ae6afa49749",
+     "entities": [
+      "Royal Road Minerals",
+      "Tichka project"
+     ],
+     "site_id": null,
+     "country_iso": "504",
+     "numbers": [
+      "1"
+     ],
+     "evidence": [
+      {
+       "article_id": "Ae6afa49749",
+       "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Royal Road Minerals would receive a perpetual 1% net smelter return royalty (NSR) on the Tichka project.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F28",
+     "claim": "Reconnaissance samples collected in 2025 recorded copper values up to 2.28%.",
+     "quote": "Reconnaissance samples collected in 2025 recorded copper values up to 2.28%.",
+     "article_id": "Ae6afa49749",
+     "entities": [
+      "Tichka project"
+     ],
+     "site_id": null,
+     "country_iso": "504",
+     "numbers": [
+      "2025",
+      "2.28"
+     ],
+     "evidence": [
+      {
+       "article_id": "Ae6afa49749",
+       "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Reconnaissance samples collected in 2025 recorded copper values up to 2.28%.",
+       "match_score": 98.68421052631578
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F29",
+     "claim": "The Tichka project comprises three adjacent exploration licences covering 36.6 km² in Al Haouz Province, Morocco.",
+     "quote": "The project comprises three adjacent exploration licences covering 36.6km² in Al Haouz Province, located approximately 70km south-east of Marrakech.",
+     "article_id": "Ae6afa49749",
+     "entities": [
+      "Tichka project"
+     ],
+     "site_id": null,
+     "country_iso": "504",
+     "numbers": [
+      "36.6",
+      "70"
+     ],
+     "evidence": [
+      {
+       "article_id": "Ae6afa49749",
+       "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The project comprises three adjacent exploration licences covering 36.6km² in Al Haouz Province, located approximately 70km south-east of Marrakech.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F30",
+     "claim": "The letter of intent remains valid until 28 February 2027 unless extended by both parties.",
+     "quote": "The agreement remains valid until 28 February 2027 unless both parties agree to extend it.",
+     "article_id": "Ae6afa49749",
+     "entities": [
+      "Talisman Metals",
+      "Royal Road Minerals"
+     ],
+     "site_id": null,
+     "country_iso": "504",
+     "numbers": [
+      "28",
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "Ae6afa49749",
+       "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The agreement remains valid until 28 February 2027 unless both parties agree to extend it.",
+       "match_score": 98.88888888888889
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-504-tichka-project",
+    "passed": false,
+    "issues": [
+     "Affirmation que la redevance de 1 % du NSR représenterait une part négligeable (< 0,01 %) du volume mondial de cuivre est présentée comme certaine alors qu’aucune donnée de capacité de production du projet n’est fournie (extrapolation non étayée).",
+     "Les assertions selon lesquelles la redevance de 1 % du NSR peut être absorbée par les marges des producteurs, que les capacités de production existantes offrent une marge de substitution suffisante et que les stocks physiques de cuivre constituent un coussin supplémentaire ne sont pas soutenues par les faits ou données cités (affirmations non étayées)."
     ],
     "ungrounded_numbers": [
-     "0.5"
+     "0.01",
+     "1.5",
+     "24"
     ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-23T12:26:29.543329Z"
+    "checked_at": "2026-12-24T12:41:36.272435Z"
    }
   },
   {
@@ -360,36 +858,36 @@
    "event": {
     "id": "E-076-ero-copper",
     "commodity": "copper",
-    "title": "Fermeture prolongée de la mine Tucumã d'Ero Copper",
+    "title": "Fermeture prolongée de la mine Tucumã",
     "date": "2026-12-21",
     "site_id": null,
     "country_iso": "076",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F6",
-     "F8",
-     "F10"
+     "F13",
+     "F14",
+     "F15"
     ],
     "status": "source_unique"
    },
    "summary": {
     "event_id": "E-076-ero-copper",
-    "title": "Fermeture prolongée de la mine Tucumã d'Ero Copper",
+    "title": "Fermeture prolongée de la mine Tucumã",
     "bullets": [
-     "Selon northernminer.com, Ero Copper fait face à une fermeture prolongée de sa mine de Tucumã dans le nord du Brésil, ce qui menace de réduire sa production [F6].",
-     "Selon northernminer.com, chaque semaine d'arrêt entraînerait une perte d'environ 6 millions de dollars de BPA pour l'entreprise [F8].",
-     "Selon northernminer.com, un arrêt complet d'un mois en janvier mettrait environ 2 900 tonnes de cuivre en jeu, soit environ 15 % de la production du premier trimestre [F10]."
+     "La mine Tucumã d'Ero Copper au Brésil serait en arrêt prolongé, ce qui réduirait la production de cuivre [F13]",
+     "Les activités d'extraction et de traitement resteraient suspendues suite à l'intervention d'inspecteurs environnementaux [F14]",
+     "Cette suspension menacerait de diminuer la production de cuivre et les revenus de l'entreprise jusqu'à l'année suivante [F15]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - une puce du résumé n'est pas sourcée\n- The statement \"Ero Copper fait face à une interruption prolongée de sa mine Tucumã au nord du Brésil, ce qui menace de réduire sa production de cuivre. [F6]\" presents a fact from a single source as confirmed without explicit attribution (e.g., \"Selon northernminer.com\").\n- The claim \"Cette quantité représente {C1}% de la production minière mondiale estimée à 23 000 kt en 2025. [D1]\" uses an unresolved placeholder {C1}% and provides no calculated value, leaving the assertion unsupported.\n- The sentence \"L’arrêt réduit l’offre disponible d’environ {C1}% et crée une pression haussière sur le prix du cuivre, surtout sur le spread entre le cuivre spot et le cuivre de référence LME.\" extrapolates a price impact as certain without evidence or hypothesis labeling, constituting an unsupported extrapolation.\n- C1 rejeté : opérande non sourcé : 2.9",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - The facts [F13]-[F15] are sourced from a single source (source_unique) yet are presented as confirmed statements, which may overstate their certainty.",
    "computed": [],
    "facts": [
     {
-     "id": "F6",
-     "claim": "Ero Copper faces a prolonged shutdown at its Tucumã mine in northern Brazil that threatens to curb production",
-     "quote": "faces a prolonged shutdown at its Tucumã mine in northern Brazil that threatens to curb production",
+     "id": "F13",
+     "claim": "Ero Copper's Tucumã mine in Brazil faces a prolonged shutdown, reducing copper output.",
+     "quote": "faces a prolonged shutdown at its Tucumã mine in northern Brazil",
      "article_id": "A76c974f668",
      "entities": [
       "Ero Copper",
@@ -405,7 +903,7 @@
        "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "faces a prolonged shutdown at its Tucumã mine in northern Brazil that threatens to curb production",
+       "quote": "faces a prolonged shutdown at its Tucumã mine in northern Brazil",
        "match_score": 100.0
       }
      ],
@@ -413,26 +911,25 @@
      "reject_reason": null
     },
     {
-     "id": "F8",
-     "claim": "Each week of downtime costs the company about $6 million in EBITDA",
-     "quote": "each week of downtime costs the company about $6 million (C$8.7 million) in earnings before interest, taxes, depreciation and amortization (EBITDA)",
+     "id": "F14",
+     "claim": "Mining and processing at the Tucumã mine remain suspended after environmental inspectors.",
+     "quote": "Mining and processing remain suspended after environmental inspectors",
      "article_id": "A76c974f668",
      "entities": [
-      "Ero Copper"
+      "Ero Copper",
+      "Tucumã mine",
+      "Brazil"
      ],
      "site_id": null,
      "country_iso": "076",
-     "numbers": [
-      "6",
-      "8.7"
-     ],
+     "numbers": [],
      "evidence": [
       {
        "article_id": "A76c974f668",
        "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "each week of downtime costs the company about $6 million (C$8.7 million) in earnings before interest, taxes, depreciation and amortization (EBITDA)",
+       "quote": "Mining and processing remain suspended after environmental inspectors",
        "match_score": 100.0
       }
      ],
@@ -440,26 +937,25 @@
      "reject_reason": null
     },
     {
-     "id": "F10",
-     "claim": "A full month of downtime in January would put about 2,900 tonnes of copper at risk, roughly 15 % of first‑quarter production",
-     "quote": "A full month of downtime in January would put about 2,900 tonnes at risk, equivalent to about 15% of consolidated first-quarter copper production",
+     "id": "F15",
+     "claim": "The shutdown threatens to curb copper production and earnings well into the new year.",
+     "quote": "threatens to curb production and earnings well into the new year",
      "article_id": "A76c974f668",
      "entities": [
-      "Ero Copper"
+      "Ero Copper",
+      "Tucumã mine",
+      "Brazil"
      ],
      "site_id": null,
      "country_iso": "076",
-     "numbers": [
-      "2900",
-      "15"
-     ],
+     "numbers": [],
      "evidence": [
       {
        "article_id": "A76c974f668",
        "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "A full month of downtime in January would put about 2,900 tonnes at risk, equivalent to about 15% of consolidated first-quarter copper production",
+       "quote": "threatens to curb production and earnings well into the new year",
        "match_score": 100.0
       }
      ],
@@ -471,78 +967,61 @@
     "event_id": "E-076-ero-copper",
     "passed": false,
     "issues": [
-     "une puce du résumé n'est pas sourcée",
-     "The statement \"Ero Copper fait face à une interruption prolongée de sa mine Tucumã au nord du Brésil, ce qui menace de réduire sa production de cuivre. [F6]\" presents a fact from a single source as confirmed without explicit attribution (e.g., \"Selon northernminer.com\").",
-     "The claim \"Cette quantité représente {C1}% de la production minière mondiale estimée à 23 000 kt en 2025. [D1]\" uses an unresolved placeholder {C1}% and provides no calculated value, leaving the assertion unsupported.",
-     "The sentence \"L’arrêt réduit l’offre disponible d’environ {C1}% et crée une pression haussière sur le prix du cuivre, surtout sur le spread entre le cuivre spot et le cuivre de référence LME.\" extrapolates a price impact as certain without evidence or hypothesis labeling, constituting an unsupported extrapolation.",
-     "C1 rejeté : opérande non sourcé : 2.9"
+     "The facts [F13]-[F15] are sourced from a single source (source_unique) yet are presented as confirmed statements, which may overstate their certainty."
     ],
     "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-23T12:28:29.550799Z"
+    "checked_at": "2026-12-24T12:43:55.444718Z"
    }
   },
   {
-   "brief": false,
    "event": {
-    "id": "E-598-panguna-mine",
+    "id": "E-840-gunnison-copper",
     "commodity": "copper",
-    "title": "Projet de relance de la mine Panguna",
-    "date": "2026-12-22",
+    "title": "Gunnison Copper prévoit de mettre à jour l’estimation des ressources de son projet…",
+    "date": "2026-12-23",
     "site_id": null,
-    "country_iso": "598",
+    "country_iso": "840",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F16",
-     "F17",
-     "F20"
+     "F6",
+     "F7"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-598-panguna-mine",
-    "title": "Projet de relance de la mine Panguna",
+    "event_id": "E-840-gunnison-copper",
+    "title": "Gunnison Copper prévoit de mettre à jour l’estimation des ressources de son projet…",
     "bullets": [
-     "Selon canadianminingjournal.com, Lloyds Panguna Metals Energy Limited aurait signé un term sheet pour devenir partenaire de développement du projet de relance de la mine de cuivre‑or Panguna. [F16]",
-     "Selon canadianminingjournal.com, les ressources indiquées et inférées de Panguna contiendraient environ 5,3 millions de tonnes de cuivre. [F17]",
-     "Selon canadianminingjournal.com, les accords définitifs devraient être finalisés en 2027, après quoi le projet devra obtenir les études, financements et autorisations nécessaires. [F20]"
+     "Gunnison Copper prévoit de mettre à jour l’estimation des ressources de son projet Arizona. [F6]",
+     "Gunnison Copper prévoit d’étendre les essais d’une nouvelle technologie de traitement du cuivre au site Johnson Camp l’an prochain. [F7]"
     ]
    },
+   "brief": true,
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - F16 is presented as a confirmed fact despite being sourced from a single source (source_unique)\n- F17 is presented as a confirmed fact despite being sourced from a single source (source_unique)\n- F20 is presented as a confirmed fact despite being sourced from a single source (source_unique)\n- The statement that 5.3 Mt of copper represents 0.54 of global copper reserves is not supported by the cited data and appears to be a miscalculated extrapolation",
-   "computed": [
-    {
-     "id": "C1",
-     "label": "Part des réserves mondiales de cuivre représentée par les ressources de Panguna",
-     "value": 0.54,
-     "unit": "%",
-     "source_url": "",
-     "source_label": "Calcul (code)",
-     "formula": "(5300/980000)*100"
-    }
-   ],
+   "analysis_withheld_reason": "Brève : faits vérifiés seulement, pas d'analyse (priorité plus faible ce jour-là).",
+   "computed": [],
    "facts": [
     {
-     "id": "F16",
-     "claim": "Lloyds Panguna Metals Energy Limited a signé un term sheet pour devenir partenaire de développement du projet de relance de la mine de cuivre-or Panguna.",
-     "quote": "has signed a term sheet to become the development partner of the Panguna copper‑gold mine restart",
-     "article_id": "Ab807720054",
+     "id": "F6",
+     "claim": "Gunnison Copper prévoit de mettre à jour l’estimation des ressources de son projet Arizona.",
+     "quote": "Gunnison Copper (TSX: GCU; NYSE-A: GUNN) plans to update the resource estimate for its namesake Arizona project",
+     "article_id": "A0762361673",
      "entities": [
-      "Lloyds Panguna Metals Energy Limited",
-      "Panguna mine"
+      "Gunnison Copper"
      ],
      "site_id": null,
-     "country_iso": "598",
+     "country_iso": "840",
      "numbers": [],
      "evidence": [
       {
-       "article_id": "Ab807720054",
-       "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
-       "domain": "canadianminingjournal.com",
+       "article_id": "A0762361673",
+       "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
+       "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "has signed a term sheet to become the development partner of the Panguna copper‑gold mine restart",
+       "quote": "Gunnison Copper (TSX: GCU; NYSE-A: GUNN) plans to update the resource estimate for its namesake Arizona project",
        "match_score": 100.0
       }
      ],
@@ -550,52 +1029,23 @@
      "reject_reason": null
     },
     {
-     "id": "F17",
-     "claim": "Les ressources indiquées et inférées de Panguna contiennent 5,3 millions de tonnes de cuivre.",
-     "quote": "Former operator Bougainville Copper estimates that Panguna’s indicated and inferred resources contain 5.3 million tonnes of copper",
-     "article_id": "Ab807720054",
+     "id": "F7",
+     "claim": "Gunnison Copper prévoit d’étendre les essais d’une nouvelle technologie de traitement du cuivre au site Johnson Camp l’an prochain.",
+     "quote": "expand testing of a novel copper processing technology at its nearby Johnson Camp mine next year",
+     "article_id": "A0762361673",
      "entities": [
-      "Bougainville Copper",
-      "Panguna mine"
+      "Gunnison Copper"
      ],
      "site_id": null,
-     "country_iso": "598",
-     "numbers": [
-      "5.3"
-     ],
+     "country_iso": "840",
+     "numbers": [],
      "evidence": [
       {
-       "article_id": "Ab807720054",
-       "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
-       "domain": "canadianminingjournal.com",
+       "article_id": "A0762361673",
+       "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
+       "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Former operator Bougainville Copper estimates that Panguna’s indicated and inferred resources contain 5.3 million tonnes of copper",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F20",
-     "claim": "Les accords définitifs doivent être finalisés en 2027, après quoi le projet devra obtenir études, financements et autorisations.",
-     "quote": "definitive agreements are set to be completed in 2027",
-     "article_id": "Ab807720054",
-     "entities": [
-      "Panguna mine"
-     ],
-     "site_id": null,
-     "country_iso": "598",
-     "numbers": [
-      "2027"
-     ],
-     "evidence": [
-      {
-       "article_id": "Ab807720054",
-       "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
-       "domain": "canadianminingjournal.com",
-       "origin": "northern-miner-group",
-       "quote": "definitive agreements are set to be completed in 2027",
+       "quote": "expand testing of a novel copper processing technology at its nearby Johnson Camp mine next year",
        "match_score": 100.0
       }
      ],
@@ -604,18 +1054,11 @@
     }
    ],
    "control": {
-    "event_id": "E-598-panguna-mine",
-    "passed": false,
-    "issues": [
-     "F16 is presented as a confirmed fact despite being sourced from a single source (source_unique)",
-     "F17 is presented as a confirmed fact despite being sourced from a single source (source_unique)",
-     "F20 is presented as a confirmed fact despite being sourced from a single source (source_unique)",
-     "The statement that 5.3 Mt of copper represents 0.54 of global copper reserves is not supported by the cited data and appears to be a miscalculated extrapolation"
-    ],
+    "passed": true,
+    "issues": [],
     "ungrounded_numbers": [],
     "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2026-12-23T12:30:29.994736Z"
+    "needs_human_review": true
    }
   }
  ]
