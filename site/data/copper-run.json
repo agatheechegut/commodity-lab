@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:15:53+00:00",
+ "updated": "2026-12-26T11:42:40+00:00",
  "offline": false,
  "trace": [
   {
@@ -8,19 +8,19 @@
   },
   {
    "agent": "extracteur",
-   "out": 32
+   "out": 29
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 28,
-   "rejetes": 4
+   "source_unique": 27,
+   "rejetes": 2
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 6,
+   "evenements": 8,
    "analyses": 5,
-   "breves": 1
+   "breves": 3
   },
   {
    "agent": "controleur",
@@ -28,32 +28,20 @@
   }
  ],
  "llm_calls": {
-  "groq": 46
+  "groq": 47
  },
  "rejected": [
   {
-   "id": "F5",
-   "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
-   "claim": "Gunnison Copper plans to update the resource estimate for its Arizona project and expand testing of a novel copper processing technology at Johnson Camp.",
-   "reason": "citation introuvable dans la source (score 92)"
+   "id": "F23",
+   "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
+   "claim": "La mine a été fermée il y a environ 40 ans suite à des protestations locales contre les dommages environnementaux et la répartition des revenus.",
+   "reason": "chiffres absents de la citation : [40.0]"
   },
   {
-   "id": "F6",
-   "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
-   "claim": "Johnson Camp's copper cathode output totalled almost 1.4 million lb. during the first 18 days of December, an annualized rate 12% above its installed capacity.",
+   "id": "F28",
+   "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/",
+   "claim": "Talisman dispose d'une option d'achat de la totalité de la NSR pour 5 M$ en espèces, exercable dans les 12 mois suivant le début de la production commerciale.",
    "reason": "chiffres absents de la citation : [12.0]"
-  },
-  {
-   "id": "F7",
-   "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
-   "claim": "Gunnison intends to process material from third‑party mines at Johnson Camp to assess copper leaching technology developed by Rio Tinto’s Nuton.",
-   "reason": "citation introuvable dans la source (score 85)"
-  },
-  {
-   "id": "F9",
-   "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
-   "claim": "The preliminary economic assessment assumes a copper price of $4.60 per lb. and projects average annual cathode production of 174 million lb over the first 15 years.",
-   "reason": "citation introuvable dans la source (score 80)"
   }
  ]
 }
