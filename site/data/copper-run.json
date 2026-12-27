@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-26T11:42:40+00:00",
+ "updated": "2026-12-27T11:50:14+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 8
+   "out": 6
   },
   {
    "agent": "extracteur",
-   "out": 29
+   "out": 30
   },
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 27,
-   "rejetes": 2
+   "source_unique": 26,
+   "rejetes": 4
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 8,
+   "evenements": 6,
    "analyses": 5,
-   "breves": 3
+   "breves": 1
   },
   {
    "agent": "controleur",
@@ -28,19 +28,31 @@
   }
  ],
  "llm_calls": {
-  "groq": 47
+  "groq": 38
  },
  "rejected": [
   {
-   "id": "F23",
-   "url": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
-   "claim": "La mine a été fermée il y a environ 40 ans suite à des protestations locales contre les dommages environnementaux et la répartition des revenus.",
-   "reason": "chiffres absents de la citation : [40.0]"
+   "id": "F4",
+   "url": "https://www.northernminer.com/politics/opinion-reko-diq-exposes-limits-of-mineral-wealth/1003903900/",
+   "claim": "Le plan de développement 2025 de Reko Diq vise une production annuelle d’environ 240 000 tonnes de cuivre, soit environ 1 % de la production mondiale",
+   "reason": "chiffres absents de la citation : [1.0]"
   },
   {
-   "id": "F28",
+   "id": "F16",
+   "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
+   "claim": "Gunnison Copper prévoit de mettre à jour l’estimation des ressources de son projet en Arizona et d’élargir les essais d’une nouvelle technologie de traitement du cuivre à la mine Johnson Camp l’an prochain.",
+   "reason": "citation introuvable dans la source (score 82)"
+  },
+  {
+   "id": "F20",
+   "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
+   "claim": "Les États‑Unis cherchent à réduire leur dépendance aux installations étrangères de traitement du cuivre et à sécuriser l’approvisionnement en minéraux pour la défense, l’énergie et les technologies.",
+   "reason": "citation introuvable dans la source (score 95)"
+  },
+  {
+   "id": "F29",
    "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/",
-   "claim": "Talisman dispose d'une option d'achat de la totalité de la NSR pour 5 M$ en espèces, exercable dans les 12 mois suivant le début de la production commerciale.",
+   "claim": "Talisman peut racheter la NSR pour 5 M$ en espèces dans les 12 mois suivant le démarrage de la production commerciale.",
    "reason": "chiffres absents de la citation : [12.0]"
   }
  ]
