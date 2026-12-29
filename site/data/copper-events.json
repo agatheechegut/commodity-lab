@@ -1,54 +1,83 @@
 {
- "updated": "2026-12-28T14:21:40+00:00",
+ "updated": "2026-12-29T13:34:56+00:00",
  "events": [
   {
    "brief": false,
    "event": {
-    "id": "E-reko-diq",
+    "id": "E-180-chemaf",
     "commodity": "copper",
-    "title": "Situation actuelle du projet Reko Diq",
-    "date": "2026-12-25",
-    "site_id": "reko-diq",
-    "country_iso": "586",
-    "lat": 29.08,
-    "lon": 62.05,
+    "title": "Projet de production cuivre et cobalt de Chemaf",
+    "date": "2026-12-28",
+    "site_id": null,
+    "country_iso": "180",
+    "lat": null,
+    "lon": null,
     "fact_ids": [
-     "F1",
-     "F4"
+     "F2",
+     "F3",
+     "F4",
+     "F5"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-reko-diq",
-    "title": "Situation actuelle du projet Reko Diq",
+    "event_id": "E-180-chemaf",
+    "title": "Projet de production cuivre et cobalt de Chemaf",
     "bullets": [
-     "Reko Diq n’a pas encore expédié sa première tonne commerciale de cuivre. [F1]",
-     "Barrick a émis un avis de force majeure le 18 décembre. [F4]",
-     "L’avis de force majeure a été émis dans le cadre de l’accord de co‑entreprise. [F4]"
+     "Selon northernminer.com, Chemaf envisagerait de produire son premier cuivre en février avec la mise en service de l’usine Mutoshi. [F2]",
+     "Selon northernminer.com, les deux usines seraient destinées à produire du cathode de cuivre et de l’hydroxyde de cobalt. [F3]",
+     "Selon northernminer.com, le régulateur des minéraux stratégiques du pays devrait réexaminer l’interdiction d’exportation du cobalt fin mars. [F4]",
+     "Selon northernminer.com, Chemaf aurait commencé l’exploitation mécanisée à Mutoshi en septembre afin de constituer des stocks de minerai avant le démarrage de l’usine. [F5]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.5, 115\n- Le fait que Reko Diq n’a pas encore expédié sa première tonne commerciale de cuivre (F1) repose sur une source unique mais est présenté comme un fait confirmé\n- L’affirmation selon laquelle Barrick a émis un avis de force majeure le 18 décembre dans le cadre de l’accord de co‑entreprise (F4) repose sur une source unique mais est présentée comme un fait confirmé",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 70\n- Assertion that DRC represents ≈13.9 % of global copper production is not supported by the provided facts\n- Assertion that DRC provides ≈70 % of global cobalt production is presented without supporting source\n- Claim that Chemaf's contribution will be well below 1 % of global copper supply is an extrapolation not directly supported by the cited data\n- Statements about global copper stock levels and refining capacities (e.g., United States 1 000 kt, Chile 5 300 kt, Australia 730 kt) lack supporting citations\n- Assertion that other cobalt producers (Zambia, Russia) can partially offset a DRC export restriction is presented without evidence\n- Statement that alternative logistical routes (Indian Ocean ports, land corridors) remain available is unsupported by the given facts\n- C1 rejeté : expression non autorisée",
    "computed": [],
    "facts": [
     {
-     "id": "F1",
-     "claim": "Reko Diq n’a pas encore expédié sa première tonne commerciale de cuivre",
-     "quote": "Reko Diq has yet to ship its first commercial tonne of copper",
-     "article_id": "A300922dccb",
+     "id": "F2",
+     "claim": "Chemaf prévoit de produire son premier cuivre en février avec la mise en service de l’usine Mutoshi.",
+     "quote": "expects first copper in February, when it plans to start commissioning the larger Mutoshi plant outside Kolwezi",
+     "article_id": "A750de76a46",
      "entities": [
-      "Reko Diq"
+      "Chemaf",
+      "Mutoshi"
      ],
-     "site_id": "reko-diq",
-     "country_iso": "586",
+     "site_id": null,
+     "country_iso": "180",
      "numbers": [],
      "evidence": [
       {
-       "article_id": "A300922dccb",
-       "url": "https://www.northernminer.com/politics/opinion-reko-diq-exposes-limits-of-mineral-wealth/1003903900/",
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Reko Diq has yet to ship its first commercial tonne of copper",
+       "quote": "expects first copper in February, when it plans to start commissioning the larger Mutoshi plant outside Kolwezi",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F3",
+     "claim": "Les deux usines sont prévues pour produire du cathode de cuivre et de l’hydroxyde de cobalt.",
+     "quote": "Both plants are designed to produce copper cathode and cobalt hydroxide, an intermediate product used to make batteries",
+     "article_id": "A750de76a46",
+     "entities": [
+      "copper cathode",
+      "cobalt hydroxide"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Both plants are designed to produce copper cathode and cobalt hydroxide, an intermediate product used to make batteries",
        "match_score": 100.0
       }
      ],
@@ -57,24 +86,48 @@
     },
     {
      "id": "F4",
-     "claim": "Barrick a émis un avis de force majeure le 18 décembre sous le cadre de l’accord de co‑entreprise",
-     "quote": "On Dec. 18, Barrick said it had issued a force majeure notice under the joint venture agreement",
-     "article_id": "A300922dccb",
+     "claim": "Le régulateur des minéraux stratégiques du pays doit réexaminer l’interdiction d’exportation du cobalt fin mars.",
+     "quote": "The country’s strategic minerals regulator plans to review the ban in late March",
+     "article_id": "A750de76a46",
      "entities": [
-      "Barrick"
+      "régulateur des minéraux stratégiques",
+      "Congo"
      ],
      "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "18"
-     ],
+     "country_iso": "180",
+     "numbers": [],
      "evidence": [
       {
-       "article_id": "A300922dccb",
-       "url": "https://www.northernminer.com/politics/opinion-reko-diq-exposes-limits-of-mineral-wealth/1003903900/",
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "On Dec. 18, Barrick said it had issued a force majeure notice under the joint venture agreement",
+       "quote": "The country’s strategic minerals regulator plans to review the ban in late March",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F5",
+     "claim": "Chemaf a commencé l’exploitation mécanisée à Mutoshi en septembre pour constituer des stocks de minerai avant le démarrage de l’usine.",
+     "quote": "Chemaf began mechanized mining at Mutoshi in September to stockpile ore ahead of the plant’s start‑up",
+     "article_id": "A750de76a46",
+     "entities": [
+      "Chemaf",
+      "Mutoshi"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Chemaf began mechanized mining at Mutoshi in September to stockpile ore ahead of the plant’s start‑up",
        "match_score": 100.0
       }
      ],
@@ -83,19 +136,23 @@
     }
    ],
    "control": {
-    "event_id": "E-reko-diq",
+    "event_id": "E-180-chemaf",
     "passed": false,
     "issues": [
-     "Le fait que Reko Diq n’a pas encore expédié sa première tonne commerciale de cuivre (F1) repose sur une source unique mais est présenté comme un fait confirmé",
-     "L’affirmation selon laquelle Barrick a émis un avis de force majeure le 18 décembre dans le cadre de l’accord de co‑entreprise (F4) repose sur une source unique mais est présentée comme un fait confirmé"
+     "Assertion that DRC represents ≈13.9 % of global copper production is not supported by the provided facts",
+     "Assertion that DRC provides ≈70 % of global cobalt production is presented without supporting source",
+     "Claim that Chemaf's contribution will be well below 1 % of global copper supply is an extrapolation not directly supported by the cited data",
+     "Statements about global copper stock levels and refining capacities (e.g., United States 1 000 kt, Chile 5 300 kt, Australia 730 kt) lack supporting citations",
+     "Assertion that other cobalt producers (Zambia, Russia) can partially offset a DRC export restriction is presented without evidence",
+     "Statement that alternative logistical routes (Indian Ocean ports, land corridors) remain available is unsupported by the given facts",
+     "C1 rejeté : expression non autorisée"
     ],
     "ungrounded_numbers": [
-     "0.5",
-     "115"
+     "70"
     ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-28T14:23:23.975517Z"
+    "checked_at": "2026-12-29T13:36:59.889308Z"
    }
   }
  ]

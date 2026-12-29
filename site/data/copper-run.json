@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:21:40+00:00",
+ "updated": "2026-12-29T13:34:56+00:00",
  "offline": false,
  "trace": [
   {
@@ -13,8 +13,8 @@
   {
    "agent": "verificateur",
    "confirmes": 0,
-   "source_unique": 2,
-   "rejetes": 3
+   "source_unique": 4,
+   "rejetes": 1
   },
   {
    "agent": "resumeur+analyste",
@@ -32,22 +32,10 @@
  },
  "rejected": [
   {
-   "id": "F2",
-   "url": "https://www.northernminer.com/politics/opinion-reko-diq-exposes-limits-of-mineral-wealth/1003903900/",
-   "claim": "Selon les prévisions de l’AIE 2026, l’offre de cuivre provenant des mines existantes et annoncées pourrait être inférieure d’un quart aux besoins primaires d’ici 2035",
-   "reason": "citation introuvable dans la source (score 68)"
-  },
-  {
-   "id": "F3",
-   "url": "https://www.northernminer.com/politics/opinion-reko-diq-exposes-limits-of-mineral-wealth/1003903900/",
-   "claim": "Le plan de développement 2025 de Reko Diq prévoit une production annuelle d’environ 240 000 tonnes de cuivre, soit environ 1 % de la production mondiale minière",
-   "reason": "citation introuvable dans la source (score 78)"
-  },
-  {
-   "id": "F5",
-   "url": "https://www.northernminer.com/politics/opinion-reko-diq-exposes-limits-of-mineral-wealth/1003903900/",
-   "claim": "Le tarif de traitement du cuivre est tombé à 0 $ / tonne en 2026 en raison de la concurrence des fondeurs pour les approvisionnements",
-   "reason": "citation introuvable dans la source (score 71)"
+   "id": "F1",
+   "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+   "claim": "Virtus Minerals a obtenu une ligne de crédit de 475 M$ pour achever deux usines de cuivre et de cobalt en RDC.",
+   "reason": "citation introuvable dans la source (score 49)"
   }
  ]
 }
