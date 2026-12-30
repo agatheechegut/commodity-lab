@@ -1,18 +1,346 @@
 {
- "updated": "2026-12-29T13:34:56+00:00",
+ "updated": "2026-12-30T12:52:31+00:00",
  "events": [
   {
    "brief": false,
    "event": {
-    "id": "E-180-chemaf",
+    "id": "E-180-virtus-minerals",
     "commodity": "copper",
-    "title": "Projet de production cuivre et cobalt de Chemaf",
-    "date": "2026-12-28",
+    "title": "Virtus Minerals obtient un financement de 475 M$",
+    "date": "2026-12-29",
     "site_id": null,
     "country_iso": "180",
     "lat": null,
     "lon": null,
     "fact_ids": [
+     "F6",
+     "F7",
+     "F8",
+     "F10",
+     "F11",
+     "F12",
+     "F13",
+     "F14",
+     "F15"
+    ],
+    "status": "confirme"
+   },
+   "summary": {
+    "event_id": "E-180-virtus-minerals",
+    "title": "Virtus Minerals obtient un financement de 475 M$",
+    "bullets": [
+     "Virtus Minerals a obtenu une ligne de crédit de 475 millions de dollars auprès de Gemcorp Capital. [F6] [F11]",
+     "Selon northernminer.com, cette ligne de crédit, d’une valeur équivalente à 681 millions de dollars canadiens, financerait la construction de deux usines de cuivre et de cobalt en République démocratique du Congo. [F7] [F10]",
+     "Il s’agit d’une facilité de crédit senior d’une durée de cinq ans. [F8]",
+     "Selon mining-technology.com, le site de Mutoshi devrait produire 50 000 t de cuivre par an une fois opérationnel, tandis que le site d’Étoile ajouterait 24 000 t de cuivre par an, avec une mise en service débutée en décembre et une première production prévue pour février 2027. [F12] [F13] [F14]",
+     "Le projet aurait reçu le soutien du gouvernement américain dans le cadre d’efforts plus larges de sécurisation des chaînes d’approvisionnement en minéraux critiques. [F15]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 74\n- Financement de la construction de deux usines de cuivre et de cobalt présenté comme confirmé alors qu’il provient d’une source unique (F7).\n- Production prévue de 50 000 t et 24 000 t de cuivre par an pour Mutoshi et Étoile présentée comme confirmée alors qu’elle provient de sources uniques (F12, F13).\n- Mise en service d’Étoile et première production prévue en février 2027 présentées comme confirmées alors qu’elles proviennent de source unique (F14).\n- Soutien du gouvernement américain présenté comme confirmé alors qu’il provient d’une source unique (F15).\n- Affirmation du volume additionnel de 74 kt représentant {C1} de la production mondiale de cuivre sans source (D1 manquant).\n- Lien entre la ligne de crédit et les sites de Mutoshi et d’Étoile présenté comme certain alors qu’il n’est pas explicitement confirmé dans les sources (extrapolation).\n- C1 rejeté : opérande non sourcé : 50",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F6",
+     "claim": "Virtus Minerals a obtenu une ligne de crédit de 475 millions de dollars de Gemcorp Capital",
+     "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund",
+     "article_id": "A750de76a46",
+     "entities": [
+      "Virtus Minerals",
+      "Gemcorp Capital"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "475",
+      "681"
+     ],
+     "evidence": [
+      {
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund",
+       "match_score": 100.0
+      },
+      {
+       "article_id": "A1b1ae72648",
+       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    },
+    {
+     "id": "F7",
+     "claim": "La ligne de crédit financera la construction de deux usines de cuivre et de cobalt en République démocratique du Congo",
+     "quote": "to finish two copper and cobalt plants in the Democratic Republic of Congo",
+     "article_id": "A750de76a46",
+     "entities": [
+      "Virtus Minerals"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "to finish two copper and cobalt plants in the Democratic Republic of Congo",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": "contredit par mining-technology.com - à arbitrer"
+    },
+    {
+     "id": "F8",
+     "claim": "Il s’agit d’une facilité de crédit senior d’une durée de cinq ans",
+     "quote": "The five-year senior credit facility from Gemcorp will fund",
+     "article_id": "A750de76a46",
+     "entities": [
+      "Gemcorp"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "The five-year senior credit facility from Gemcorp will fund",
+       "match_score": 100.0
+      },
+      {
+       "article_id": "A1b1ae72648",
+       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The new five-year senior facility, provided by Gemcorp Capital",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    },
+    {
+     "id": "F10",
+     "claim": "Le montant de la ligne de crédit équivaut à 681 millions de dollars canadiens",
+     "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund",
+     "article_id": "A750de76a46",
+     "entities": [
+      "Virtus Minerals",
+      "Gemcorp Capital"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [
+      "475",
+      "681"
+     ],
+     "evidence": [
+      {
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F11",
+     "claim": "Virtus Minerals a obtenu un financement de 475 M$ pour relancer les opérations de cuivre et cobalt de Chemaf en RDC.",
+     "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf to finance the recommissioning of the Mutoshi and Étoile copper and cobalt operations.",
+     "article_id": "A1b1ae72648",
+     "entities": [
+      "Virtus Minerals",
+      "Chemaf",
+      "Mutoshi",
+      "Étoile",
+      "Democratic Republic of Congo"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "475"
+     ],
+     "evidence": [
+      {
+       "article_id": "A1b1ae72648",
+       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf to finance the recommissioning of the Mutoshi and Étoile copper and cobalt operations.",
+       "match_score": 99.66555183946488
+      },
+      {
+       "article_id": "A750de76a46",
+       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper and cobalt plants in the Democratic Republic of Congo",
+       "match_score": 100.0
+      }
+     ],
+     "status": "confirme",
+     "reject_reason": null
+    },
+    {
+     "id": "F12",
+     "claim": "Le site de Mutoshi devrait produire 50 000 t de cuivre par an une fois opérationnel.",
+     "quote": "once operational, the Mutoshi site in Kolwezi is expected to produce 50,000 tonnes (t) of copper and 16,000t of cobalt annually.",
+     "article_id": "A1b1ae72648",
+     "entities": [
+      "Mutoshi",
+      "Kolwezi",
+      "Democratic Republic of Congo"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "50000",
+      "16000"
+     ],
+     "evidence": [
+      {
+       "article_id": "A1b1ae72648",
+       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "once operational, the Mutoshi site in Kolwezi is expected to produce 50,000 tonnes (t) of copper and 16,000t of cobalt annually.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F13",
+     "claim": "Le site d’Étoile devrait ajouter 24 000 t de cuivre par an.",
+     "quote": "The Étoile site in Lubumbashi is targeted to add a further 24,000t of copper and 4,000t of cobalt per year.",
+     "article_id": "A1b1ae72648",
+     "entities": [
+      "Étoile",
+      "Lubumbashi",
+      "Democratic Republic of Congo"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "24000",
+      "4000"
+     ],
+     "evidence": [
+      {
+       "article_id": "A1b1ae72648",
+       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The Étoile site in Lubumbashi is targeted to add a further 24,000t of copper and 4,000t of cobalt per year.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F14",
+     "claim": "La mise en service d’Étoile a commencé en décembre, avec la première production de cuivre prévue pour février 2027.",
+     "quote": "Commissioning at Étoile began in December, with first copper output projected for February 2027.",
+     "article_id": "A1b1ae72648",
+     "entities": [
+      "Étoile"
+     ],
+     "site_id": null,
+     "country_iso": "180",
+     "numbers": [
+      "2027"
+     ],
+     "evidence": [
+      {
+       "article_id": "A1b1ae72648",
+       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "Commissioning at Étoile began in December, with first copper output projected for February 2027.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F15",
+     "claim": "Le projet a reçu le soutien du gouvernement américain dans le cadre d’efforts plus larges de sécurisation des chaînes d’approvisionnement en minéraux critiques.",
+     "quote": "The recommissioning effort has received support from the US Government, which has recognised the project as part of broader efforts.",
+     "article_id": "A1b1ae72648",
+     "entities": [
+      "US Government",
+      "Chemaf"
+     ],
+     "site_id": null,
+     "country_iso": "840",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A1b1ae72648",
+       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The recommissioning effort has received support from the US Government, which has recognised the project as part of broader efforts.",
+       "match_score": 99.24242424242425
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-180-virtus-minerals",
+    "passed": false,
+    "issues": [
+     "Financement de la construction de deux usines de cuivre et de cobalt présenté comme confirmé alors qu’il provient d’une source unique (F7).",
+     "Production prévue de 50 000 t et 24 000 t de cuivre par an pour Mutoshi et Étoile présentée comme confirmée alors qu’elle provient de sources uniques (F12, F13).",
+     "Mise en service d’Étoile et première production prévue en février 2027 présentées comme confirmées alors qu’elles proviennent de source unique (F14).",
+     "Soutien du gouvernement américain présenté comme confirmé alors qu’il provient d’une source unique (F15).",
+     "Affirmation du volume additionnel de 74 kt représentant {C1} de la production mondiale de cuivre sans source (D1 manquant).",
+     "Lien entre la ligne de crédit et les sites de Mutoshi et d’Étoile présenté comme certain alors qu’il n’est pas explicitement confirmé dans les sources (extrapolation).",
+     "C1 rejeté : opérande non sourcé : 50"
+    ],
+    "ungrounded_numbers": [
+     "74"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-30T12:55:56.040854Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-124-british-columbia",
+    "commodity": "copper",
+    "title": "Exportations et projets de cuivre en Colombie‑Britannique",
+    "date": "2026-12-29",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F1",
      "F2",
      "F3",
      "F4",
@@ -21,38 +349,68 @@
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-180-chemaf",
-    "title": "Projet de production cuivre et cobalt de Chemaf",
+    "event_id": "E-124-british-columbia",
+    "title": "Exportations et projets de cuivre en Colombie‑Britannique",
     "bullets": [
-     "Selon northernminer.com, Chemaf envisagerait de produire son premier cuivre en février avec la mise en service de l’usine Mutoshi. [F2]",
-     "Selon northernminer.com, les deux usines seraient destinées à produire du cathode de cuivre et de l’hydroxyde de cobalt. [F3]",
-     "Selon northernminer.com, le régulateur des minéraux stratégiques du pays devrait réexaminer l’interdiction d’exportation du cobalt fin mars. [F4]",
-     "Selon northernminer.com, Chemaf aurait commencé l’exploitation mécanisée à Mutoshi en septembre afin de constituer des stocks de minerai avant le démarrage de l’usine. [F5]"
+     "Selon northernminer.com, le Canada exporte environ 235 000 tonnes de concentré de cuivre chaque année, principalement provenant de la Colombie‑Britannique. [F1]",
+     "Selon northernminer.com, un projet de fonderie côtière proposé en Colombie‑Britannique pourrait produire environ 250 000 tonnes de cuivre par an. [F2]",
+     "Selon northernminer.com, de nouveaux mines prévues en Colombie‑Britannique et au Yukon devraient augmenter l’offre de cuivre. [F3]",
+     "Selon northernminer.com, un excédent de capacité de fusion en Chine a entraîné une baisse des frais de traitement perçus par les fonderies. [F4]",
+     "Selon northernminer.com, Ressources naturelles Canada a signalé de faibles frais de traitement et la possible nécessité d’un soutien financier public. [F5]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 70\n- Assertion that DRC represents ≈13.9 % of global copper production is not supported by the provided facts\n- Assertion that DRC provides ≈70 % of global cobalt production is presented without supporting source\n- Claim that Chemaf's contribution will be well below 1 % of global copper supply is an extrapolation not directly supported by the cited data\n- Statements about global copper stock levels and refining capacities (e.g., United States 1 000 kt, Chile 5 300 kt, Australia 730 kt) lack supporting citations\n- Assertion that other cobalt producers (Zambia, Russia) can partially offset a DRC export restriction is presented without evidence\n- Statement that alternative logistical routes (Indian Ocean ports, land corridors) remain available is unsupported by the given facts\n- C1 rejeté : expression non autorisée",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - F1 is presented as a confirmed fact despite being from a single source (source_unique)\n- F2 is presented as a confirmed fact despite being from a single source (source_unique)\n- F3 is presented as a confirmed fact despite being from a single source (source_unique)\n- F4 is presented as a confirmed fact despite being from a single source (source_unique)\n- F5 is presented as a confirmed fact despite being from a single source (source_unique)\n- The claim that Canadian concentrate exports represent ~1% of global mining production relies on data (D1) not provided in the facts\n- The claim that the proposed smelter capacity represents ~0.9% of global refined production relies on data (D2) not provided in the facts\n- The claim that Canada holds 2.17% of global mining production relies on data (D10, D11) not provided in the facts\n- C1 rejeté : opérande non sourcé : 235\n- C2 rejeté : opérande non sourcé : 250",
    "computed": [],
    "facts": [
     {
-     "id": "F2",
-     "claim": "Chemaf prévoit de produire son premier cuivre en février avec la mise en service de l’usine Mutoshi.",
-     "quote": "expects first copper in February, when it plans to start commissioning the larger Mutoshi plant outside Kolwezi",
-     "article_id": "A750de76a46",
+     "id": "F1",
+     "claim": "Canada exports roughly 235,000 tonnes of copper concentrate annually, mainly from British Columbia.",
+     "quote": "Canada exports about 235,000 tonnes of copper in concentrate a year, mostly from B.C.",
+     "article_id": "A1a8023de9d",
      "entities": [
-      "Chemaf",
-      "Mutoshi"
+      "Canada",
+      "British Columbia"
      ],
      "site_id": null,
-     "country_iso": "180",
-     "numbers": [],
+     "country_iso": "124",
+     "numbers": [
+      "235000"
+     ],
      "evidence": [
       {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "expects first copper in February, when it plans to start commissioning the larger Mutoshi plant outside Kolwezi",
+       "quote": "Canada exports about 235,000 tonnes of copper in concentrate a year, mostly from B.C.",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F2",
+     "claim": "A proposed coastal smelter in British Columbia could produce about 250,000 tonnes of copper per year.",
+     "quote": "He envisions a coastal plant capable of producing about 250,000 tonnes of copper a year.",
+     "article_id": "A1a8023de9d",
+     "entities": [
+      "Canada",
+      "British Columbia"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [
+      "250000"
+     ],
+     "evidence": [
+      {
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "He envisions a coastal plant capable of producing about 250,000 tonnes of copper a year.",
        "match_score": 100.0
       }
      ],
@@ -61,23 +419,24 @@
     },
     {
      "id": "F3",
-     "claim": "Les deux usines sont prévues pour produire du cathode de cuivre et de l’hydroxyde de cobalt.",
-     "quote": "Both plants are designed to produce copper cathode and cobalt hydroxide, an intermediate product used to make batteries",
-     "article_id": "A750de76a46",
+     "claim": "Upcoming mines in British Columbia and Yukon are expected to increase copper supply.",
+     "quote": "New mines in B.C. and Yukon could add to the supply, he said.",
+     "article_id": "A1a8023de9d",
      "entities": [
-      "copper cathode",
-      "cobalt hydroxide"
+      "British Columbia",
+      "Yukon",
+      "Canada"
      ],
      "site_id": null,
-     "country_iso": "180",
+     "country_iso": "124",
      "numbers": [],
      "evidence": [
       {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Both plants are designed to produce copper cathode and cobalt hydroxide, an intermediate product used to make batteries",
+       "quote": "New mines in B.C. and Yukon could add to the supply, he said.",
        "match_score": 100.0
       }
      ],
@@ -86,24 +445,23 @@
     },
     {
      "id": "F4",
-     "claim": "Le régulateur des minéraux stratégiques du pays doit réexaminer l’interdiction d’exportation du cobalt fin mars.",
-     "quote": "The country’s strategic minerals regulator plans to review the ban in late March",
-     "article_id": "A750de76a46",
+     "claim": "Excess smelting capacity in China has reduced the treatment fees earned by smelters.",
+     "quote": "Excess smelting capacity in China has driven down the fees smelters earn for treating concentrate.",
+     "article_id": "A1a8023de9d",
      "entities": [
-      "régulateur des minéraux stratégiques",
-      "Congo"
+      "China"
      ],
      "site_id": null,
-     "country_iso": "180",
+     "country_iso": "156",
      "numbers": [],
      "evidence": [
       {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "The country’s strategic minerals regulator plans to review the ban in late March",
-       "match_score": 100.0
+       "quote": "Excess smelting capacity in China has driven down the fees smelters earn for treating concentrate.",
+       "match_score": 98.9795918367347
       }
      ],
      "status": "source_unique",
@@ -111,23 +469,22 @@
     },
     {
      "id": "F5",
-     "claim": "Chemaf a commencé l’exploitation mécanisée à Mutoshi en septembre pour constituer des stocks de minerai avant le démarrage de l’usine.",
-     "quote": "Chemaf began mechanized mining at Mutoshi in September to stockpile ore ahead of the plant’s start‑up",
-     "article_id": "A750de76a46",
+     "claim": "Natural Resources Canada reported low treatment charges and a possible need for public financial support.",
+     "quote": "Natural Resources Canada’s July findings identified low treatment charges and the potential need for public financial support.",
+     "article_id": "A1a8023de9d",
      "entities": [
-      "Chemaf",
-      "Mutoshi"
+      "Canada"
      ],
      "site_id": null,
-     "country_iso": "180",
+     "country_iso": "124",
      "numbers": [],
      "evidence": [
       {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Chemaf began mechanized mining at Mutoshi in September to stockpile ore ahead of the plant’s start‑up",
+       "quote": "Natural Resources Canada’s July findings identified low treatment charges and the potential need for public financial support.",
        "match_score": 100.0
       }
      ],
@@ -136,23 +493,24 @@
     }
    ],
    "control": {
-    "event_id": "E-180-chemaf",
+    "event_id": "E-124-british-columbia",
     "passed": false,
     "issues": [
-     "Assertion that DRC represents ≈13.9 % of global copper production is not supported by the provided facts",
-     "Assertion that DRC provides ≈70 % of global cobalt production is presented without supporting source",
-     "Claim that Chemaf's contribution will be well below 1 % of global copper supply is an extrapolation not directly supported by the cited data",
-     "Statements about global copper stock levels and refining capacities (e.g., United States 1 000 kt, Chile 5 300 kt, Australia 730 kt) lack supporting citations",
-     "Assertion that other cobalt producers (Zambia, Russia) can partially offset a DRC export restriction is presented without evidence",
-     "Statement that alternative logistical routes (Indian Ocean ports, land corridors) remain available is unsupported by the given facts",
-     "C1 rejeté : expression non autorisée"
+     "F1 is presented as a confirmed fact despite being from a single source (source_unique)",
+     "F2 is presented as a confirmed fact despite being from a single source (source_unique)",
+     "F3 is presented as a confirmed fact despite being from a single source (source_unique)",
+     "F4 is presented as a confirmed fact despite being from a single source (source_unique)",
+     "F5 is presented as a confirmed fact despite being from a single source (source_unique)",
+     "The claim that Canadian concentrate exports represent ~1% of global mining production relies on data (D1) not provided in the facts",
+     "The claim that the proposed smelter capacity represents ~0.9% of global refined production relies on data (D2) not provided in the facts",
+     "The claim that Canada holds 2.17% of global mining production relies on data (D10, D11) not provided in the facts",
+     "C1 rejeté : opérande non sourcé : 235",
+     "C2 rejeté : opérande non sourcé : 250"
     ],
-    "ungrounded_numbers": [
-     "70"
-    ],
+    "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-29T13:36:59.889308Z"
+    "checked_at": "2026-12-30T12:58:16.840226Z"
    }
   }
  ]

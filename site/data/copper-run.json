@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-29T13:34:56+00:00",
+ "updated": "2026-12-30T12:52:31+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 1
+   "out": 4
   },
   {
    "agent": "extracteur",
-   "out": 5
+   "out": 15
   },
   {
    "agent": "verificateur",
-   "confirmes": 0,
-   "source_unique": 4,
+   "confirmes": 3,
+   "source_unique": 11,
    "rejetes": 1
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 1,
-   "analyses": 1,
+   "evenements": 2,
+   "analyses": 2,
    "breves": 0
   },
   {
@@ -28,14 +28,14 @@
   }
  ],
  "llm_calls": {
-  "groq": 7
+  "groq": 18
  },
  "rejected": [
   {
-   "id": "F1",
+   "id": "F9",
    "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
-   "claim": "Virtus Minerals a obtenu une ligne de crédit de 475 M$ pour achever deux usines de cuivre et de cobalt en RDC.",
-   "reason": "citation introuvable dans la source (score 49)"
+   "claim": "Le Congo interdit les exportations de cobalt",
+   "reason": "citation introuvable dans la source (score 57)"
   }
  ]
 }
