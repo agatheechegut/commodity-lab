@@ -1,56 +1,55 @@
 {
- "updated": "2026-12-30T12:52:31+00:00",
+ "updated": "2026-12-31T13:09:26+00:00",
  "events": [
   {
    "brief": false,
    "event": {
     "id": "E-180-virtus-minerals",
     "commodity": "copper",
-    "title": "Virtus Minerals obtient un financement de 475 M$",
+    "title": "Financement et capacités de production de Virtus Minerals",
     "date": "2026-12-29",
     "site_id": null,
     "country_iso": "180",
     "lat": null,
     "lon": null,
     "fact_ids": [
-     "F6",
-     "F7",
      "F8",
-     "F10",
-     "F11",
+     "F9",
      "F12",
      "F13",
      "F14",
-     "F15"
+     "F15",
+     "F16"
     ],
     "status": "confirme"
    },
    "summary": {
     "event_id": "E-180-virtus-minerals",
-    "title": "Virtus Minerals obtient un financement de 475 M$",
+    "title": "Financement et capacités de production de Virtus Minerals",
     "bullets": [
-     "Virtus Minerals a obtenu une ligne de crédit de 475 millions de dollars auprès de Gemcorp Capital. [F6] [F11]",
-     "Selon northernminer.com, cette ligne de crédit, d’une valeur équivalente à 681 millions de dollars canadiens, financerait la construction de deux usines de cuivre et de cobalt en République démocratique du Congo. [F7] [F10]",
-     "Il s’agit d’une facilité de crédit senior d’une durée de cinq ans. [F8]",
-     "Selon mining-technology.com, le site de Mutoshi devrait produire 50 000 t de cuivre par an une fois opérationnel, tandis que le site d’Étoile ajouterait 24 000 t de cuivre par an, avec une mise en service débutée en décembre et une première production prévue pour février 2027. [F12] [F13] [F14]",
-     "Le projet aurait reçu le soutien du gouvernement américain dans le cadre d’efforts plus larges de sécurisation des chaînes d’approvisionnement en minéraux critiques. [F15]"
+     "Virtus Minerals a obtenu une ligne de crédit de 475 M$ pour financer deux usines de cuivre et de cobalt en RDC, selon mining-technology.com [F8] [F12]",
+     "La ligne de crédit est un financement senior d’une durée de cinq ans [F9]",
+     "Le site Mutoshi devrait produire 50 000 t de cuivre par an une fois opérationnel [F13]",
+     "Le site Étoile devrait ajouter 24 000 t de cuivre par an ; sa mise en service a commencé en décembre, avec une première production prévue pour février 2027 [F14] [F15]",
+     "Plus de 4 000 emplois directs et indirects ont été créés pendant la phase actuelle du projet [F16]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 74\n- Financement de la construction de deux usines de cuivre et de cobalt présenté comme confirmé alors qu’il provient d’une source unique (F7).\n- Production prévue de 50 000 t et 24 000 t de cuivre par an pour Mutoshi et Étoile présentée comme confirmée alors qu’elle provient de sources uniques (F12, F13).\n- Mise en service d’Étoile et première production prévue en février 2027 présentées comme confirmées alors qu’elles proviennent de source unique (F14).\n- Soutien du gouvernement américain présenté comme confirmé alors qu’il provient d’une source unique (F15).\n- Affirmation du volume additionnel de 74 kt représentant {C1} de la production mondiale de cuivre sans source (D1 manquant).\n- Lien entre la ligne de crédit et les sites de Mutoshi et d’Étoile présenté comme certain alors qu’il n’est pas explicitement confirmé dans les sources (extrapolation).\n- C1 rejeté : opérande non sourcé : 50",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 50, 24, 74, 74, 0.32\n- Le pourcentage de l'offre mondiale de cuivre attribué aux sites (calcul {C1}) n’est pas étayé : la source D1 n’est pas fournie dans les faits et le calcul du pourcentage n’est pas présenté.\n- Le chiffre de 0,32 % d’ajout à l’offre mondiale est présenté comme hypothèse mais repose sur le pourcentage non calculé et non sourcé précédemment, donc il n’est pas supporté par les données disponibles.\n- C1 rejeté : opérande non sourcé : 74",
    "computed": [],
    "facts": [
     {
-     "id": "F6",
-     "claim": "Virtus Minerals a obtenu une ligne de crédit de 475 millions de dollars de Gemcorp Capital",
-     "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund",
+     "id": "F8",
+     "claim": "Virtus Minerals a obtenu une ligne de crédit de 475 millions de dollars pour financer deux usines de cuivre et de cobalt en République démocratique du Congo",
+     "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper and cobalt plants in the Democratic Republic of Congo",
      "article_id": "A750de76a46",
      "entities": [
       "Virtus Minerals",
-      "Gemcorp Capital"
+      "Gemcorp Capital",
+      "Democratic Republic of Congo"
      ],
      "site_id": null,
-     "country_iso": null,
+     "country_iso": "180",
      "numbers": [
       "475",
       "681"
@@ -61,7 +60,7 @@
        "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund",
+       "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper and cobalt plants in the Democratic Republic of Congo",
        "match_score": 100.0
       },
       {
@@ -69,7 +68,7 @@
        "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
        "domain": "mining-technology.com",
        "origin": "mining-technology.com",
-       "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf",
+       "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf to finance the recommissioning of the Mutoshi and Étoile copper and cobalt operations in the Democratic Republic of Congo.",
        "match_score": 100.0
       }
      ],
@@ -77,39 +76,15 @@
      "reject_reason": null
     },
     {
-     "id": "F7",
-     "claim": "La ligne de crédit financera la construction de deux usines de cuivre et de cobalt en République démocratique du Congo",
-     "quote": "to finish two copper and cobalt plants in the Democratic Republic of Congo",
-     "article_id": "A750de76a46",
-     "entities": [
-      "Virtus Minerals"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "to finish two copper and cobalt plants in the Democratic Republic of Congo",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": "contredit par mining-technology.com - à arbitrer"
-    },
-    {
-     "id": "F8",
-     "claim": "Il s’agit d’une facilité de crédit senior d’une durée de cinq ans",
+     "id": "F9",
+     "claim": "La ligne de crédit est un financement senior d’une durée de cinq ans",
      "quote": "The five-year senior credit facility from Gemcorp will fund",
      "article_id": "A750de76a46",
      "entities": [
-      "Gemcorp"
+      "Gemcorp Capital"
      ],
      "site_id": null,
-     "country_iso": null,
+     "country_iso": "180",
      "numbers": [],
      "evidence": [
       {
@@ -125,7 +100,7 @@
        "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
        "domain": "mining-technology.com",
        "origin": "mining-technology.com",
-       "quote": "The new five-year senior facility, provided by Gemcorp Capital",
+       "quote": "The new five-year senior facility, provided by Gemcorp Capital, is expected to cover the final phase of capital expenditure",
        "match_score": 100.0
       }
      ],
@@ -133,44 +108,16 @@
      "reject_reason": null
     },
     {
-     "id": "F10",
-     "claim": "Le montant de la ligne de crédit équivaut à 681 millions de dollars canadiens",
-     "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund",
-     "article_id": "A750de76a46",
-     "entities": [
-      "Virtus Minerals",
-      "Gemcorp Capital"
-     ],
-     "site_id": null,
-     "country_iso": null,
-     "numbers": [
-      "475",
-      "681"
-     ],
-     "evidence": [
-      {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F11",
+     "id": "F12",
      "claim": "Virtus Minerals a obtenu un financement de 475 M$ pour relancer les opérations de cuivre et cobalt de Chemaf en RDC.",
      "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf to finance the recommissioning of the Mutoshi and Étoile copper and cobalt operations.",
      "article_id": "A1b1ae72648",
      "entities": [
       "Virtus Minerals",
       "Chemaf",
+      "Gemcorp Capital",
       "Mutoshi",
-      "Étoile",
-      "Democratic Republic of Congo"
+      "Étoile"
      ],
      "site_id": null,
      "country_iso": "180",
@@ -185,28 +132,19 @@
        "origin": "mining-technology.com",
        "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf to finance the recommissioning of the Mutoshi and Étoile copper and cobalt operations.",
        "match_score": 99.66555183946488
-      },
-      {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper and cobalt plants in the Democratic Republic of Congo",
-       "match_score": 100.0
       }
      ],
-     "status": "confirme",
+     "status": "source_unique",
      "reject_reason": null
     },
     {
-     "id": "F12",
-     "claim": "Le site de Mutoshi devrait produire 50 000 t de cuivre par an une fois opérationnel.",
+     "id": "F13",
+     "claim": "Le site Mutoshi devrait produire 50 000 t de cuivre par an une fois opérationnel.",
      "quote": "once operational, the Mutoshi site in Kolwezi is expected to produce 50,000 tonnes (t) of copper and 16,000t of cobalt annually.",
      "article_id": "A1b1ae72648",
      "entities": [
       "Mutoshi",
-      "Kolwezi",
-      "Democratic Republic of Congo"
+      "Chemaf"
      ],
      "site_id": null,
      "country_iso": "180",
@@ -228,14 +166,13 @@
      "reject_reason": null
     },
     {
-     "id": "F13",
-     "claim": "Le site d’Étoile devrait ajouter 24 000 t de cuivre par an.",
+     "id": "F14",
+     "claim": "Le site Étoile devrait ajouter 24 000 t de cuivre par an.",
      "quote": "The Étoile site in Lubumbashi is targeted to add a further 24,000t of copper and 4,000t of cobalt per year.",
      "article_id": "A1b1ae72648",
      "entities": [
       "Étoile",
-      "Lubumbashi",
-      "Democratic Republic of Congo"
+      "Chemaf"
      ],
      "site_id": null,
      "country_iso": "180",
@@ -257,7 +194,7 @@
      "reject_reason": null
     },
     {
-     "id": "F14",
+     "id": "F15",
      "claim": "La mise en service d’Étoile a commencé en décembre, avec la première production de cuivre prévue pour février 2027.",
      "quote": "Commissioning at Étoile began in December, with first copper output projected for February 2027.",
      "article_id": "A1b1ae72648",
@@ -283,25 +220,27 @@
      "reject_reason": null
     },
     {
-     "id": "F15",
-     "claim": "Le projet a reçu le soutien du gouvernement américain dans le cadre d’efforts plus larges de sécurisation des chaînes d’approvisionnement en minéraux critiques.",
-     "quote": "The recommissioning effort has received support from the US Government, which has recognised the project as part of broader efforts.",
+     "id": "F16",
+     "claim": "Plus de 4 000 emplois directs et indirects ont été créés pendant la phase actuelle du projet.",
+     "quote": "More than 4,000 direct and indirect jobs have reportedly been created during the current phase of development under Virtus and Lloyds Metals’ stewardship.",
      "article_id": "A1b1ae72648",
      "entities": [
-      "US Government",
-      "Chemaf"
+      "Virtus Minerals",
+      "Lloyds Metals"
      ],
      "site_id": null,
-     "country_iso": "840",
-     "numbers": [],
+     "country_iso": "180",
+     "numbers": [
+      "4000"
+     ],
      "evidence": [
       {
        "article_id": "A1b1ae72648",
        "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
        "domain": "mining-technology.com",
        "origin": "mining-technology.com",
-       "quote": "The recommissioning effort has received support from the US Government, which has recognised the project as part of broader efforts.",
-       "match_score": 99.24242424242425
+       "quote": "More than 4,000 direct and indirect jobs have reportedly been created during the current phase of development under Virtus and Lloyds Metals’ stewardship.",
+       "match_score": 100.0
       }
      ],
      "status": "source_unique",
@@ -312,78 +251,76 @@
     "event_id": "E-180-virtus-minerals",
     "passed": false,
     "issues": [
-     "Financement de la construction de deux usines de cuivre et de cobalt présenté comme confirmé alors qu’il provient d’une source unique (F7).",
-     "Production prévue de 50 000 t et 24 000 t de cuivre par an pour Mutoshi et Étoile présentée comme confirmée alors qu’elle provient de sources uniques (F12, F13).",
-     "Mise en service d’Étoile et première production prévue en février 2027 présentées comme confirmées alors qu’elles proviennent de source unique (F14).",
-     "Soutien du gouvernement américain présenté comme confirmé alors qu’il provient d’une source unique (F15).",
-     "Affirmation du volume additionnel de 74 kt représentant {C1} de la production mondiale de cuivre sans source (D1 manquant).",
-     "Lien entre la ligne de crédit et les sites de Mutoshi et d’Étoile présenté comme certain alors qu’il n’est pas explicitement confirmé dans les sources (extrapolation).",
-     "C1 rejeté : opérande non sourcé : 50"
+     "Le pourcentage de l'offre mondiale de cuivre attribué aux sites (calcul {C1}) n’est pas étayé : la source D1 n’est pas fournie dans les faits et le calcul du pourcentage n’est pas présenté.",
+     "Le chiffre de 0,32 % d’ajout à l’offre mondiale est présenté comme hypothèse mais repose sur le pourcentage non calculé et non sourcé précédemment, donc il n’est pas supporté par les données disponibles.",
+     "C1 rejeté : opérande non sourcé : 74"
     ],
     "ungrounded_numbers": [
-     "74"
+     "50",
+     "24",
+     "74",
+     "74",
+     "0.32"
     ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-30T12:55:56.040854Z"
+    "checked_at": "2026-12-31T13:13:10.913800Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-124-british-columbia",
+    "id": "E-152-los-bronces",
     "commodity": "copper",
-    "title": "Exportations et projets de cuivre en Colombie‑Britannique",
-    "date": "2026-12-29",
+    "title": "Situation de la mine Los Bronces",
+    "date": "2026-12-30",
     "site_id": null,
-    "country_iso": "124",
+    "country_iso": "152",
     "lat": null,
     "lon": null,
     "fact_ids": [
      "F1",
      "F2",
      "F3",
-     "F4",
-     "F5"
+     "F4"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-124-british-columbia",
-    "title": "Exportations et projets de cuivre en Colombie‑Britannique",
+    "event_id": "E-152-los-bronces",
+    "title": "Situation de la mine Los Bronces",
     "bullets": [
-     "Selon northernminer.com, le Canada exporte environ 235 000 tonnes de concentré de cuivre chaque année, principalement provenant de la Colombie‑Britannique. [F1]",
-     "Selon northernminer.com, un projet de fonderie côtière proposé en Colombie‑Britannique pourrait produire environ 250 000 tonnes de cuivre par an. [F2]",
-     "Selon northernminer.com, de nouveaux mines prévues en Colombie‑Britannique et au Yukon devraient augmenter l’offre de cuivre. [F3]",
-     "Selon northernminer.com, un excédent de capacité de fusion en Chine a entraîné une baisse des frais de traitement perçus par les fonderies. [F4]",
-     "Selon northernminer.com, Ressources naturelles Canada a signalé de faibles frais de traitement et la possible nécessité d’un soutien financier public. [F5]"
+     "Selon northernminer.com, Los Bronces aurait produit 164 600 tonnes de cuivre l’an dernier [F1]",
+     "Selon northernminer.com, la crise environnementale aurait entraîné l’arrêt indéfini de la mine Los Bronces [F2]",
+     "Selon northernminer.com, le régulateur environnemental chilien aurait enregistré au moins 17 déversements depuis le 25 novembre [F3]",
+     "Selon northernminer.com, un tribunal environnemental aurait prolongé la suspension des opérations jusqu’au 15 janvier [F4]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - F1 is presented as a confirmed fact despite being from a single source (source_unique)\n- F2 is presented as a confirmed fact despite being from a single source (source_unique)\n- F3 is presented as a confirmed fact despite being from a single source (source_unique)\n- F4 is presented as a confirmed fact despite being from a single source (source_unique)\n- F5 is presented as a confirmed fact despite being from a single source (source_unique)\n- The claim that Canadian concentrate exports represent ~1% of global mining production relies on data (D1) not provided in the facts\n- The claim that the proposed smelter capacity represents ~0.9% of global refined production relies on data (D2) not provided in the facts\n- The claim that Canada holds 2.17% of global mining production relies on data (D10, D11) not provided in the facts\n- C1 rejeté : opérande non sourcé : 235\n- C2 rejeté : opérande non sourcé : 250",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 164.6\n- La production de 164 600 tonnes de cuivre l’an dernier est présentée comme un fait confirmé alors qu’elle ne provient que d’une source unique (F1)\n- Les pourcentages {C1} et {C2} sont calculés à partir de données (D1, D13) qui ne sont pas fournies dans les faits cités, donc non étayés\n- L’affirmation que le marché peut absorber la perte grâce aux stocks globaux et à la capacité excédentaire d’autres mines est présentée comme certaine sans preuve ni source\n- C1 rejeté : opérande non sourcé : 164.6\n- C2 rejeté : opérande non sourcé : 164.6",
    "computed": [],
    "facts": [
     {
      "id": "F1",
-     "claim": "Canada exports roughly 235,000 tonnes of copper concentrate annually, mainly from British Columbia.",
-     "quote": "Canada exports about 235,000 tonnes of copper in concentrate a year, mostly from B.C.",
-     "article_id": "A1a8023de9d",
+     "claim": "Los Bronces a produit 164 600 tonnes de cuivre l’an dernier.",
+     "quote": "produced 164,600 tonnes of copper last year",
+     "article_id": "A72e180300f",
      "entities": [
-      "Canada",
-      "British Columbia"
+      "Los Bronces",
+      "Anglo American"
      ],
      "site_id": null,
-     "country_iso": "124",
+     "country_iso": "152",
      "numbers": [
-      "235000"
+      "164600"
      ],
      "evidence": [
       {
-       "article_id": "A1a8023de9d",
-       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "article_id": "A72e180300f",
+       "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Canada exports about 235,000 tonnes of copper in concentrate a year, mostly from B.C.",
+       "quote": "produced 164,600 tonnes of copper last year",
        "match_score": 100.0
       }
      ],
@@ -392,25 +329,24 @@
     },
     {
      "id": "F2",
-     "claim": "A proposed coastal smelter in British Columbia could produce about 250,000 tonnes of copper per year.",
-     "quote": "He envisions a coastal plant capable of producing about 250,000 tonnes of copper a year.",
-     "article_id": "A1a8023de9d",
+     "claim": "La crise environnementale a entraîné l’arrêt indéfini de la mine Los Bronces.",
+     "quote": "forced the indefinite shutdown of one of the world’s largest copper mines",
+     "article_id": "A72e180300f",
      "entities": [
-      "Canada",
-      "British Columbia"
+      "Los Bronces",
+      "Anglo American",
+      "Chili"
      ],
      "site_id": null,
-     "country_iso": "124",
-     "numbers": [
-      "250000"
-     ],
+     "country_iso": "152",
+     "numbers": [],
      "evidence": [
       {
-       "article_id": "A1a8023de9d",
-       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "article_id": "A72e180300f",
+       "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "He envisions a coastal plant capable of producing about 250,000 tonnes of copper a year.",
+       "quote": "forced the indefinite shutdown of one of the world’s largest copper mines",
        "match_score": 100.0
       }
      ],
@@ -419,24 +355,25 @@
     },
     {
      "id": "F3",
-     "claim": "Upcoming mines in British Columbia and Yukon are expected to increase copper supply.",
-     "quote": "New mines in B.C. and Yukon could add to the supply, he said.",
-     "article_id": "A1a8023de9d",
+     "claim": "Le régulateur environnemental chilien a enregistré au moins 17 déversements depuis le 25 novembre.",
+     "quote": "Chile’s environmental regulator has recorded at least 17 spills since Nov. 25 into the San Francisco River",
+     "article_id": "A72e180300f",
      "entities": [
-      "British Columbia",
-      "Yukon",
-      "Canada"
+      "Chili"
      ],
      "site_id": null,
-     "country_iso": "124",
-     "numbers": [],
+     "country_iso": "152",
+     "numbers": [
+      "17",
+      "25"
+     ],
      "evidence": [
       {
-       "article_id": "A1a8023de9d",
-       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "article_id": "A72e180300f",
+       "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "New mines in B.C. and Yukon could add to the supply, he said.",
+       "quote": "Chile’s environmental regulator has recorded at least 17 spills since Nov. 25 into the San Francisco River",
        "match_score": 100.0
       }
      ],
@@ -445,35 +382,87 @@
     },
     {
      "id": "F4",
-     "claim": "Excess smelting capacity in China has reduced the treatment fees earned by smelters.",
-     "quote": "Excess smelting capacity in China has driven down the fees smelters earn for treating concentrate.",
-     "article_id": "A1a8023de9d",
+     "claim": "Un tribunal environnemental a prolongé la suspension des opérations jusqu’au 15 janvier.",
+     "quote": "An environmental court has extended the suspension of operations until Jan. 15",
+     "article_id": "A72e180300f",
      "entities": [
-      "China"
+      "Chili"
      ],
      "site_id": null,
-     "country_iso": "156",
-     "numbers": [],
+     "country_iso": "152",
+     "numbers": [
+      "15"
+     ],
      "evidence": [
       {
-       "article_id": "A1a8023de9d",
-       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "article_id": "A72e180300f",
+       "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Excess smelting capacity in China has driven down the fees smelters earn for treating concentrate.",
-       "match_score": 98.9795918367347
+       "quote": "An environmental court has extended the suspension of operations until Jan. 15",
+       "match_score": 100.0
       }
      ],
      "status": "source_unique",
      "reject_reason": null
-    },
+    }
+   ],
+   "control": {
+    "event_id": "E-152-los-bronces",
+    "passed": false,
+    "issues": [
+     "La production de 164 600 tonnes de cuivre l’an dernier est présentée comme un fait confirmé alors qu’elle ne provient que d’une source unique (F1)",
+     "Les pourcentages {C1} et {C2} sont calculés à partir de données (D1, D13) qui ne sont pas fournies dans les faits cités, donc non étayés",
+     "L’affirmation que le marché peut absorber la perte grâce aux stocks globaux et à la capacité excédentaire d’autres mines est présentée comme certaine sans preuve ni source",
+     "C1 rejeté : opérande non sourcé : 164.6",
+     "C2 rejeté : opérande non sourcé : 164.6"
+    ],
+    "ungrounded_numbers": [
+     "164.6"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-31T13:15:11.544643Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-124-british-columbia",
+    "commodity": "copper",
+    "title": "Projet de fondeur de cuivre en Colombie‑Britannique",
+    "date": "2026-12-29",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F6",
+     "F7"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-124-british-columbia",
+    "title": "Projet de fondeur de cuivre en Colombie‑Britannique",
+    "bullets": [
+     "Le Canada prévoit de lancer une étude de faisabilité pour un fondeur de cuivre sur la côte de la Colombie‑Britannique. [F6]",
+     "L’étude de faisabilité vise à créer une capacité de production de cuivre raffiné. [F6]",
+     "L’objectif du projet est de fournir du cuivre raffiné aux acheteurs en Grande‑Bretagne et dans l’Union européenne. [F7]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 60\n- Les affirmations chiffrées sur la part du Canada (1,1 %) et la production mondiale de cuivre raffiné (29 000 kt) ne sont pas soutenues par les faits fournis (seuls F6 et F7 sont cités)\n- Les pourcentages d’importations européennes provenant du Chili, de la RDC et de la Chine ainsi que le stock global de cuivre raffiné (29 000 kt) ne sont pas appuyés par les faits fournis\n- Les faits provenant d’une source unique (F6, F7) sont présentés comme confirmés sans mention de leur caractère unique\n- C1 rejeté : opérande non sourcé : 0.011",
+   "computed": [],
+   "facts": [
     {
-     "id": "F5",
-     "claim": "Natural Resources Canada reported low treatment charges and a possible need for public financial support.",
-     "quote": "Natural Resources Canada’s July findings identified low treatment charges and the potential need for public financial support.",
+     "id": "F6",
+     "claim": "Le Canada devrait lancer une étude de faisabilité pour un fondeur de cuivre sur la côte de la Colombie‑Britannique.",
+     "quote": "Canada should launch a feasibility study for a copper smelter on the British Columbia coast",
      "article_id": "A1a8023de9d",
      "entities": [
-      "Canada"
+      "Canada",
+      "British Columbia"
      ],
      "site_id": null,
      "country_iso": "124",
@@ -484,7 +473,32 @@
        "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "Natural Resources Canada’s July findings identified low treatment charges and the potential need for public financial support.",
+       "quote": "Canada should launch a feasibility study for a copper smelter on the British Columbia coast",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F7",
+     "claim": "L’objectif est de fournir du cuivre raffiné aux acheteurs en Grande‑Bretagne et dans l’Union européenne.",
+     "quote": "so it can supply refined metal to buyers in Britain and the European Union",
+     "article_id": "A1a8023de9d",
+     "entities": [
+      "Britain",
+      "European Union"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "so it can supply refined metal to buyers in Britain and the European Union",
        "match_score": 100.0
       }
      ],
@@ -496,21 +510,92 @@
     "event_id": "E-124-british-columbia",
     "passed": false,
     "issues": [
-     "F1 is presented as a confirmed fact despite being from a single source (source_unique)",
-     "F2 is presented as a confirmed fact despite being from a single source (source_unique)",
-     "F3 is presented as a confirmed fact despite being from a single source (source_unique)",
-     "F4 is presented as a confirmed fact despite being from a single source (source_unique)",
-     "F5 is presented as a confirmed fact despite being from a single source (source_unique)",
-     "The claim that Canadian concentrate exports represent ~1% of global mining production relies on data (D1) not provided in the facts",
-     "The claim that the proposed smelter capacity represents ~0.9% of global refined production relies on data (D2) not provided in the facts",
-     "The claim that Canada holds 2.17% of global mining production relies on data (D10, D11) not provided in the facts",
-     "C1 rejeté : opérande non sourcé : 235",
-     "C2 rejeté : opérande non sourcé : 250"
+     "Les affirmations chiffrées sur la part du Canada (1,1 %) et la production mondiale de cuivre raffiné (29 000 kt) ne sont pas soutenues par les faits fournis (seuls F6 et F7 sont cités)",
+     "Les pourcentages d’importations européennes provenant du Chili, de la RDC et de la Chine ainsi que le stock global de cuivre raffiné (29 000 kt) ne sont pas appuyés par les faits fournis",
+     "Les faits provenant d’une source unique (F6, F7) sont présentés comme confirmés sans mention de leur caractère unique",
+     "C1 rejeté : opérande non sourcé : 0.011"
     ],
-    "ungrounded_numbers": [],
+    "ungrounded_numbers": [
+     "60"
+    ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2026-12-30T12:58:16.840226Z"
+    "checked_at": "2026-12-31T13:17:11.124435Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-578-acg-metals",
+    "commodity": "copper",
+    "title": "ACG Metals cible la production de cuivre",
+    "date": "2026-12-30",
+    "site_id": null,
+    "country_iso": "578",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F11"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-578-acg-metals",
+    "title": "ACG Metals cible la production de cuivre",
+    "bullets": [
+     "Selon mining-technology.com, ACG Metals a acquis Blue Moon Norway. [F11]",
+     "Blue Moon Norway détient une participation majoritaire dans le projet cuivre Nussir en Norvège. [F11]",
+     "ACG Metals envisage de devenir un producteur principalement axé sur le cuivre suite à cette acquisition. [F11]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 200\n- Misattribution of source: the statement attributes the acquisition to mining-technology.com, which is not supported by the cited source [F11].\n- The claim that ACG Metals has “finalisé l'acquisition” of Blue Moon Norway is not directly confirmed by the fact, which only states the aim after acquiring.\n- The assertion that the acquisition “renforce son positionnement sur le maillon minier de la chaîne de valeur du cuivre” is an extrapolation not substantiated by the cited fact.\n- C1 rejeté : opérande non sourcé : 200",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F11",
+     "claim": "ACG Metals aims to become a copper‑focused producer after acquiring Blue Moon Norway, which holds a majority stake in the Nussir copper project in Norway.",
+     "quote": "The deal supports ACG’s broader strategy to build a copper‑focused producer, following its December 2026 acquisition of Blue Moon Norway",
+     "article_id": "Afea703684b",
+     "entities": [
+      "ACG Metals",
+      "Blue Moon Norway",
+      "Nussir copper project"
+     ],
+     "site_id": null,
+     "country_iso": "578",
+     "numbers": [
+      "2026"
+     ],
+     "evidence": [
+      {
+       "article_id": "Afea703684b",
+       "url": "https://www.mining-technology.com/news/acg-metals-zinc-offtake-mercuria/",
+       "domain": "mining-technology.com",
+       "origin": "mining-technology.com",
+       "quote": "The deal supports ACG’s broader strategy to build a copper‑focused producer, following its December 2026 acquisition of Blue Moon Norway",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-578-acg-metals",
+    "passed": false,
+    "issues": [
+     "Misattribution of source: the statement attributes the acquisition to mining-technology.com, which is not supported by the cited source [F11].",
+     "The claim that ACG Metals has “finalisé l'acquisition” of Blue Moon Norway is not directly confirmed by the fact, which only states the aim after acquiring.",
+     "The assertion that the acquisition “renforce son positionnement sur le maillon minier de la chaîne de valeur du cuivre” is an extrapolation not substantiated by the cited fact.",
+     "C1 rejeté : opérande non sourcé : 200"
+    ],
+    "ungrounded_numbers": [
+     "200"
+    ],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2026-12-31T13:19:10.948326Z"
    }
   }
  ]
