@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-31T13:09:26+00:00",
+ "updated": "2027-01-01T13:42:00+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 5
+   "out": 7
   },
   {
    "agent": "extracteur",
-   "out": 16
+   "out": 19
   },
   {
    "agent": "verificateur",
    "confirmes": 2,
-   "source_unique": 12,
-   "rejetes": 2
+   "source_unique": 14,
+   "rejetes": 3
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 4,
-   "analyses": 4,
+   "evenements": 5,
+   "analyses": 5,
    "breves": 0
   },
   {
@@ -28,20 +28,26 @@
   }
  ],
  "llm_calls": {
-  "groq": 31
+  "groq": 42
  },
  "rejected": [
   {
-   "id": "F5",
-   "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
-   "claim": "Anglo American a engagé 100 millions de dollars d’aide d’urgence.",
-   "reason": "citation introuvable dans la source (score 89)"
+   "id": "F2",
+   "url": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+   "claim": "Le prix du cuivre a bondi de 18,6 % à 6,4965 $ la livre sur le contrat Comex de mars",
+   "reason": "chiffres absents de la citation : [6496.0]"
   },
   {
-   "id": "F10",
-   "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
-   "claim": "Le Congo interdit les exportations de cobalt",
-   "reason": "citation introuvable dans la source (score 48)"
+   "id": "F3",
+   "url": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+   "claim": "Plus de 137 000 contrats, soit environ 1,6 million de tonnes de cuivre, ont été échangés en matinée",
+   "reason": "citation introuvable dans la source (score 77)"
+  },
+  {
+   "id": "F5",
+   "url": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+   "claim": "Un tarif de 30 % prévu pour 2028 devrait inciter davantage d’expéditions vers les États‑Unis, resserrant l’offre ailleurs",
+   "reason": "citation introuvable dans la source (score 86)"
   }
  ]
 }
