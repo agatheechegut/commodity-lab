@@ -1,25 +1,25 @@
 {
- "updated": "2027-01-01T13:42:00+00:00",
+ "updated": "2027-01-02T12:17:04+00:00",
  "offline": false,
  "trace": [
   {
    "agent": "collecteur",
-   "out": 7
+   "out": 5
   },
   {
    "agent": "extracteur",
-   "out": 19
+   "out": 10
   },
   {
    "agent": "verificateur",
-   "confirmes": 2,
-   "source_unique": 14,
-   "rejetes": 3
+   "confirmes": 0,
+   "source_unique": 10,
+   "rejetes": 0
   },
   {
    "agent": "resumeur+analyste",
-   "evenements": 5,
-   "analyses": 5,
+   "evenements": 3,
+   "analyses": 3,
    "breves": 0
   },
   {
@@ -28,26 +28,7 @@
   }
  ],
  "llm_calls": {
-  "groq": 42
+  "groq": 24
  },
- "rejected": [
-  {
-   "id": "F2",
-   "url": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
-   "claim": "Le prix du cuivre a bondi de 18,6 % à 6,4965 $ la livre sur le contrat Comex de mars",
-   "reason": "chiffres absents de la citation : [6496.0]"
-  },
-  {
-   "id": "F3",
-   "url": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
-   "claim": "Plus de 137 000 contrats, soit environ 1,6 million de tonnes de cuivre, ont été échangés en matinée",
-   "reason": "citation introuvable dans la source (score 77)"
-  },
-  {
-   "id": "F5",
-   "url": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
-   "claim": "Un tarif de 30 % prévu pour 2028 devrait inciter davantage d’expéditions vers les États‑Unis, resserrant l’offre ailleurs",
-   "reason": "citation introuvable dans la source (score 86)"
-  }
- ]
+ "rejected": []
 }

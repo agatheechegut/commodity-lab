@@ -1,292 +1,53 @@
 {
- "updated": "2027-01-01T13:42:00+00:00",
+ "updated": "2027-01-02T12:17:04+00:00",
  "events": [
   {
    "brief": false,
    "event": {
-    "id": "E-180-virtus-minerals",
+    "id": "E-056-los-bronces",
     "commodity": "copper",
-    "title": "Financement et projets de cuivre de Virtus Minerals",
-    "date": "2026-12-29",
-    "site_id": null,
-    "country_iso": "180",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F12",
-     "F15",
-     "F16",
-     "F17",
-     "F18",
-     "F19"
-    ],
-    "status": "confirme"
-   },
-   "summary": {
-    "event_id": "E-180-virtus-minerals",
-    "title": "Financement et projets de cuivre de Virtus Minerals",
-    "bullets": [
-     "Virtus Minerals a obtenu une ligne de crédit de 475 M$ pour achever deux usines de cuivre en République démocratique du Congo. [F12] [F15]",
-     "Selon mining-technology.com, le site de Mutoshi pourrait produire environ 50 000 t de cuivre par an une fois opérationnel. [F16]",
-     "Selon mining-technology.com, le site d’Étoile pourrait ajouter environ 24 000 t de cuivre par an. [F17]",
-     "Selon mining-technology.com, la mise en service du site d’Étoile aurait commencé en décembre, avec une première production de cuivre prévue pour février 2027. [F18]",
-     "Selon mining-technology.com, le projet bénéficierait du soutien du gouvernement américain dans le cadre du renforcement des chaînes d'approvisionnement en minéraux critiques. [F19]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - La phrase \"Les capacités combinées de Mutosi et d’Étoile représentent 0,32 de la production minière mondiale de cuivre prévue pour 2025 ([D1]), soit environ 0,32 % de l’offre globale\" n’est pas soutenue par les faits ou données fournis (aucune source D1 n’est citée).\n- L’affirmation \"Les stocks mondiaux de cuivre sont considérés comme modérés\" n’est appuyée par aucune donnée ou source présentée dans les faits.",
-   "computed": [
-    {
-     "id": "C1",
-     "label": "Pourcentage de la production mondiale de cuivre représenté par les nouvelles capacités de Mutoshi et d’Étoile",
-     "value": 0.32,
-     "unit": "%",
-     "source_url": "",
-     "source_label": "Calcul (code)",
-     "formula": "(50000+24000)/(23000*1000)*100"
-    }
-   ],
-   "facts": [
-    {
-     "id": "F12",
-     "claim": "Virtus Minerals a obtenu une ligne de crédit de 475 M$ pour achever deux usines de cuivre en République démocratique du Congo.",
-     "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper",
-     "article_id": "A750de76a46",
-     "entities": [
-      "Virtus Minerals",
-      "Gemcorp Capital",
-      "Democratic Republic of Congo"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "475",
-      "681"
-     ],
-     "evidence": [
-      {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper",
-       "match_score": 100.0
-      },
-      {
-       "article_id": "A1b1ae72648",
-       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf to finance the recommissioning of the Mutoshi and Étoile copper and cobalt operations in the Democratic Republic of Congo.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "confirme",
-     "reject_reason": null
-    },
-    {
-     "id": "F15",
-     "claim": "Virtus Minerals a obtenu un financement de 475 M$ pour relancer les opérations de cuivre et cobalt de Chemaf en République démocratique du Congo.",
-     "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf to finance the recommissioning of the Mutoshi and Étoile copper and cobalt operations in the Democratic Republic of Congo",
-     "article_id": "A1b1ae72648",
-     "entities": [
-      "Virtus Minerals",
-      "Chemaf",
-      "Gemcorp Capital",
-      "Democratic Republic of Congo"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "475"
-     ],
-     "evidence": [
-      {
-       "article_id": "A1b1ae72648",
-       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Virtus Minerals has obtained a $475m credit facility for Chemaf to finance the recommissioning of the Mutoshi and Étoile copper and cobalt operations in the Democratic Republic of Congo",
-       "match_score": 100.0
-      },
-      {
-       "article_id": "A750de76a46",
-       "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper and cobalt plants in the Democratic Republic of Congo",
-       "match_score": 100.0
-      }
-     ],
-     "status": "confirme",
-     "reject_reason": null
-    },
-    {
-     "id": "F16",
-     "claim": "Le site de Mutoshi devrait produire 50 000 t de cuivre par an une fois opérationnel.",
-     "quote": "once operational, the Mutoshi site in Kolwezi is expected to produce 50,000 tonnes (t) of copper and 16,000t of cobalt annually",
-     "article_id": "A1b1ae72648",
-     "entities": [
-      "Mutoshi",
-      "Kolwezi"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "50000",
-      "16000"
-     ],
-     "evidence": [
-      {
-       "article_id": "A1b1ae72648",
-       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "once operational, the Mutoshi site in Kolwezi is expected to produce 50,000 tonnes (t) of copper and 16,000t of cobalt annually",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F17",
-     "claim": "Le site d’Étoile devrait ajouter 24 000 t de cuivre par an.",
-     "quote": "The Étoile site in Lubumbashi is targeted to add a further 24,000t of copper and 4,000t of cobalt per year",
-     "article_id": "A1b1ae72648",
-     "entities": [
-      "Étoile",
-      "Lubumbashi"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "24000",
-      "4000"
-     ],
-     "evidence": [
-      {
-       "article_id": "A1b1ae72648",
-       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "The Étoile site in Lubumbashi is targeted to add a further 24,000t of copper and 4,000t of cobalt per year",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F18",
-     "claim": "La mise en service d’Étoile a commencé en décembre, avec une première production de cuivre prévue pour février 2027.",
-     "quote": "Commissioning at Étoile began in December, with first copper output projected for February 2027",
-     "article_id": "A1b1ae72648",
-     "entities": [
-      "Étoile"
-     ],
-     "site_id": null,
-     "country_iso": "180",
-     "numbers": [
-      "2027"
-     ],
-     "evidence": [
-      {
-       "article_id": "A1b1ae72648",
-       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "Commissioning at Étoile began in December, with first copper output projected for February 2027",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F19",
-     "claim": "Le projet bénéficie du soutien du gouvernement américain dans le cadre du renforcement des chaînes d'approvisionnement en minéraux critiques.",
-     "quote": "The recommissioning effort has received support from the US Government, which has recognised the project as part of broader efforts to strengthen critical mineral supply chains",
-     "article_id": "A1b1ae72648",
-     "entities": [
-      "US Government"
-     ],
-     "site_id": null,
-     "country_iso": "840",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A1b1ae72648",
-       "url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "The recommissioning effort has received support from the US Government, which has recognised the project as part of broader efforts to strengthen critical mineral supply chains",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-180-virtus-minerals",
-    "passed": false,
-    "issues": [
-     "La phrase \"Les capacités combinées de Mutosi et d’Étoile représentent 0,32 de la production minière mondiale de cuivre prévue pour 2025 ([D1]), soit environ 0,32 % de l’offre globale\" n’est pas soutenue par les faits ou données fournis (aucune source D1 n’est citée).",
-     "L’affirmation \"Les stocks mondiaux de cuivre sont considérés comme modérés\" n’est appuyée par aucune donnée ou source présentée dans les faits."
-    ],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2027-01-01T13:47:26.991697Z"
-   }
-  },
-  {
-   "brief": false,
-   "event": {
-    "id": "E-152-anglo-american",
-    "commodity": "copper",
-    "title": "Incidents environnementaux chez Anglo American au Chili",
+    "title": "Situation de la mine Los Bronces",
     "date": "2026-12-30",
     "site_id": null,
-    "country_iso": "152",
+    "country_iso": "056",
     "lat": null,
     "lon": null,
     "fact_ids": [
+     "F3",
+     "F4",
+     "F5",
      "F6",
-     "F7",
-     "F8",
-     "F9",
-     "F10"
+     "F7"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-152-anglo-american",
-    "title": "Incidents environnementaux chez Anglo American au Chili",
+    "event_id": "E-056-los-bronces",
+    "title": "Situation de la mine Los Bronces",
     "bullets": [
-     "Selon northernminer.com, la mine Los Bronces a produit 164 600 tonnes de cuivre l’an dernier [F6].",
-     "Selon northernminer.com, le régulateur chilien a ordonné à Anglo American de retirer les liquides contaminés et a prolongé la suspension jusqu’au 15 janvier [F7].",
-     "Selon northernminer.com, Anglo American a engagé une aide d’urgence de 100 millions de dollars pour le secours lié aux déversements [F8].",
-     "Selon northernminer.com, les déversements ont entraîné l’arrêt indéfini d’une des plus grandes mines de cuivre du monde, avec au moins 17 incidents enregistrés depuis le 25 novembre dans le cours d’eau San Francisco [F9] [F10]."
+     "Selon northernminer.com, la mine Los Bronces aurait produit 164 600 tonnes de cuivre l'année dernière. [F3]",
+     "Selon northernminer.com, la mine aurait été fermée indéfiniment à cause des déversements. [F4]",
+     "Selon northernminer.com, le régulateur environnemental chilien aurait enregistré au moins 17 déversements depuis le 25 novembre. [F5]",
+     "Selon northernminer.com, un tribunal environnemental aurait prolongé la suspension des opérations jusqu'au 15 janvier. [F6]",
+     "Selon northernminer.com, Anglo aurait promis une aide d'urgence de 100 millions de dollars pour le secours lié aux déversements. [F7]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - une puce du résumé n'est pas sourcée\n- Utilisation de placeholders non définis {C1} et {C2} pour les pourcentages de production mondiale et chilienne, sans calcul ni donnée de soutien\n- Les pourcentages de production mondiale (23 000 kt) et chilienne (5 300 kt) ainsi que la part du Chili (23,04 %) proviennent d’une source unique (D1, D13, D14) mais sont présentés comme des faits confirmés sans mention de leur caractère unique\n- C1 rejeté : opérande non sourcé : 164.6\n- C2 rejeté : opérande non sourcé : 164.6",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Assertion that Los Bronces represents {C1} of global copper production in 2025 and about 3 % of Chilean production is not supported by the cited facts\n- Statement that Chile holds 23.04 % of global mining production (D13) is not supported by the provided data\n- Use of placeholders {C1}, D1, D13 without corresponding factual values\n- C1 rejeté : opérande non sourcé : 2.3e+07",
    "computed": [],
    "facts": [
     {
-     "id": "F6",
+     "id": "F3",
      "claim": "Los Bronces produced 164,600 tonnes of copper last year",
      "quote": "Los Bronces, in which Anglo holds just over 50%, produced 164,600 tonnes of copper last year",
      "article_id": "A72e180300f",
      "entities": [
-      "Anglo American",
       "Los Bronces",
-      "Chile"
+      "Anglo American",
+      "copper"
      ],
      "site_id": null,
-     "country_iso": "152",
+     "country_iso": "056",
      "numbers": [
       "50",
       "164600"
@@ -305,73 +66,16 @@
      "reject_reason": null
     },
     {
-     "id": "F7",
-     "claim": "The regulator ordered Anglo to remove contaminated liquids and extend the suspension until Jan. 15",
-     "quote": "The regulator ordered Anglo on Monday to remove residual contaminated liquids from the mine and seal containment structures. An environmental court has extended the suspension of operations until Jan. 15",
-     "article_id": "A72e180300f",
-     "entities": [
-      "Anglo American",
-      "Chile",
-      "environmental regulator"
-     ],
-     "site_id": null,
-     "country_iso": "152",
-     "numbers": [
-      "15"
-     ],
-     "evidence": [
-      {
-       "article_id": "A72e180300f",
-       "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "The regulator ordered Anglo on Monday to remove residual contaminated liquids from the mine and seal containment structures. An environmental court has extended the suspension of operations until Jan.",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F8",
-     "claim": "Anglo pledged $100 million in emergency aid for spill relief",
-     "quote": "Anglo American (LSE: AAL) has committed $100 million (C$144 million) in emergency aid after a series of spills",
-     "article_id": "A72e180300f",
-     "entities": [
-      "Anglo American",
-      "Chile"
-     ],
-     "site_id": null,
-     "country_iso": "152",
-     "numbers": [
-      "100",
-      "144"
-     ],
-     "evidence": [
-      {
-       "article_id": "A72e180300f",
-       "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Anglo American (LSE: AAL) has committed $100 million (C$144 million) in emergency aid after a series of spills",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F9",
-     "claim": "The spills forced the indefinite shutdown of one of the world’s largest copper mines",
+     "id": "F4",
+     "claim": "The mine has been shut down indefinitely due to the spills",
      "quote": "The environmental crisis has forced the indefinite shutdown of one of the world’s largest copper mines",
      "article_id": "A72e180300f",
      "entities": [
-      "Anglo American",
       "Los Bronces",
-      "Chile"
+      "Anglo American"
      ],
      "site_id": null,
-     "country_iso": "152",
+     "country_iso": "056",
      "numbers": [],
      "evidence": [
       {
@@ -387,8 +91,8 @@
      "reject_reason": null
     },
     {
-     "id": "F10",
-     "claim": "Chile’s environmental regulator recorded at least 17 spills since Nov. 25 into the San Francisco River",
+     "id": "F5",
+     "claim": "Chile’s environmental regulator recorded at least 17 spills since Nov. 25",
      "quote": "Chile’s environmental regulator has recorded at least 17 spills since Nov. 25 into the San Francisco River",
      "article_id": "A72e180300f",
      "entities": [
@@ -396,7 +100,7 @@
       "environmental regulator"
      ],
      "site_id": null,
-     "country_iso": "152",
+     "country_iso": "056",
      "numbers": [
       "17",
       "25"
@@ -413,30 +117,204 @@
      ],
      "status": "source_unique",
      "reject_reason": null
+    },
+    {
+     "id": "F6",
+     "claim": "An environmental court extended the suspension of operations until Jan. 15",
+     "quote": "An environmental court has extended the suspension of operations until Jan. 15",
+     "article_id": "A72e180300f",
+     "entities": [
+      "environmental court",
+      "Los Bronces"
+     ],
+     "site_id": null,
+     "country_iso": "056",
+     "numbers": [
+      "15"
+     ],
+     "evidence": [
+      {
+       "article_id": "A72e180300f",
+       "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "An environmental court has extended the suspension of operations until Jan. 15",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F7",
+     "claim": "Anglo pledged $100 million in emergency aid for spill relief",
+     "quote": "Anglo American (LSE: AAL) has committed $100 million (C$144 million) in emergency aid",
+     "article_id": "A72e180300f",
+     "entities": [
+      "Anglo American",
+      "Chile"
+     ],
+     "site_id": null,
+     "country_iso": "056",
+     "numbers": [
+      "100",
+      "144"
+     ],
+     "evidence": [
+      {
+       "article_id": "A72e180300f",
+       "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Anglo American (LSE: AAL) has committed $100 million (C$144 million) in emergency aid",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
     }
    ],
    "control": {
-    "event_id": "E-152-anglo-american",
+    "event_id": "E-056-los-bronces",
     "passed": false,
     "issues": [
-     "une puce du résumé n'est pas sourcée",
-     "Utilisation de placeholders non définis {C1} et {C2} pour les pourcentages de production mondiale et chilienne, sans calcul ni donnée de soutien",
-     "Les pourcentages de production mondiale (23 000 kt) et chilienne (5 300 kt) ainsi que la part du Chili (23,04 %) proviennent d’une source unique (D1, D13, D14) mais sont présentés comme des faits confirmés sans mention de leur caractère unique",
-     "C1 rejeté : opérande non sourcé : 164.6",
-     "C2 rejeté : opérande non sourcé : 164.6"
+     "Assertion that Los Bronces represents {C1} of global copper production in 2025 and about 3 % of Chilean production is not supported by the cited facts",
+     "Statement that Chile holds 23.04 % of global mining production (D13) is not supported by the provided data",
+     "Use of placeholders {C1}, D1, D13 without corresponding factual values",
+     "C1 rejeté : opérande non sourcé : 2.3e+07"
     ],
     "ungrounded_numbers": [],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2027-01-01T13:49:26.161016Z"
+    "checked_at": "2027-01-02T12:20:31.058232Z"
    }
   },
   {
    "brief": false,
    "event": {
-    "id": "E-840-donald-trump",
+    "id": "E-124-british-columbia",
     "commodity": "copper",
-    "title": "Tarif de 15 % et stocks de cuivre aux États‑Unis",
+    "title": "Proposition d’étude de faisabilité d’un fondeur de cuivre en Colombie‑Britannique",
+    "date": "2026-12-29",
+    "site_id": null,
+    "country_iso": "124",
+    "lat": null,
+    "lon": null,
+    "fact_ids": [
+     "F8",
+     "F9",
+     "F10"
+    ],
+    "status": "source_unique"
+   },
+   "summary": {
+    "event_id": "E-124-british-columbia",
+    "title": "Proposition d’étude de faisabilité d’un fondeur de cuivre en Colombie‑Britannique",
+    "bullets": [
+     "Selon northernminer.com, le Canada envisagerait de lancer une étude de faisabilité pour un fondeur de cuivre sur la côte de la Colombie‑Britannique. [F8]",
+     "Selon northernminer.com, le projet viserait à fournir du métal raffiné aux acheteurs en Grande‑Bretagne et dans l’Union européenne. [F9]",
+     "Selon northernminer.com, la proposition aurait été formulée par le métallurgiste Phillip Mackey lors du symposium international des métaux de The Northern Miner. [F10]"
+    ]
+   },
+   "analysis": null,
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Les faits provenant d’une source unique (F8, F9, F10) sont présentés comme confirmés sans mention de leur caractère unique, ce qui constitue une présentation non soutenue par plusieurs sources.\n- Le texte utilise le placeholder {C1} pour le pourcentage de capacité supplémentaire sans le définir ni le justifier, rendant le calcul de 1,7 % non étayé par les données fournies.\n- C1 rejeté : expression non autorisée",
+   "computed": [],
+   "facts": [
+    {
+     "id": "F8",
+     "claim": "Le Canada devrait lancer une étude de faisabilité pour un fondeur de cuivre sur la côte de la Colombie‑Britannique.",
+     "quote": "Canada should launch a feasibility study for a copper smelter on the British Columbia coast",
+     "article_id": "A1a8023de9d",
+     "entities": [
+      "Canada",
+      "British Columbia"
+     ],
+     "site_id": null,
+     "country_iso": "124",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "Canada should launch a feasibility study for a copper smelter on the British Columbia coast",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F9",
+     "claim": "Le projet viserait à fournir du métal raffiné aux acheteurs en Grande‑Bretagne et dans l’Union européenne.",
+     "quote": "so it can supply refined metal to buyers in Britain and the European Union",
+     "article_id": "A1a8023de9d",
+     "entities": [
+      "Britain",
+      "European Union"
+     ],
+     "site_id": null,
+     "country_iso": "826",
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "so it can supply refined metal to buyers in Britain and the European Union",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    },
+    {
+     "id": "F10",
+     "claim": "Cette proposition a été formulée par le métallurgiste Phillip Mackey lors du symposium international des métaux de The Northern Miner.",
+     "quote": "metallurgist Phillip Mackey told The Northern Miner’s International Metals Symposium",
+     "article_id": "A1a8023de9d",
+     "entities": [
+      "Phillip Mackey"
+     ],
+     "site_id": null,
+     "country_iso": null,
+     "numbers": [],
+     "evidence": [
+      {
+       "article_id": "A1a8023de9d",
+       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+       "domain": "northernminer.com",
+       "origin": "northern-miner-group",
+       "quote": "metallurgist Phillip Mackey told The Northern Miner’s International Metals Symposium",
+       "match_score": 100.0
+      }
+     ],
+     "status": "source_unique",
+     "reject_reason": null
+    }
+   ],
+   "control": {
+    "event_id": "E-124-british-columbia",
+    "passed": false,
+    "issues": [
+     "Les faits provenant d’une source unique (F8, F9, F10) sont présentés comme confirmés sans mention de leur caractère unique, ce qui constitue une présentation non soutenue par plusieurs sources.",
+     "Le texte utilise le placeholder {C1} pour le pourcentage de capacité supplémentaire sans le définir ni le justifier, rendant le calcul de 1,7 % non étayé par les données fournies.",
+     "C1 rejeté : expression non autorisée"
+    ],
+    "ungrounded_numbers": [],
+    "unknown_refs": [],
+    "needs_human_review": true,
+    "checked_at": "2027-01-02T12:22:31.830102Z"
+   }
+  },
+  {
+   "brief": false,
+   "event": {
+    "id": "E-840-trump",
+    "commodity": "copper",
+    "title": "Tarif de 15 % sur le cuivre raffiné",
     "date": "2026-12-31",
     "site_id": null,
     "country_iso": "840",
@@ -444,32 +322,31 @@
     "lon": null,
     "fact_ids": [
      "F1",
-     "F4"
+     "F2"
     ],
     "status": "source_unique"
    },
    "summary": {
-    "event_id": "E-840-donald-trump",
-    "title": "Tarif de 15 % et stocks de cuivre aux États‑Unis",
+    "event_id": "E-840-trump",
+    "title": "Tarif de 15 % sur le cuivre raffiné",
     "bullets": [
-     "Trump aurait imposé un tarif de 15 % sur les importations américaines de cuivre raffiné (selon northernminer.com) [F1]",
-     "Les stocks de cuivre raffiné aux États‑Unis s’élèveraient à environ 1,7 million de tonnes (selon northernminer.com) [F4]",
-     "Ce volume de stocks correspondrait à environ un an de consommation domestique de cuivre raffiné aux États‑Unis (selon northernminer.com) [F4]"
+     "Selon northernminer.com, le président Donald Trump aurait imposé un tarif de 15 % sur les importations américaines de cuivre raffiné. [F1]",
+     "Selon northernminer.com, ce tarif viserait les importations de cuivre raffiné aux États‑Unis. [F1]",
+     "Selon northernminer.com, le cours du cuivre aurait fortement augmenté à New York et à Londres après l'annonce du tarif. [F2]"
     ]
    },
    "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Affirmation sur la part de production mondiale des États‑Unis (2,93 %) et sur la production raffinée mondiale (29 000 kt) ainsi que le calcul {C1} ne sont pas soutenus par les faits fournis (absence de sources D6, D2, C1)\n- Extrapolation que le tarif restera en vigueur à moyen terme sans annonce de retrait présentée comme certaine, sans être marquée comme hypothèse\n- Extrapolation que les importateurs se tourneront vers d’autres fournisseurs et que la capacité de raffinage américaine limitée conduira à une substitution partielle, présentée comme certaine\n- Affirmation que le tarif de 15 % entraînera une hausse d’environ 15 % du prix du cuivre raffiné aux États‑Unis est présentée comme certaine alors qu’il s’agit d’une hypothèse non justifiée\n- C1 rejeté : opérande non sourcé : 1700",
+   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 0.7\n- Fait en source unique présenté comme confirmé (F1)\n- Fait en source unique présenté comme confirmé (F2)\n- Extrapolation présentée comme certaine (prévision de pression haussière continue)\n- C1 rejeté : opérande non sourcé : 0.0293",
    "computed": [],
    "facts": [
     {
      "id": "F1",
-     "claim": "Trump a imposé un tarif de 15 % sur les importations américaines de cuivre raffiné",
+     "claim": "Le président Donald Trump a imposé un tarif de 15 % sur les importations américaines de cuivre raffiné.",
      "quote": "President Donald Trump imposed a 15% tariff on U.S. imports of refined metal",
      "article_id": "A0b3010493b",
      "entities": [
-      "Donald Trump",
-      "United States",
-      "copper"
+      "Trump",
+      "États-Unis"
      ],
      "site_id": null,
      "country_iso": "840",
@@ -490,18 +367,18 @@
      "reject_reason": null
     },
     {
-     "id": "F4",
-     "claim": "Les stocks de cuivre raffiné aux États‑Unis s’élèvent à environ 1,7 million de tonnes, soit un an de consommation domestique",
-     "quote": "U.S. refined copper inventories stand at about 1.7 million tonnes, equivalent to a year of domestic consumption",
+     "id": "F2",
+     "claim": "Le cours du cuivre a fortement augmenté à New York et à Londres après l'annonce du tarif.",
+     "quote": "Copper soared in New York and London on Thursday after President Donald Trump imposed a 15% tariff",
      "article_id": "A0b3010493b",
      "entities": [
-      "United States",
-      "copper"
+      "New York",
+      "Londres"
      ],
      "site_id": null,
-     "country_iso": "840",
+     "country_iso": null,
      "numbers": [
-      "1.7"
+      "15"
      ],
      "evidence": [
       {
@@ -509,7 +386,7 @@
        "url": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
        "domain": "northernminer.com",
        "origin": "northern-miner-group",
-       "quote": "U.S. refined copper inventories stand at about 1.7 million tonnes, equivalent to a year of domestic consumption",
+       "quote": "Copper soared in New York and London on Thursday after President Donald Trump imposed a 15% tariff",
        "match_score": 100.0
       }
      ],
@@ -518,191 +395,20 @@
     }
    ],
    "control": {
-    "event_id": "E-840-donald-trump",
+    "event_id": "E-840-trump",
     "passed": false,
     "issues": [
-     "Affirmation sur la part de production mondiale des États‑Unis (2,93 %) et sur la production raffinée mondiale (29 000 kt) ainsi que le calcul {C1} ne sont pas soutenus par les faits fournis (absence de sources D6, D2, C1)",
-     "Extrapolation que le tarif restera en vigueur à moyen terme sans annonce de retrait présentée comme certaine, sans être marquée comme hypothèse",
-     "Extrapolation que les importateurs se tourneront vers d’autres fournisseurs et que la capacité de raffinage américaine limitée conduira à une substitution partielle, présentée comme certaine",
-     "Affirmation que le tarif de 15 % entraînera une hausse d’environ 15 % du prix du cuivre raffiné aux États‑Unis est présentée comme certaine alors qu’il s’agit d’une hypothèse non justifiée",
-     "C1 rejeté : opérande non sourcé : 1700"
-    ],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2027-01-01T13:51:25.758347Z"
-   }
-  },
-  {
-   "brief": false,
-   "event": {
-    "id": "E-578-blue-moon-norway",
-    "commodity": "copper",
-    "title": "Acquisition de Blue Moon Norway et participation au projet Nussir",
-    "date": "2026-12-30",
-    "site_id": null,
-    "country_iso": "578",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F13",
-     "F14"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-578-blue-moon-norway",
-    "title": "Acquisition de Blue Moon Norway et participation au projet Nussir",
-    "bullets": [
-     "Selon mining-technology.com, ACG Metals viserait à devenir un producteur axé sur le cuivre après l’acquisition de Blue Moon Norway. [F13]",
-     "Selon mining-technology.com, Blue Moon Norway détiendrait 94,52 % du projet de cuivre Nussir en Norvège. [F14]",
-     "Les deux informations proviennent d’une source unique (mining-technology.com)."
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - une puce du résumé n'est pas sourcée\n- L’affirmation que l’acquisition par ACG Metals lui permettrait de détenir 94,52 % du projet Nussir est une extrapolation non directement soutenue par les faits fournis (F14 indique seulement que Blue Moon Norway détient cette part) et est présentée comme certaine.",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F13",
-     "claim": "ACG Metals vise à devenir un producteur axé sur le cuivre après l’acquisition de Blue Moon Norway.",
-     "quote": "The deal supports ACG’s broader strategy to build a copper-focused producer, following its December 2026 acquisition of Blue Moon Norway",
-     "article_id": "Afea703684b",
-     "entities": [
-      "ACG Metals",
-      "Blue Moon Norway"
-     ],
-     "site_id": null,
-     "country_iso": "578",
-     "numbers": [
-      "2026"
-     ],
-     "evidence": [
-      {
-       "article_id": "Afea703684b",
-       "url": "https://www.mining-technology.com/news/acg-metals-zinc-offtake-mercuria/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "The deal supports ACG’s broader strategy to build a copper-focused producer, following its December 2026 acquisition of Blue Moon Norway",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    },
-    {
-     "id": "F14",
-     "claim": "Blue Moon Norway détient 94,52 % du projet de cuivre Nussir en Norvège.",
-     "quote": "which owns a 94.52% stake in Norway’s construction-stage Nussir copper project",
-     "article_id": "Afea703684b",
-     "entities": [
-      "Blue Moon Norway",
-      "Nussir copper project"
-     ],
-     "site_id": null,
-     "country_iso": "578",
-     "numbers": [
-      "94.52"
-     ],
-     "evidence": [
-      {
-       "article_id": "Afea703684b",
-       "url": "https://www.mining-technology.com/news/acg-metals-zinc-offtake-mercuria/",
-       "domain": "mining-technology.com",
-       "origin": "mining-technology.com",
-       "quote": "which owns a 94.52% stake in Norway’s construction-stage Nussir copper project",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-578-blue-moon-norway",
-    "passed": false,
-    "issues": [
-     "une puce du résumé n'est pas sourcée",
-     "L’affirmation que l’acquisition par ACG Metals lui permettrait de détenir 94,52 % du projet Nussir est une extrapolation non directement soutenue par les faits fournis (F14 indique seulement que Blue Moon Norway détient cette part) et est présentée comme certaine."
-    ],
-    "ungrounded_numbers": [],
-    "unknown_refs": [],
-    "needs_human_review": true,
-    "checked_at": "2027-01-01T13:53:25.951964Z"
-   }
-  },
-  {
-   "brief": false,
-   "event": {
-    "id": "E-124-british-columbia",
-    "commodity": "copper",
-    "title": "Projet d’étude de cuivre en Colombie‑Britannique",
-    "date": "2026-12-29",
-    "site_id": null,
-    "country_iso": "124",
-    "lat": null,
-    "lon": null,
-    "fact_ids": [
-     "F11"
-    ],
-    "status": "source_unique"
-   },
-   "summary": {
-    "event_id": "E-124-british-columbia",
-    "title": "Projet d’étude de cuivre en Colombie‑Britannique",
-    "bullets": [
-     "Selon northernminer.com, le Canada envisagerait de lancer une étude de faisabilité pour un fondeur de cuivre sur la côte de la Colombie‑Britannique. [F11]",
-     "Cette étude viserait potentiellement à approvisionner des acheteurs britanniques. [F11]",
-     "Elle viserait également à approvisionner des acheteurs de l’Union européenne. [F11]"
-    ]
-   },
-   "analysis": null,
-   "analysis_withheld_reason": "Analyse retirée par le contrôleur : - Chiffres sans source : 18\n- The passage labels a factual claim (Canada should launch a feasibility study to supply British and EU buyers) as a hypothesis, which misrepresents the nature of the information from the single source [F11].\n- The calculation of {C1} kt of refined copper based on Canada’s 1.1 % share and a 29 000 kt global estimate cites sources [D12] and [D2] that are not provided, making the figure unsupported by the given data.\n- The statement that Canada represents 1.1 % of global refined copper production is presented without a verifiable source in the supplied facts, rendering it an unsupported fact.\n- C1 rejeté : opérande non sourcé : 0.011",
-   "computed": [],
-   "facts": [
-    {
-     "id": "F11",
-     "claim": "Le Canada devrait lancer une étude de faisabilité pour un fondeur de cuivre sur la côte de la Colombie‑Britannique afin d’approvisionner les acheteurs britanniques et de l’Union européenne.",
-     "quote": "Canada should launch a feasibility study for a copper smelter on the British Columbia coast",
-     "article_id": "A1a8023de9d",
-     "entities": [
-      "Canada",
-      "British Columbia",
-      "Britain",
-      "European Union"
-     ],
-     "site_id": null,
-     "country_iso": "124",
-     "numbers": [],
-     "evidence": [
-      {
-       "article_id": "A1a8023de9d",
-       "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
-       "domain": "northernminer.com",
-       "origin": "northern-miner-group",
-       "quote": "Canada should launch a feasibility study for a copper smelter on the British Columbia coast",
-       "match_score": 100.0
-      }
-     ],
-     "status": "source_unique",
-     "reject_reason": null
-    }
-   ],
-   "control": {
-    "event_id": "E-124-british-columbia",
-    "passed": false,
-    "issues": [
-     "The passage labels a factual claim (Canada should launch a feasibility study to supply British and EU buyers) as a hypothesis, which misrepresents the nature of the information from the single source [F11].",
-     "The calculation of {C1} kt of refined copper based on Canada’s 1.1 % share and a 29 000 kt global estimate cites sources [D12] and [D2] that are not provided, making the figure unsupported by the given data.",
-     "The statement that Canada represents 1.1 % of global refined copper production is presented without a verifiable source in the supplied facts, rendering it an unsupported fact.",
-     "C1 rejeté : opérande non sourcé : 0.011"
+     "Fait en source unique présenté comme confirmé (F1)",
+     "Fait en source unique présenté comme confirmé (F2)",
+     "Extrapolation présentée comme certaine (prévision de pression haussière continue)",
+     "C1 rejeté : opérande non sourcé : 0.0293"
     ],
     "ungrounded_numbers": [
-     "18"
+     "0.7"
     ],
     "unknown_refs": [],
     "needs_human_review": true,
-    "checked_at": "2027-01-01T13:55:25.571400Z"
+    "checked_at": "2027-01-02T12:24:31.333045Z"
    }
   }
  ]
